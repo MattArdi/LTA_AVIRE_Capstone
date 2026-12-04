@@ -1,0 +1,39 @@
+problem,OBJECTID,length_m,road,planning_area
+Crosses itself,1087,43.628,Jalan Ahmad Ibrahim,Tuas
+Crosses itself,2389,640.195,Tampines Expressway,Pasir Ris
+Crosses itself,6571,31.084,,Bukit Merah
+Crosses itself,3852,53.905,Upper Bukit Timah Road,Bukit Timah
+Crosses itself,4391,285.553,Pan-Island Expressway,Bedok
+Crosses itself,13876,401.991,Pan-Island Expressway,Bukit Timah
+Crosses itself,14500,411.099,Pan-Island Expressway,Novena
+Crosses itself,13708,10.199,,Hougang
+Crosses itself,15146,228.29,Buangkok Drive,Hougang
+Crosses itself,12852,485.881,Pan-Island Expressway,Central Water Catchment
+Crosses itself,12507,332.257,,Bukit Timah
+Crosses itself,12681,538.536,,Bukit Timah
+Crosses itself,12271,35.766,,Pasir Ris
+Parts more than 1 m apart,8718,398.132,Ayer Rajah Expressway,Pioneer
+Parts more than 1 m apart,8893,463.707,Ayer Rajah Expressway,Tuas
+Parts more than 1 m apart,15723,281.832,,Bukit Panjang
+Crosses the border,1080,74.777,Malaysia–Singapore Second Link,
+Crosses the border,8514,74.582,Malaysia–Singapore Second Link,
+Shorter than 0.1 m,431,0.047,,Serangoon
+Shorter than 0.1 m,432,0.066,,Serangoon
+Shorter than 0.1 m,983,0.088,Whampoa Flyover,Novena
+Shorter than 0.1 m,1656,0.045,East Coast Parkway,Bedok
+Shorter than 0.1 m,2981,0.068,Bukit Timah Expressway,Mandai
+Shorter than 0.1 m,6959,0.071,International Business Park,Jurong East
+Shorter than 0.1 m,6960,0.035,International Business Park,Jurong East
+Shorter than 0.1 m,4637,0.034,Commonwealth Avenue West,Clementi
+Shorter than 0.1 m,4638,0.053,Commonwealth Avenue West,Clementi
+Shorter than 0.1 m,7844,0.016,,Sengkang
+Shorter than 0.1 m,8030,0.072,Kranji Expressway,Sungei Kadut
+Shorter than 0.1 m,14450,0.01,,Sengkang
+Shorter than 0.1 m,14458,0.002,,Sengkang
+Shorter than 0.1 m,13541,0.002,,Sengkang
+Shorter than 0.1 m,13638,0.003,,Sengkang
+Shorter than 0.1 m,13649,0.005,,Sengkang
+Shorter than 0.1 m,13061,0.001,Old Choa Chu Kang Road,Western Water Catchment
+Shorter than 0.1 m,13065,0.01,Old Choa Chu Kang Road,Western Water Catchment
+Shorter than 0.1 m,15786,0.01,Old Choa Chu Kang Road,Western Water Catchment
+Shorter than 0.1 m,15393,0.003,,Ang Mo Kio

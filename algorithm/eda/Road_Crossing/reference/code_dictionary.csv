@@ -1,0 +1,1022 @@
+code,section,spec_page,spec_desc,n_signs,data_desc,in_spec,in_data,category,desc_differs
+1001,17.1.1 Prohibitory,122.0,No Right Turn,622,No Right Turn,True,True,Prohibitory,False
+1002,17.1.1 Prohibitory,122.0,No Left Turn,240,No Left Turn,True,True,Prohibitory,False
+1003,17.1.1 Prohibitory,122.0,No Entry,3747,No Entry,True,True,Prohibitory,False
+1004,17.1.1 Prohibitory,122.0,Maximum Speed Limit 50,1239,Maximum Speed Limit 50,True,True,Prohibitory,False
+1005,17.1.1 Prohibitory,122.0,Width Limit,3,Width Limit,True,True,Prohibitory,False
+1006,17.1.1 Prohibitory,122.0,Weight Limit,218,Weight Limit,True,True,Prohibitory,False
+1007,17.1.1 Prohibitory,122.0,Height Limit - 4.5m,2560,Height Limit - 4.5m,True,True,Prohibitory,False
+1008,17.1.1 Prohibitory,122.0,No Waiting,1142,No Waiting,True,True,Prohibitory,False
+1009,17.1.1 Prohibitory,122.0,No Stopping (Clearway),213,No Stopping (Clearway),True,True,Prohibitory,False
+1010,17.1.1 Prohibitory,122.0,No Overtaking,31,No Overtaking,True,True,Prohibitory,False
+1011,17.1.1 Prohibitory,122.0,Restriction on Lorry,635,Restriction on Lorry,True,True,Prohibitory,False
+1012,17.1.1 Prohibitory,122.0,Restriction Of Movement Of Vehicles With 3 Or More Axles,24,Restriction Of Movement Of Vehicles With 3 Or More Axles,True,True,Prohibitory,False
+1014,17.1.1 Prohibitory,122.0,Pedestrian Crossing Prohibition (Graphics & Message On Reverse),13729,Pedestrian Crossing Prohibition (graphic with message on reserve side),True,True,Prohibitory,True
+1015,17.1.1 Prohibitory,123.0,Hazardous Loads Prohibition,15,Hazardous Loads Prohibition,True,True,Prohibitory,False
+1016,17.1.1 Prohibitory,123.0,No Horning,7,No Horning,True,True,Prohibitory,False
+1017,17.1.1 Prohibitory,123.0,Maximum Speed Limit 60,1156,Maximum Speed Limit 60,True,True,Prohibitory,False
+1018,17.1.1 Prohibitory,123.0,Maximum Speed Limit 90,378,Maximum Speed Limit 90,True,True,Prohibitory,False
+1019,17.1.1 Prohibitory,123.0,Maximum Speed Limit 70,571,Maximum Speed Limit 70,True,True,Prohibitory,False
+1021,17.1.1 Prohibitory,123.0,Maximum Speed Limit 80,152,Maximum Speed Limit 80,True,True,Prohibitory,False
+1023,17.1.1 Prohibitory,123.0,No Parking,78,No Parking,True,True,Prohibitory,False
+1029,17.1.1 Prohibitory,123.0,Maximum Speed Limit 40 km/h,809,Maximum Speed Limit 40,True,True,Prohibitory,False
+1031,17.1.1 Prohibitory,123.0,Height Limit - 4.3m,3,Height Limit - 4.3m,True,True,Prohibitory,False
+1033,17.1.1 Prohibitory,123.0,Height Limit - 2.5m,10,Height Limit - 2.5m,True,True,Prohibitory,False
+1034,17.1.1 Prohibitory,123.0,Height Limit - 2.8m,0,,True,False,Prohibitory,False
+1035,17.1.1 Prohibitory,123.0,Height Limit - 3.8m,4,Height Limit - 3.8m,True,True,Prohibitory,False
+1036,17.1.1 Prohibitory,123.0,Restriction on Lorry/Bus/Coach,67,Restriction on Lorry/Bus/Coach,True,True,Prohibitory,False
+1037,17.1.1 Prohibitory,123.0,Maximum Speed Limit 15,26,Maximum Speed Limit 15,True,True,Prohibitory,False
+1038,17.1.1 Prohibitory,123.0,Restriction of Movement of Heavy Vehicles (With Message),11,Restriction of Movement of Heavy Vehicles (with message),True,True,Prohibitory,False
+1044,17.1.1 Prohibitory,124.0,Height Limit - 3.3m,0,,True,False,Prohibitory,False
+1045,17.1.1 Prohibitory,124.0,Restriction on Motorcycle,61,Restriction on Motorcycle,True,True,Prohibitory,False
+1046,17.1.1 Prohibitory,124.0,Restriction on Bus,4,Restriction on Bus,True,True,Prohibitory,False
+1047,17.1.1 Prohibitory,124.0,Height Limit - 3.2m,4,Height Limit 3.2m,True,True,Prohibitory,False
+1048,17.1.1 Prohibitory,124.0,No Waiting of Buses/Lorries,7,No Waiting Of Buses /Lorries,True,True,Prohibitory,False
+1049,17.1.1 Prohibitory,124.0,Maximum Speed Limit 30,5,Maximum Speed Limit 30,True,True,Prohibitory,False
+1050,17.1.1 Prohibitory,124.0,Height Limit - 2.1m,3,Height Limit - 2.1m,True,True,Prohibitory,False
+1051,17.1.1 Prohibitory,124.0,No Smoking (Graphic),36,No Smoking (graphic),True,True,Prohibitory,False
+1052,17.1.1 Prohibitory,124.0,Restriction Of Movement on Pedestrian and Slow Moving Vehicles,8,Restriction Of Movement on Pedestrian and Slow Moving Vehicles,True,True,Prohibitory,False
+1053,17.1.1 Prohibitory,124.0,Height Limit - 2.2 m,4,Height Limit - 2.2 m,True,True,Prohibitory,False
+1054,17.1.1 Prohibitory,124.0,No Riding (graphics only),96,No Riding (graphics),True,True,Prohibitory,True
+1055,17.1.1 Prohibitory,124.0,No Riding (graphics & words),32,No Riding (graphics & words),True,True,Prohibitory,False
+1056,17.1.1 Prohibitory,124.0,Maximum Speed Limit 20 km/h,0,,True,False,Prohibitory,False
+1057,17.1.1 Prohibitory,124.0,No Motorised Bicycle (graphic),13,No Motorised Bicycle (graphic),True,True,Prohibitory,False
+1058,17.1.1 Prohibitory,125.0,Height Limit - 5.4m,4,Height Limit - 5.4m,True,True,Prohibitory,False
+1059,17.1.1 Prohibitory,125.0,No Waiting Within Bay,181,No Waiting Within Bay,True,True,Prohibitory,False
+1060,17.1.1 Prohibitory,125.0,Pedestrian & Bicycle Crossing Prohibition (graphic),74,Pedestrian & Bicycle Crossing Prohibition (graphic),True,True,Prohibitory,False
+1061,17.1.1 Prohibitory,125.0,Maximum Speed Limit 25 km/h,2,Maximum Speed Limit 25,True,True,Prohibitory,False
+1062,17.1.1 Prohibitory,125.0,Height Limit - 3.9m,2,Height Limit - 3.9m,True,True,Prohibitory,False
+1063,17.1.1 Prohibitory,125.0,Maximum Speed Limit 10 km/h,0,,True,False,Prohibitory,False
+1064,17.1.1 Prohibitory,125.0,Restriction on Vehicles Exceeding 1500 kg in unladen weight,5,Restriction on Vehicles EXCEEDING 1500 KG IN UNLADEN WEIGHT,True,True,Prohibitory,False
+1065,17.1.1 Prohibitory,125.0,No Stopping with arrow pointing to the Left (graphic),52,No Stopping with arrow pointing to the Left (graphic),True,True,Prohibitory,False
+1066,17.1.1 Prohibitory,125.0,No Stopping with arrow pointing to the Left/Right (graphic),85,No Stopping with arrow pointing to the Left/Right (graphic),True,True,Prohibitory,False
+1067,17.1.1 Prohibitory,125.0,No Stopping with arrow pointing to the Right (graphic),49,No Stopping with arrow pointing to the Right (graphic),True,True,Prohibitory,False
+1068,17.1.1 Prohibitory,125.0,NO PEDESTRIAN ENTRY EXCEPT AUTHORISED PERSONNEL,4,NO PEDESTRIAN ENTRY EXCEPT AUTHORISED PERSONNEL,True,True,Prohibitory,False
+1069,17.1.1 Prohibitory,125.0,MAX LADEN WEIGHT 30 TONNES,1,MAX LADEN WEIGHT 30 TONNES,True,True,Prohibitory,False
+1070,17.1.1 Prohibitory,125.0,No Bicycle (in graphics),9,No Bicycle ( in graphics),True,True,Prohibitory,False
+1071,17.1.1 Prohibitory,125.0,Height Limit - 3.0 m,0,,True,False,Prohibitory,False
+1072,17.1.1 Prohibitory,126.0,No Waiting with arrow pointing to the Right (graphic),109,No Waiting with arrow pointing to the Right (graphic),True,True,Prohibitory,False
+1073,17.1.1 Prohibitory,126.0,No Waiting with arrow pointing to both Left/Right (graphic),81,No Waiting with arrow pointing to both Left/Right (graphic),True,True,Prohibitory,False
+1074,17.1.1 Prohibitory,126.0,No Waiting with arrow point to the Left (graphic),106,No Waiting with arrow point to the Left (graphic),True,True,Prohibitory,False
+1075,17.1.1 Prohibitory,126.0,Restriction on Trailer with Container,1,Restriction on Trailer with Container,True,True,Prohibitory,False
+1076,17.1.1 Prohibitory,126.0,Height Limit - X.Xm,1,Height Limit - X.Xm,True,True,Prohibitory,False
+1077,17.1.1 Prohibitory,126.0,No Motorcycle (graphics),7,No Motocycle (in graphic),True,True,Prohibitory,True
+1078,17.1.1 Prohibitory,126.0,No Waiting (with words below),20,No Waiting (with words below),True,True,Prohibitory,False
+1079,17.1.1 Prohibitory,126.0,Pedestrian & Cyclists Crossing Prohibition,67,Pedestrian & Cyclists Crossing Prohibition,True,True,Prohibitory,False
+1080,17.1.1 Prohibitory,126.0,No Entry to Bus (graphic),2,No Entry to Bus,True,True,Prohibitory,True
+1081,17.1.1 Prohibitory,126.0,No Entry Into Tunnel,2,No Entry Into Tunnel,True,True,Prohibitory,False
+1082,17.1.1 Prohibitory,126.0,Height Limit 3.9m Gantry,0,,True,False,Prohibitory,False
+1083,17.1.1 Prohibitory,126.0,Bus Only Lane,0,,True,False,Prohibitory,False
+2001,17.1.2 Warning,127.0,Two Way Traffic Ahead,27,Two Way Traffic Ahead,True,True,Warning,False
+2002,17.1.2 Warning,127.0,Two Way Traffic Across A One Way Carriageway Ahead,74,Two Way Traffic Across A One Way Carriageway Ahead,True,True,Warning,False
+2003,17.1.2 Warning,127.0,Road Narrows On Both Sides Ahead,20,Road Narrows On Both Sides Ahead,True,True,Warning,False
+2004,17.1.2 Warning,127.0,Road Narrows On Right Ahead,6,Road Narrows On Right Ahead,True,True,Warning,False
+2005,17.1.2 Warning,127.0,Road Narrows On Left Ahead,11,Road Narrows On Left Ahead,True,True,Warning,False
+2006,17.1.2 Warning,127.0,Bend To The Right Ahead,733,Bend To The Right Ahead,True,True,Warning,False
+2007,17.1.2 Warning,127.0,Bend To The Left Ahead,815,Bend To The Left Ahead,True,True,Warning,False
+2008,17.1.2 Warning,127.0,"Double Bend Ahead, First To The Right",42,"Double Bend Ahead, First To The Right",True,True,Warning,False
+2009,17.1.2 Warning,127.0,"Double Bend Ahead, First To The Left",67,"Double Bend Ahead, First To The Left",True,True,Warning,False
+2010,17.1.2 Warning,127.0,Series Of Bends First To The Right Ahead,49,Series Of Bends First To The Right Ahead,True,True,Warning,False
+2011,17.1.2 Warning,127.0,Series Of Bends First To The Left Ahead,26,Series Of Bends First To The Left Ahead,True,True,Warning,False
+2012,17.1.2 Warning,127.0,Side Road To The Left Ahead,51,Side Road To The Left Ahead,True,True,Warning,False
+2013,17.1.2 Warning,127.0,Side Road To The Right Ahead,16,Side Road To The Right Ahead,True,True,Warning,False
+2014,17.1.2 Warning,127.0,"Staggered Junction, Left Turn First Ahead",0,,True,False,Warning,False
+2015,17.1.2 Warning,127.0,"Staggered Junction, Right Turn First Ahead",1,"Staggered Junction, Right Turn First Ahead",True,True,Warning,False
+2016,17.1.2 Warning,127.0,Cross Road Ahead,95,Cross Road Ahead,True,True,Warning,False
+2017,17.1.2 Warning,127.0,Traffic Merges From Left Ahead,7,Traffic Merges From Left Ahead,True,True,Warning,False
+2018,17.1.2 Warning,127.0,Traffic Merges From Right Ahead,4,Traffic Merges From Right Ahead,True,True,Warning,False
+2019,17.1.2 Warning,128.0,Merging Into Traffic On Right Ahead,2,Merging Into Traffic On Right Ahead,True,True,Warning,False
+2020,17.1.2 Warning,128.0,Merging Into Traffic On Left Ahead,3,Merging Into Traffic On Left Ahead,True,True,Warning,False
+2021,17.1.2 Warning,128.0,T-Junction Ahead,24,T-Junction Ahead,True,True,Warning,False
+2022,17.1.2 Warning,128.0,Dual Carriageway Ends Ahead,2,Dual Carriageway Ends Ahead,True,True,Warning,False
+2023,17.1.2 Warning,128.0,Roundabout Ahead,94,Roundabout Ahead,True,True,Warning,False
+2024,17.1.2 Warning,128.0,Traffic Signals Ahead,559,Traffic Signals Ahead,True,True,Warning,False
+2025,17.1.2 Warning,128.0,Pedestrian Crossing Ahead,1060,Pedestrian Crossing Ahead,True,True,Warning,False
+2026,17.1.2 Warning,128.0,Children Ahead,943,Children Ahead,True,True,Warning,False
+2027,17.1.2 Warning,128.0,Steep Hill Upwards Ahead,22,Steep Hill Upwards Ahead,True,True,Warning,False
+2028,17.1.2 Warning,128.0,Steep Hill Downwards Ahead,42,Steep Hill Downwards Ahead,True,True,Warning,False
+2029,17.1.2 Warning,128.0,Slippery Road Ahead,5,Slippery Road Ahead,True,True,Warning,False
+2030,17.1.2 Warning,128.0,Uneven Road Ahead,6,Uneven Road Ahead,True,True,Warning,False
+2031,17.1.2 Warning,128.0,Height Limit Ahead - 4.5m,324,Height Limit Ahead - 4.5m,True,True,Warning,False
+2032,17.1.2 Warning,128.0,Level Crossing With Gate Or Barrier Ahead,6,Level Crossing With Gate Or Barrier Ahead,True,True,Warning,False
+2033,17.1.2 Warning,128.0,Level Crossing Without Gate Or Barrier Ahead,0,,True,False,Warning,False
+2034,17.1.2 Warning,128.0,Horses Or Ponies Ahead,1,Horses Or Ponies Ahead,True,True,Warning,False
+2035,17.1.2 Warning,128.0,Reduce Speed Now,921,Reduce Speed Now,True,True,Warning,False
+2036,17.1.2 Warning,128.0,Road Hump Ahead,4584,Road Hump Ahead,True,True,Warning,False
+2037,17.1.2 Warning,128.0,Narrow Bridge Ahead,2,Narrow Bridge Ahead,True,True,Warning,False
+2038,17.1.2 Warning,129.0,Quayside Or River Bank Ahead,5,Quayside Or River Bank Ahead,True,True,Warning,False
+2039,17.1.2 Warning,129.0,Accident Area Ahead,11,Accident Area Ahead,True,True,Warning,False
+2040,17.1.2 Warning,129.0,Expressway Ahead,43,Expressway Ahead,True,True,Warning,False
+2041,17.1.2 Warning,129.0,Restricted Zone Ahead,4,Restricted Zone Ahead,True,True,Warning,False
+2042,17.1.2 Warning,129.0,Elderly Or Handicapped Pedestrians Ahead,65,Elderly Or Handicapped Pedestrians Ahead,True,True,Warning,False
+2043,17.1.2 Warning,129.0,Slow,7461,Slow,True,True,Warning,False
+2044,17.1.2 Warning,129.0,Low Flying Aircraft Ahead,11,Low Flying Aircraft Ahead,True,True,Warning,False
+2045,17.1.2 Warning,129.0,Diversion To Another Carriageway To The Right Ahead,5,Diversion To Another Carriageway To The Right Ahead,True,True,Warning,False
+2046,17.1.2 Warning,129.0,Diversion To Another Carriageway To The Left Ahead,1,Diversion To Another Carriageway To The Left Ahead,True,True,Warning,False
+2047,17.1.2 Warning,129.0,Danger Ahead,8,Danger Ahead,True,True,Warning,False
+2048,17.1.2 Warning,129.0,Merge Ahead,556,Merge Ahead,True,True,Warning,False
+2049,17.1.2 Warning,129.0,U -Turn Ahead,11,U-Turn Ahead,True,True,Warning,False
+2050,17.1.2 Warning,129.0,U -Turn Ahead (From Opposite Direction),2,U-Turn Ahead (From Opposite Direction),True,True,Warning,False
+2051,17.1.2 Warning,129.0,Pedestrian In Road Ahead,350,Pedestrian In Road Ahead,True,True,Warning,False
+2052,17.1.2 Warning,129.0,Road Pricing Ahead,3,Road Pricing Ahead,True,True,Warning,False
+2053,17.1.2 Warning,129.0,Raised Zebra Crossing Ahead,565,Raised Zebra Crossing Ahead,True,True,Warning,False
+2054,17.1.2 Warning,130.0,ERP Ahead,225,ERP Ahead (graphic),True,True,Warning,True
+2056,17.1.2 Warning,130.0,Sharp Deviation,1020,Sharp Deviation,True,True,Warning,False
+2058,17.1.2 Warning,130.0,Caution,25,Caution,True,True,Warning,False
+2070,17.1.2 Warning,130.0,Height Limit Ahead - 1.9m,2,Height Limit Ahead - 1.9m,True,True,Warning,False
+2071,17.1.2 Warning,130.0,Height Limit Ahead - 2.2m,7,Height Limit Ahead - 2.2m,True,True,Warning,False
+2072,17.1.2 Warning,130.0,Height Limit Ahead - 2.4m,1,Height Limit Ahead - 2.4m,True,True,Warning,False
+2073,17.1.2 Warning,130.0,Height Limit Ahead - 4.3m,2,Height Limit Ahead - 4.3m,True,True,Warning,False
+2074,17.1.2 Warning,130.0,Height Limit Ahead - 3.3m,0,,True,False,Warning,False
+2075,17.1.2 Warning,130.0,Low Bridge Ahead,0,,True,False,Warning,False
+2076,17.1.2 Warning,130.0,Height Limit Ahead - 3.9m,2,Height Limit Ahead - 3.9m,True,True,Warning,False
+2077,17.1.2 Warning,130.0,Height Limit Ahead - 2.0m,0,,True,False,Warning,False
+2078,17.1.2 Warning,130.0,Underpass Ahead,9,Underpass Ahead,True,True,Warning,False
+2079,17.1.2 Warning,130.0,Cross Ahead - Major Road Ahead,4,Cross Road - Major Road Ahead,True,True,Warning,True
+2080,17.1.2 Warning,130.0,Cross Ahead - Minor Road Ahead,2,Cross Road - Minor Road Ahead,True,True,Warning,True
+2081,17.1.2 Warning,130.0,Merge After Turn,4,Merge After Turn,True,True,Warning,False
+2082,17.1.2 Warning,130.0,SLOW DOWN,10,SLOW DOWN,True,True,Warning,False
+2083,17.1.2 Warning,130.0,Tunnel Ahead,11,Tunnel Ahead,True,True,Warning,False
+2084,17.1.2 Warning,130.0,Height Limit Ahead - 4.0m,3,Height Limit Ahead - 4.0m,True,True,Warning,False
+2085,17.1.2 Warning,130.0,KEEP CLEAR,3,KEEP CLEAR,True,True,Warning,False
+2086,17.1.2 Warning,131.0,Blind People Ahead,5,Blind People Ahead,True,True,Warning,False
+2087,17.1.2 Warning,131.0,FIRE ENGINE ACCESS KEEP CLEAR,2,FIRE ENGINE ACCESS KEEP CLEAR,True,True,Warning,False
+2088,17.1.2 Warning,131.0,Other Danger Ahead,45,Other Danger Ahead,True,True,Warning,False
+2089,17.1.2 Warning,131.0,Silver Zone loving senior couple logo,77,Silver Zone loving senior couple logo,True,True,Warning,False
+2090,17.1.2 Warning,131.0,Children Ahead logo - School Zone,356,Children Ahead logo - School Zone,True,True,Warning,False
+2091,17.1.2 Warning,131.0,Weight Limit (XX) Tonnes,12,Weight Limit (XX) Tonnes,True,True,Warning,False
+2092,17.1.2 Warning,131.0,Look Out for Cyclist,1,Look Out for Cyclist,True,True,Warning,False
+2093,17.1.2 Warning,131.0,Keep A Safe Distance,0,,True,False,Warning,False
+2094,17.1.2 Warning,131.0,Look Out for Cyclist Ahead,2,Look Out For Cyclists Ahead,True,True,Warning,True
+3001,17.1.3 Informational,132.0,Bus Lane,90,Bus Lane,True,True,Informational,False
+3002,17.1.3 Informational,132.0,No Through Road,1314,No Through Road,True,True,Informational,False
+3003,17.1.3 Informational,132.0,No Through Road On Side Road To Right,25,No Through Road On Side Road To Right,True,True,Informational,False
+3004,17.1.3 Informational,132.0,No Through Road On Side Road To Left,39,No Through Road On Side Road To Left,True,True,Informational,False
+3005,17.1.3 Informational,132.0,Pedestrian Crossing,2539,Pedestrian Crossing,True,True,Informational,False
+3006,17.1.3 Informational,132.0,One Way Street - Left,529,One Way Street - Left,True,True,Informational,False
+3007,17.1.3 Informational,132.0,One Way Traffic,51,One Way Traffic,True,True,Informational,False
+3008,17.1.3 Informational,132.0,U -Turn,1818,U-Turn,True,True,Informational,False
+3009,17.1.3 Informational,132.0,Taxi Stop,18,Taxi Stop,True,True,Informational,False
+3010,17.1.3 Informational,132.0,Taxi Stand,101,Taxi Stand For X Taxis,True,True,Informational,True
+3011,17.1.3 Informational,132.0,Passenger Pick-Up Point,55,Passenger Pick-Up Point,True,True,Informational,False
+3012,17.1.3 Informational,132.0,Parking Places,2048,Parking Places,True,True,Informational,False
+3013,17.1.3 Informational,133.0,End Of Expressway Type I (Words),14,End Of Expressway Type I (word),True,True,Informational,True
+3014,17.1.3 Informational,133.0,End Of Expressway 500m (Words),7,End Of Expressway (500m),True,True,Informational,True
+3015,17.1.3 Informational,133.0,Start Of Expressway Type II (Graphic),231,Start Of Expressway Type II (graphic),True,True,Informational,False
+3016,17.1.3 Informational,133.0,End Of Expressway Type II (Graphic),219,End Of Expressway Type II (graphic),True,True,Informational,False
+3017,17.1.3 Informational,133.0,Start Of Expressway (This Sign Use With Type II),32,Start Expressway (Use With Type II),True,True,Informational,True
+3018,17.1.3 Informational,133.0,End Of Expressway (This Sign Use With Type II),32,End Of Expressway (Use With Type II),True,True,Informational,True
+3019,17.1.3 Informational,133.0,Dual Carriageway Ahead,3,Dual Carriageway Ahead,True,True,Informational,False
+3020,17.1.3 Informational,133.0,Overpass (To The Left),23,Overpass (with arrow to the left),True,True,Informational,True
+3021,17.1.3 Informational,133.0,Underpass (To The Left),81,Underpass ( with arrow to the left),True,True,Informational,True
+3022,17.1.3 Informational,133.0,Taxis Drop-Off Point,42,Taxis Drop-Off Point,True,True,Informational,False
+3023,17.1.3 Informational,133.0,Queue Here For Taxi - arrow left,29,Queue Here For Taxi (arrow Left),True,True,Informational,False
+3024,17.1.3 Informational,133.0,Red Light Camera,99,Red Light Camera,True,True,Informational,False
+3025,17.1.3 Informational,133.0,"Keep Left, Unless Overtaking",21,"Keep Left, Unless Overtaking",True,True,Informational,False
+3026,17.1.3 Informational,134.0,End Of Restricted Zone,39,End Of Restricted Zone,True,True,Informational,False
+3027,17.1.3 Informational,134.0,Speed Regulating Strips Ahead,365,Speed Regulating Strips Ahead,True,True,Informational,False
+3028,17.1.3 Informational,134.0,Expressway Kilometer,527,Expressway Kilometre,True,True,Informational,True
+3029,17.1.3 Informational,134.0,"U -Turning Vehicles, Keep Right",175,"U-Turning Vehicles, Keep Right",True,True,Informational,False
+3030,17.1.3 Informational,134.0,Concealed Exit Ahead,245,Concealed Exit Ahead,True,True,Informational,False
+3031,17.1.3 Informational,134.0,Community Centre/Club,220,Community Centre/Club (right),True,True,Informational,True
+3032,17.1.3 Informational,134.0,Police Post,109,Police Post (right),True,True,Informational,True
+3033,17.1.3 Informational,134.0,Direction Of Temporary Pedestrian Route,6,Direction Of Temporary Pedestrian Route,True,True,Informational,False
+3034,17.1.3 Informational,134.0,Taxi Fare Information,20,Taxi Fare Information,True,True,Informational,False
+3035,17.1.3 Informational,134.0,Advance Directional Sign (Multiple Signs With Directional Arrows),4121,Advance Directional Sign - Road Names (mutiple signs with arrows),True,True,Informational,True
+3036,17.1.3 Informational,134.0,Speed Check Area,40,Speed Check Area,True,True,Informational,False
+3037,17.1.3 Informational,134.0,Bicycles Stand,14,Bicycles Stand,True,True,Informational,False
+3038,17.1.3 Informational,135.0,No Parking Of Bicycles,23,No Parking Of Bicycles,True,True,Informational,False
+3039,17.1.3 Informational,135.0,Rain Shelter (Left),77,Rain Shelter - left,True,True,Informational,False
+3040,17.1.3 Informational,135.0,Speed Camera Ahead (Words),11,Speed Camera Ahead (in Words),True,True,Informational,True
+3041,17.1.3 Informational,135.0,To Stay Within Restricted Zone,53,To Stay Within Restricted Zone,True,True,Informational,False
+3042,17.1.3 Informational,135.0,Right Turn Lane Ahead,13,Right Turn Lane Ahead,True,True,Informational,False
+3043,17.1.3 Informational,135.0,Lane Indication Ahead (3 Lanes),116,Lane Indication Ahead (3 lanes),True,True,Informational,False
+3044,17.1.3 Informational,135.0,Cycling Trail,7,Cycling Trail,True,True,Informational,False
+3045,17.1.3 Informational,135.0,Mountain Biking Trial,1,Mountain Biking Trial,True,True,Informational,False
+3046,17.1.3 Informational,135.0,B-Signal For Buses On Bus Bay Only,6,B-Signal For Buses On Bus Bay Only,True,True,Informational,False
+3047,17.1.3 Informational,135.0,B-Signal For Buses On Left Most Lane Only,22,B-Signal For Buses On Left Most Lane Only,True,True,Informational,False
+3048,17.1.3 Informational,135.0,Keep A Safe Distance From Vehicle In Front,11,Keep A Safe Distance From Vehicle In Front,True,True,Informational,False
+3049,17.1.3 Informational,136.0,Do Not Drive On Road Shoulder,6,Do Not Drive On Road Shoulder,True,True,Informational,False
+3050,17.1.3 Informational,136.0,Speed Camera Ahead (Graphic),17,Speed Camera Ahead (Picture),True,True,Informational,True
+3052,17.1.3 Informational,136.0,Speed Camera Ahead (Words & Graphic),46,Speed Camera Ahead (word and graphic),True,True,Informational,True
+3053,17.1.3 Informational,136.0,Right Turn Lanes Ahead,6,Right Turn Lanes Ahead,True,True,Informational,False
+3054,17.1.3 Informational,136.0,Watch Out For Vehicles Turning Ahead,10,Watch Out For Vehicles Turning Ahead,True,True,Informational,False
+3055,17.1.3 Informational,136.0,Wheel Clamp Zone,22,Wheel Clamp Zone,True,True,Informational,False
+3056,17.1.3 Informational,136.0,Lane Indication Ahead (Waiting Lanes),10,Lane Indication Ahead (waiting lane),True,True,Informational,True
+3057,17.1.3 Informational,136.0,Left Turn On Red,33,Left Turn On Red,True,True,Informational,False
+3058,17.1.3 Informational,136.0,Stop Before Turning,4,Stop Before Turning,True,True,Informational,False
+3059,17.1.3 Informational,136.0,Stop and Give Way To Pedestrians And Main Road Traffic,31,Stop and Give Way To Pedestrians And Main Road Traffic,True,True,Informational,False
+3060,17.1.3 Informational,137.0,Beware Of Turning Vehicles,88,Beware Of Turning Vehicles,True,True,Informational,False
+3061,17.1.3 Informational,137.0,Watch Out For Traffic From Side Road,45,Watch Out For Traffic From Side Road,True,True,Informational,False
+3063,17.1.3 Informational,137.0,"School Zone, Drive Carefully Slow Down & Time Plate",20,"School Zone, Drive Carefully Slow Down & Time Plate",True,True,Informational,False
+3064,17.1.3 Informational,137.0,End Of School Zone,786,End Of School Zone,True,True,Informational,False
+3065,17.1.3 Informational,137.0,Lane Indication For Expressway,31,Lane Indication For Expressway  (with left turn & shared arrow type B),True,True,Informational,True
+3066,17.1.3 Informational,137.0,Left Turn Green Arrow Ahead,186,Left Turn Green Arrow Ahead,True,True,Informational,False
+3067,17.1.3 Informational,137.0,Scramble Walk,3,Scramble Walk,True,True,Informational,False
+3068,17.1.3 Informational,137.0,Please Push Your Bicycle Across The Overpass,6,Please Push Your Bicycle Across The Overpass (words & graphics),True,True,Informational,True
+3069,17.1.3 Informational,137.0,Please Push Your Bicycle Across The Underpass,2,Please Push Your Bicycle Across The Underpass (words & graphics),True,True,Informational,True
+3070,17.1.3 Informational,138.0,School Zone,14,School Zone,True,True,Informational,False
+3071,17.1.3 Informational,138.0,U-Turn. Passenger Pick-Up/Drop-Off Point,3,U-Turn. Passenger Pick-Up/Drop-Off Point,True,True,Informational,False
+3072,17.1.3 Informational,138.0,Exit,162,Exit (for Expressway),True,True,Informational,True
+3073,17.1.3 Informational,138.0,Change In Traffic Light Timing,225,Change In Traffic Light Timing,True,True,Informational,False
+3074,17.1.3 Informational,138.0,No Right Turn With Time Restriction,13,No Right Turn (With Time Restriction),True,True,Informational,False
+3075,17.1.3 Informational,138.0,"Do Not Cross, Please Use Overpass",3,"Do Not Cross, Please Use Overpass",True,True,Informational,False
+3076,17.1.3 Informational,138.0,Taxi Stop (With Directional Arrow),1,Taxi Stop (with directional arrow ),True,True,Informational,False
+3077,17.1.3 Informational,138.0,Overpass (To The Right),7,Overpass ( to the right),True,True,Informational,False
+3078,17.1.3 Informational,138.0,Underpass (To The Right),37,Underpass (to the right),True,True,Informational,False
+3080,17.1.3 Informational,138.0,One Way Street - Right,387,One Way Street - Right,True,True,Informational,False
+3081,17.1.3 Informational,138.0,Rain shelter - Right,11,Rain shelter - right,True,True,Informational,False
+3082,17.1.3 Informational,139.0,U -Turn 200 m Ahead,7,U-Turn 200 m Ahead,True,True,Informational,False
+3085,17.1.3 Informational,139.0,U -Turn 150 m Ahead,5,U-Turn 150 m Ahead,True,True,Informational,False
+3086,17.1.3 Informational,139.0,U -Turn 180 m Ahead,0,,True,False,Informational,False
+3087,17.1.3 Informational,139.0,Watch Out For U-turning Vehicles,50,Watch Out For U-Turning Vehicles,True,True,Informational,False
+3088,17.1.3 Informational,139.0,Area Under Camera Surveillance,45,Area Under Camera Surveillance (in words),True,True,Informational,True
+3089,17.1.3 Informational,139.0,No Cycling,6,No Cycling (words),True,True,Informational,True
+3095,17.1.3 Informational,139.0,Traffic Signals Not In Operation (With Time Restriction),6,Traffic Signals Not In Operation (with time restriction),True,True,Informational,False
+3096,17.1.3 Informational,139.0,Next U-Turn (With Distance),7,Next U-Turn XX m Ahead,True,True,Informational,True
+3097,17.1.3 Informational,139.0,Next U-Turn With Destination,0,,True,False,Informational,False
+3099,17.1.3 Informational,140.0,U-Turn 300m Ahead,6,U-Turn 300m Ahead,True,True,Informational,False
+3100,17.1.3 Informational,140.0,Next U -Turn 500m Ahead,4,Next U-Turn 500m Ahead,True,True,Informational,False
+3101,17.1.3 Informational,140.0,Watch Out For Traffic From The Right,3,Watch Out For Traffic From The Right,True,True,Informational,False
+3102,17.1.3 Informational,140.0,End of Viaduct,1,End of Viaduct,True,True,Informational,False
+3103,17.1.3 Informational,140.0,End of Viaduct 300m,1,End of Viaduct 300m,True,True,Informational,False
+3104,17.1.3 Informational,140.0,End of Viaduct 600m,1,End of Viaduct 600m,True,True,Informational,False
+3105,17.1.3 Informational,140.0,Road/Place KEEP LEFT,78,Road/Place KEEP LEFT,True,True,Informational,False
+3106,17.1.3 Informational,140.0,Motorcycles & Slower Traffic Keep Left,11,Motor Cycle & Slower Traffic Keep Left,True,True,Informational,True
+3107,17.1.3 Informational,140.0,No Through Road To Road/Place,5,No Through Road To Road/Place,True,True,Informational,False
+3108,17.1.3 Informational,140.0,Road/Place KEEP RIGHT,80,"Road/Place, KEEP RIGHT",True,True,Informational,False
+3109,17.1.3 Informational,140.0,Confirmation Sign (Place) - Right,513,Confirmation Sign (place ) - Right,True,True,Informational,False
+3110,17.1.3 Informational,140.0,Confirmation Sign (Road Name) - Left,1214,Confirmation Sign (Road Name) - Left,True,True,Informational,False
+3111,17.1.3 Informational,141.0,Advance Directional Sign (Map),56,Advance Directional Sign (map),True,True,Informational,False
+3112,17.1.3 Informational,141.0,MRT/Bus Interchange (To The Left),6,MRT/Bus Interchange (to the left),True,True,Informational,False
+3113,17.1.3 Informational,141.0,Curve Alignment Marker,6863,Curve Alignment Marker,True,True,Informational,False
+3114,17.1.3 Informational,141.0,Object Marker,345,Object Marker,True,True,Informational,False
+3115,17.1.3 Informational,141.0,Object Marker - Left,221,Object Marker (left),True,True,Informational,False
+3116,17.1.3 Informational,141.0,Object Marker - Right,169,Object Marker (right),True,True,Informational,False
+3117,17.1.3 Informational,141.0,Congestion Expected Ahead,9,Congestion Expected Ahead,True,True,Informational,False
+3118,17.1.3 Informational,141.0,Give Way To Vehicle Turning Right,0,,True,False,Informational,False
+3119,17.1.3 Informational,141.0,Give Way To Vehicle Turning Left,4,Give Way To Vehicle Turning Left,True,True,Informational,False
+3120,17.1.3 Informational,141.0,Give Way To Traffic On The Right,2,Give Way To Traffic on the Right,True,True,Informational,False
+3121,17.1.3 Informational,142.0,No Parking Except Authorised Vehicles,7,No Parking Except Authorised Vehicles,True,True,Informational,False
+3122,17.1.3 Informational,142.0,No Parking From 7.00 Am To 7.00pm,2,No Parking From 7.00 am To 7.00pm,True,True,Informational,False
+3123,17.1.3 Informational,142.0,No Parking with Time Restriction,0,,True,False,Informational,False
+3124,17.1.3 Informational,142.0,No Entry Except Authorised Vehicles,126,No Entry Except Authorised Vehicles,True,True,Informational,False
+3125,17.1.3 Informational,142.0,Beware of Fire Engine,0,,True,False,Informational,False
+3126,17.1.3 Informational,142.0,Caution Heavy Vehicles Parking Ahead,132,Caution Heavy Vehicles Parking Ahead,True,True,Informational,False
+3127,17.1.3 Informational,142.0,Watch Out For Traffic To Cross Safely,0,,True,False,Informational,False
+3128,17.1.3 Informational,142.0,No Reversing,0,,True,False,Informational,False
+3129,17.1.3 Informational,142.0,No U -Turn (In Words),96,No U-Turn (in words),True,True,Informational,False
+3130,17.1.3 Informational,142.0,Prepare To Stop,99,Prepare To Stop,True,True,Informational,False
+3131,17.1.3 Informational,142.0,MRT/Bus Interchange (To The Right),1,MRT/BUS Interchange (to the Right),True,True,Informational,False
+3132,17.1.3 Informational,142.0,Maximum Height Limit - 2.5m,5,Maximum Height Limit - 2.5m,True,True,Informational,False
+3133,17.1.3 Informational,142.0,Maximum Height Limit - 3.7m,22,Maximum Height Limit - 3.7m,True,True,Informational,False
+3134,17.1.3 Informational,143.0,School Zone Drive Carefully,446,School Zone Drive Carefully,True,True,Informational,False
+3135,17.1.3 Informational,143.0,Singapore Cars Please Top Up To ¾ Tank,9,Singapore Cars Please Top Up to 3/4 Tank,True,True,Informational,True
+3138,17.1.3 Informational,143.0,Expressway/Road (With Expressway Graphics),51,Expressway/Road ( with expressway graphic),True,True,Informational,True
+3139,17.1.3 Informational,143.0,Caution Heavy Vehicle Turning Out XX m Ahead,5,Caution Heavy Vehicle Turning Out XXm Ahead,True,True,Informational,False
+3142,17.1.3 Informational,143.0,Park & Ride (Graphics) -Left,16,Park & Ride (graphic) Left,True,True,Informational,True
+3143,17.1.3 Informational,143.0,Park & Ride Confirmation Sign-Left,29,Park & Ride Confirmation Sign - Left,True,True,Informational,False
+3144,17.1.3 Informational,143.0,Carpark Confirmation Sign (Left),91,Carpark Confirmation Sign - Left,True,True,Informational,False
+3145,17.1.3 Informational,143.0,Traffic Signals In Operation (With Time Restriction),12,Traffic Signal In Operation (with time restriction),True,True,Informational,True
+3146,17.1.3 Informational,143.0,Carpark Keep Left,3,Carpark Keep Left,True,True,Informational,False
+3147,17.1.3 Informational,143.0,Beware of Vehicles Turning Left,0,,True,False,Informational,False
+3148,17.1.3 Informational,143.0,Caution Heavy Vehicles Turning Ahead,21,Caution Heavy Vehicles Turning Ahead,True,True,Informational,False
+3149,17.1.3 Informational,143.0,U-Turn Use (Road/Place/Carpark),0,,True,False,Informational,False
+3150,17.1.3 Informational,144.0,End of Road XX m Ahead,4,End of Road XX m Ahead,True,True,Informational,False
+3151,17.1.3 Informational,144.0,Directional Sign (To Place/Road Use Road ),53,Directional sign (Place/Road use Road),True,True,Informational,True
+3152,17.1.3 Informational,144.0,Cross Safely Use Pedestrian Crossing,4,Cross Safely Use Pedestrian Crossing,True,True,Informational,False
+3153,17.1.3 Informational,144.0,Road/Place U-Turn Ahead,4,Road/Place U-turn Ahead),True,True,Informational,False
+3154,17.1.3 Informational,144.0,U-Turn to Road/Place,8,U-Turn to Road/place,True,True,Informational,False
+3155,17.1.3 Informational,144.0,Advance Directional sign (45 Degree Arrow Left),88,Advance Directional Sign - Road Name (with 45 deg Left arrow),True,True,Informational,True
+3156,17.1.3 Informational,144.0,Advance Directional sign (45 Degree Arrow Right),10,Advance Directional Sign - Road Name (with 45 deg Right arrow),True,True,Informational,True
+3157,17.1.3 Informational,144.0,Give Way to Buses Exiting (Graphic),156,Give Way to Buses Exiting (graphic),True,True,Informational,False
+3158,17.1.3 Informational,144.0,Give Way to Buses Exiting (Words),145,Give Way to Buses Exiting (words),True,True,Informational,False
+3159,17.1.3 Informational,144.0,Place of Interest (Confirmation Sign)- Right,55,Place of Interest (confirmation sign) - Right,True,True,Informational,False
+3160,17.1.3 Informational,144.0,Malaysian Lorries Keep Left,1,Malaysian Lorries Keep Left,True,True,Informational,False
+3161,17.1.3 Informational,144.0,Motorcyclists To Woodlands Checkpoint Use BKE,16,Motorcyclists To Woodlands Checkpoint Use BKE,True,True,Informational,False
+3162,17.1.3 Informational,144.0,HDB Town (With Distance),1,HDB Town XXm Ahead,True,True,Informational,True
+3163,17.1.3 Informational,144.0,Place (With Directional Arrow),86,Place (with directional arrow),True,True,Informational,False
+3164,17.1.3 Informational,145.0,Singapore Cars $500 Fine,7,Singapore Cars Fine $500,True,True,Informational,True
+3165,17.1.3 Informational,145.0,Please Top-Up Autopass Card or Cashcard,26,Please Top-up Autopass Card or Cashcard,True,True,Informational,False
+3166,17.1.3 Informational,145.0,Give Way to Buses,4,Give Way to Buses,True,True,Informational,False
+3167,17.1.3 Informational,145.0,Caution Heavy Vehicles Crossing Ahead,0,,True,False,Informational,False
+3168,17.1.3 Informational,145.0,No Through Road Ahead And Side Road On The Left,8,No Through Road Ahead & On Side Road To Left,True,True,Informational,True
+3169,17.1.3 Informational,145.0,"Do Not Cross, Please Use Crossing",3,Do Not Cross Please Use Crossing,True,True,Informational,False
+3170,17.1.3 Informational,145.0,Directional Sign,120,Directional Sign,True,True,Informational,False
+3171,17.1.3 Informational,145.0,Lane Indication Ahead -2 Lanes (Arrow Markings Shall Tally With Site Condition),96,Lane  Indication Ahead ( 2 Lanes),True,True,Informational,True
+3172,17.1.3 Informational,145.0,Lane Indication Ahead - 4 Lanes (Arrow Markings Shall Tally With Site Condition),54,Lane Indication Ahead ( 4 Lanes),True,True,Informational,True
+3173,17.1.3 Informational,145.0,No Parking/Waiting Strictly For Map Reading Only,4,No  Parking/waiting Strictly for map reading only,True,True,Informational,False
+3174,17.1.3 Informational,145.0,Rental of ERP In-Vehicle Units,7,Rental of ERP in-vehicle units,True,True,Informational,False
+3175,17.1.3 Informational,145.0,Road/Place Turn Left,4,Road/Place Turn Left,True,True,Informational,False
+3176,17.1.3 Informational,145.0,Vehicles Parking Ahead,1,Vehicles Parking Ahead,True,True,Informational,False
+3177,17.1.3 Informational,145.0,No Access to Road/Place,5,No Access To Road/Place,True,True,Informational,False
+3178,17.1.3 Informational,146.0,Confirmation Sign (Place) - Left,986,Confirmation Sign (Place) - Left,True,True,Informational,False
+3179,17.1.3 Informational,146.0,Confirmation Sign (Road/Street) - Right,313,Confirmation Sign (Road Name) - Right,True,True,Informational,True
+3180,17.1.3 Informational,146.0,Place of Interest (Confirmation Sign) - Left,82,Place of Interest (Confirmation sign) - Left,True,True,Informational,False
+3181,17.1.3 Informational,146.0,Watch Out For Traffic Before Turning,2,Watch out for Traffic Before Turning,True,True,Informational,False
+3182,17.1.3 Informational,146.0,Autopass Card/Cash Card Top Up,22,Autopass  Card/Cash Card Top-up,True,True,Informational,False
+3183,17.1.3 Informational,146.0,End Of Restricted Zone Ahead,8,End of Restricted  Zone Ahead,True,True,Informational,False
+3184,17.1.3 Informational,146.0,End Of Restricted Zone (Arrow Left),14,End of Restricted  Zone - Left,True,True,Informational,True
+3185,17.1.3 Informational,146.0,End Of Restricted Zone (Arrow Right),8,End of Restricted  Zone - Right,True,True,Informational,True
+3186,17.1.3 Informational,146.0,U-Turn to Road/Place XX m Ahead,3,U-Turn to Road/Place XX m Ahead,True,True,Informational,False
+3187,17.1.3 Informational,146.0,Road/Place TURN RIGHT,10,Road/Place TURN RIGHT,True,True,Informational,False
+3188,17.1.3 Informational,146.0,U-Turn KEEP RIGHT,22,U-Turn KEEP RIGHT,True,True,Informational,False
+3189,17.1.3 Informational,146.0,Alternate U-Turn at Paterson Hill/Grange Road,1,Alternate U-Turn At Paterson Hill/Grange Rd,True,True,Informational,True
+3190,17.1.3 Informational,146.0,Tow Away Zone,11,Tow Away Zone,True,True,Informational,False
+3191,17.1.3 Informational,146.0,Stop And Give Way To Main Road Traffic,2,Stop and Give Way to Main Road Traffic,True,True,Informational,False
+3192,17.1.3 Informational,147.0,Please Give Way To Reversing Buses,1,Please Give Way To Reversing Buses,True,True,Informational,False
+3193,17.1.3 Informational,147.0,Road Ends XX m Ahead,3,Road Ends XXm Ahead,True,True,Informational,False
+3194,17.1.3 Informational,147.0,Watch Out For Vehicles On The Left,5,Watch Out For Vehicles On The Left,True,True,Informational,False
+3195,17.1.3 Informational,147.0,Max Height Limit 3.0m,8,Max Height Limit 3.0m,True,True,Informational,False
+3196,17.1.3 Informational,147.0,Heavy Vehicle Park Entrance/Exit XX m Ahead,3,Heavy Vehicle Park Entrance/Exit XXm Ahead,True,True,Informational,False
+3197,17.1.3 Informational,147.0,No Through Road Ahead and On Side Road To The Right,5,No Through Road Ahead And On Side Road To The Right,True,True,Informational,False
+3198,17.1.3 Informational,147.0,Expressway (Confirmation sign) -Left,114,Expressway (Confirmation Sign) - Left,True,True,Informational,False
+3199,17.1.3 Informational,147.0,Expressway (Confirmation sign) - Right,78,Expressway (Confirmation Sign) - Right,True,True,Informational,False
+3200,17.1.3 Informational,147.0,Please Use Underpass At,2,Please Use Underpass At,True,True,Informational,False
+3201,17.1.3 Informational,147.0,Community Centre/Club (Left),133,Community Centre/Club (left),True,True,Informational,False
+3202,17.1.3 Informational,147.0,Police Post (Left),93,Police Post (left),True,True,Informational,False
+3203,17.1.3 Informational,147.0,HDB Neighbourhood Map,34,HDB Neighbourhood Map,True,True,Informational,False
+3204,17.1.3 Informational,147.0,Cars & Motorcyclists KEEP RIGHT,2,Cars & Motorcyclists  KEEP RIGHT,True,True,Informational,False
+3205,17.1.3 Informational,147.0,To Tuas Checkpoint To City,2,To Tuas Checkpoint To City,True,True,Informational,False
+3206,17.1.3 Informational,147.0,Alternative Route To BKE,4,Alternative Route To BKE,True,True,Informational,False
+3207,17.1.3 Informational,148.0,Look Out For U-Turn Vehicles,3,Look Out For U-Turn Vehicles,True,True,Informational,False
+3208,17.1.3 Informational,148.0,Roundabout,27,Roundabout,True,True,Informational,False
+3209,17.1.3 Informational,148.0,Airport,1,Airport,True,True,Informational,False
+3210,17.1.3 Informational,148.0,Public Carpark Ahead,2,Public Carpark Ahead,True,True,Informational,False
+3211,17.1.3 Informational,148.0,Switch Off Engine While Waiting,1,Switch Off Engine While Waiting,True,True,Informational,False
+3212,17.1.3 Informational,148.0,Overpass - confirmation sign (Right),1,Overpass - confirmation sign (right),True,True,Informational,False
+3213,17.1.3 Informational,148.0,Look Out For Traffic Turning Into SGH,0,,True,False,Informational,False
+3214,17.1.3 Informational,148.0,Wheelchair (Handicap Sign),178,Wheelchair (Handicap sign),True,True,Informational,False
+3215,17.1.3 Informational,148.0,Alternative Route To ECP Via Keppel Rd,2,Alternative Route To ECP Via Keppel Rd,True,True,Informational,False
+3216,17.1.3 Informational,148.0,Overpass - Confirmation Sign (right),1,Overpass - confirmation sign (left),True,True,Informational,True
+3217,17.1.3 Informational,148.0,Alternative Right Turn Access Ahead,1,Alternative Right Turn Access Ahead,True,True,Informational,False
+3218,17.1.3 Informational,148.0,East Camp (Ahead arrow),2,East Camp (Ahead arrow),True,True,Informational,False
+3219,17.1.3 Informational,148.0,East Camp (Left arrow),0,,True,False,Informational,False
+3220,17.1.3 Informational,148.0,East Camp (Right arrow),0,,True,False,Informational,False
+3221,17.1.3 Informational,148.0,IN (Arrow To The Left),1,IN (arrow to left),True,True,Informational,True
+3222,17.1.3 Informational,149.0,IN (Arrow To The Right),1,IN (arrow to right),True,True,Informational,True
+3223,17.1.3 Informational,149.0,Advance Directional sign - Road Name (Arrow Ahead),42,Advance Directional Sign - Road Name (Ahead arrow),True,True,Informational,True
+3224,17.1.3 Informational,149.0,Advance Directional sign - Road Name (Arrow Left),85,Advance Directional Sign - Road Name (Left arrow),True,True,Informational,True
+3225,17.1.3 Informational,149.0,Advance Directional sign -Road Name (Arrow Right),38,Advance Directional Sign - Road Name (Right arrow),True,True,Informational,True
+3226,17.1.3 Informational,149.0,Give Way To Pedestrians And Main Road Traffic,0,,True,False,Informational,False
+3227,17.1.3 Informational,149.0,ERP At CTE (City/PIE),3,ERP At CTE (City/PIE),True,True,Informational,False
+3228,17.1.3 Informational,149.0,Carpark - Confirmation sign- Right,25,Carpark- Confirmation sign (Right),True,True,Informational,False
+3229,17.1.3 Informational,149.0,ERP Ahead,8,ERP Ahead,True,True,Informational,False
+3230,17.1.3 Informational,149.0,Heavy Vehicle Park Entrance Ahead,1,Heavy Vehicle Park Entrance Ahead,True,True,Informational,False
+3231,17.1.3 Informational,149.0,Heavy Vehicle Park Exit Ahead,0,,True,False,Informational,False
+3232,17.1.3 Informational,149.0,Flashing Aviation Lights Ahead,1,Flashing Aviation Lights Ahead,True,True,Informational,False
+3233,17.1.3 Informational,149.0,Bus Lane (Full Day),25,Bus Lane (full day),True,True,Informational,False
+3234,17.1.3 Informational,149.0,Lane Indication Ahead (Five Lanes),58,Lane Indication Ahead (5 lanes),True,True,Informational,True
+3235,17.1.3 Informational,149.0,No Right Turn To Road/Place,3,No Right Turn To Road/Place,True,True,Informational,False
+3236,17.1.3 Informational,149.0,Exit (Confirmation Sign) -Left,16,Exit (confirmation sign) - Left,True,True,Informational,False
+3237,17.1.3 Informational,150.0,Alternative Route To Road,12,Alternative Route To Road,True,True,Informational,False
+3238,17.1.3 Informational,150.0,Central Expressway,0,,True,False,Informational,False
+3239,17.1.3 Informational,150.0,School Zone Drive Carefully SLOW DOWN,21,School Zone Drive Carefully Slow Down,True,True,Informational,False
+3240,17.1.3 Informational,150.0,More Car Parking Lots At Place Name,1,More Car Parking Lots At Place Name,True,True,Informational,False
+3241,17.1.3 Informational,150.0,Give Way To Pedestrians,53,Give Way To Pedestrians,True,True,Informational,False
+3242,17.1.3 Informational,150.0,Lane Indication For Expressway (With Single Left Turn Arrow),0,,True,False,Informational,False
+3243,17.1.3 Informational,150.0,Lane Indication For Expressway (With Double Left Turn Arrows),7,Lane Indication For Expressway  (with double left turn arrows),True,True,Informational,False
+3244,17.1.3 Informational,150.0,No Parking On Turf,8,No Parking On Turf,True,True,Informational,False
+3245,17.1.3 Informational,150.0,Orchard Road,1,Orchard Road,True,True,Informational,False
+3246,17.1.3 Informational,150.0,Motorcycle (Graphic),4,Motorcycle (graphic),True,True,Informational,False
+3247,17.1.3 Informational,150.0,Motorcycle Keep Left,2,Motorcycle Keep Left,True,True,Informational,False
+3248,17.1.3 Informational,150.0,Motor Car Keep Right,1,Motor Car Keep Right,True,True,Informational,False
+3249,17.1.3 Informational,150.0,Lane Indication For Motor Cycle/ Motor Car,2,Lane Indication for Motor Cycle/ Motor Car,True,True,Informational,False
+3250,17.1.3 Informational,150.0,Please Get Your Autopass / Cashcard Ready,1,Please Get Your Autopass/Cashcard Ready,True,True,Informational,False
+3251,17.1.3 Informational,150.0,Toll Charges Information,1,Toll Charges Information,True,True,Informational,False
+3252,17.1.3 Informational,151.0,Please Switch-Off Your Engine,1,Please Switch-Off Your Engine,True,True,Informational,False
+3253,17.1.3 Informational,151.0,Singapore Cars with 3/4 tank graphic,3,Singapore Cars with 3/4 tank graphic,True,True,Informational,False
+3254,17.1.3 Informational,151.0,Woodlands Crossing,1,Woodlands Crossing,True,True,Informational,False
+3255,17.1.3 Informational,151.0,Cars KEEP LEFT,1,Cars KEEP LEFT,True,True,Informational,False
+3256,17.1.3 Informational,151.0,Lorries & Buses KEEP RIGHT,1,Lorries & Buses KEEP RIGHT,True,True,Informational,False
+3257,17.1.3 Informational,151.0,Underpass - Confirmation Sign (Right),5,Underpass - confirmation sign (right),True,True,Informational,False
+3258,17.1.3 Informational,151.0,Underpass - Confirmation Sign (Left),7,Underpass - confirmation sign (left),True,True,Informational,False
+3259,17.1.3 Informational,151.0,ERP At AYE(ECP) 6km,2,ERP At AYE(ECP) 6km,True,True,Informational,False
+3260,17.1.3 Informational,151.0,Camera Zone,128,Camera Zone,True,True,Informational,False
+3261,17.1.3 Informational,151.0,U-Turn At (Road/Place Name),2,U-Turn At (Road/Place Name),True,True,Informational,False
+3262,17.1.3 Informational,151.0,Use U-Turn 100 m Ahead,4,Use U-Turn  100 m Ahead,True,True,Informational,False
+3263,17.1.3 Informational,151.0,No Right Turn To (Road Name) with Time Restriction,7,No Right Turn To (Road Name) with Time Restriction,True,True,Informational,False
+3264,17.1.3 Informational,151.0,URA Carpark Only,1,URA Carpark Only,True,True,Informational,False
+3265,17.1.3 Informational,151.0,End Of Restricted Zone After Canning Walk,0,,True,False,Informational,False
+3266,17.1.3 Informational,151.0,MRT Underpass (With Directional Arrow),0,,True,False,Informational,False
+3267,17.1.3 Informational,152.0,U-Turn 500m Ahead,3,U-Turn 500m Ahead,True,True,Informational,False
+3268,17.1.3 Informational,152.0,Leading To Road/Place,6,Leading To Road/ Place,True,True,Informational,False
+3269,17.1.3 Informational,152.0,Alternative Route To Place Name,9,Alternative Route To Place Name,True,True,Informational,False
+3270,17.1.3 Informational,152.0,Park & Ride (graphics) - Right,6,Park & Ride (graphics) Right,True,True,Informational,False
+3271,17.1.3 Informational,152.0,Park & Ride Confirmation Sign- Right,5,Park & Ride Confirmation Sign - Right,True,True,Informational,False
+3272,17.1.3 Informational,152.0,Watch Out For Vehicles From Access Road,1,Watch Out For Vehicles From Access Road,True,True,Informational,False
+3273,17.1.3 Informational,152.0,MRT Station (Confirmation Sign) - Left,4,Confirmation Sign (MRT Station ) - Left,True,True,Informational,True
+3274,17.1.3 Informational,152.0,MRT Station (Confirmation Sign) - Left,4,Confirmation Sign (MRT Station ) - Right,True,True,Informational,True
+3275,17.1.3 Informational,152.0,Road XXm Ahead,3,Road  XX m Ahead,True,True,Informational,False
+3276,17.1.3 Informational,152.0,Motorcyclist To Woodlands Checkpoint Use BKE Via SLE,5,Motorcyclist To Woodlands Checkpoint Use BKE Via SLE,True,True,Informational,False
+3277,17.1.3 Informational,152.0,Left Turn Only To ECP (Changi Airport),1,Left Turn Only To ECP (Changi Airport),True,True,Informational,False
+3278,17.1.3 Informational,152.0,Please Push Your Bicycle Across The Underpass,17,Please Push Your Bicycle Across The Underpass (words),True,True,Informational,True
+3279,17.1.3 Informational,152.0,No U-Turn with time restriction,1,No U-Turn with time restriction,True,True,Informational,False
+3280,17.1.3 Informational,152.0,SLOW DOWN Pedestrians Ahead,2,SLOW DOWN Pedestrians Ahead,True,True,Informational,False
+3281,17.1.3 Informational,152.0,To PIE Use BKE via Dairy Farm Road Keep Left,0,,True,False,Informational,False
+3282,17.1.3 Informational,153.0,To PIE Use BKE via Dairy Farm Road Keep Right,0,,True,False,Informational,False
+3283,17.1.3 Informational,153.0,More Parking Lots,5,More Parking Lots,True,True,Informational,False
+3284,17.1.3 Informational,153.0,Bus Stopping Ahead,5,Bus Stopping Ahead,True,True,Informational,False
+3285,17.1.3 Informational,153.0,Lane Indication Ahead (1 lane),5,Lane  Indication Ahead ( 1 Lane),True,True,Informational,False
+3286,17.1.3 Informational,153.0,Caution Look Out For U-Turning Vehicles,3,Caution Look Out For U-Turning Vehicles,True,True,Informational,False
+3287,17.1.3 Informational,153.0,EXIT with Turn Right Ahead arrow,1,EXIT with Turn Right Ahead arrow,True,True,Informational,False
+3288,17.1.3 Informational,153.0,ERP At Slip Road To CTE (City),0,,True,False,Informational,False
+3289,17.1.3 Informational,153.0,ERP after Tunnel with Time plate,3,ERP After Tunnel with Time plate,True,True,Informational,False
+3290,17.1.3 Informational,153.0,CAUTION GIVE WAY To Pedestrians,0,,True,False,Informational,False
+3291,17.1.3 Informational,153.0,Stop When Red Light Is On,1,Stop When Red Light Is On,True,True,Informational,False
+3292,17.1.3 Informational,153.0,Please Use Pedestrian Crossing at Traffic Light Junction,4,Please Use Pedestrian Crossing at Traffic Light Junction,True,True,Informational,False
+3293,17.1.3 Informational,153.0,Place Name XXm,9,Place Name XXm,True,True,Informational,False
+3294,17.1.3 Informational,153.0,Road Name XXm,10,Road Name XXm,True,True,Informational,False
+3295,17.1.3 Informational,153.0,Directional sign at Changi Airport,0,,True,False,Informational,False
+3296,17.1.3 Informational,154.0,Please Use Vehicular Bridge to cross Airport Boulevard,0,,True,False,Informational,False
+3297,17.1.3 Informational,154.0,No Parking Except For SCDF Vehicles,1,No Parking Except For SCDF Vehicles,True,True,Informational,False
+3298,17.1.3 Informational,154.0,Caution Buses Reserving Ahead,5,Caution Buses Reserving Ahead,True,True,Informational,False
+3299,17.1.3 Informational,154.0,U -Turn to CTE,1,U-Turn to CTE,True,True,Informational,False
+3300,17.1.3 Informational,154.0,Look Out For Oncoming Traffic,4,Look Out For Oncoming Traffic,True,True,Informational,False
+3301,17.1.3 Informational,154.0,Bus Lane (operating time),105,Bus Lane (operating time),True,True,Informational,False
+3302,17.1.3 Informational,154.0,Reverse Traffic,2,Reverse Traffic,True,True,Informational,False
+3303,17.1.3 Informational,154.0,Switch On Headlights,2,Switch On Headlights,True,True,Informational,False
+3304,17.1.3 Informational,154.0,No Through Road To Mount Faber,0,,True,False,Informational,False
+3305,17.1.3 Informational,154.0,No Walking Within Bus Park,15,No Walking Within Bus Park,True,True,Informational,False
+3306,17.1.3 Informational,154.0,Alternative Route To TPE,8,Alternative Route To TPE,True,True,Informational,False
+3307,17.1.3 Informational,154.0,Vehicles with 3 or more axles to Jurong Island KEEP LEFT,1,Vehicles with 3 or more axles to Jurong Island KEEP LEFT,True,True,Informational,False
+3308,17.1.3 Informational,154.0,No Entry Except Public Buses,2,No Entry Except Public Buses,True,True,Informational,False
+3309,17.1.3 Informational,155.0,No Through Road on Road to the right,5,No Through Road on road to the right,True,True,Informational,False
+3310,17.1.3 Informational,155.0,Pedestrian Use Steps (graphic),1,Pedestrian use steps (graphic),True,True,Informational,False
+3311,17.1.3 Informational,155.0,Ave 12 (Part) Closed,1,Ave 12 (Part) Closed,True,True,Informational,False
+3312,17.1.3 Informational,155.0,LED Lane use indicator (on tunnel roof),624,LED Lane use indicator (on tunnel roof),True,True,Informational,False
+3313,17.1.3 Informational,155.0,Advance directional sign (EXIT),19,EXIT - Advance directional sign,True,True,Informational,True
+3314,17.1.3 Informational,155.0,Directional Arrow Down,3,Directional Arrow ( pointing down),True,True,Informational,True
+3315,17.1.3 Informational,155.0,Watch Out For Pedestrians,34,Watch Out For Pedestrians,True,True,Informational,False
+3316,17.1.3 Informational,155.0,ECP (CHANGI) 45 degrees arrow left,0,,True,False,Informational,False
+3317,17.1.3 Informational,155.0,ECP (CITY) 45 degrees arrow right,0,,True,False,Informational,False
+3318,17.1.3 Informational,155.0,To Tunnel,1,To Tunnel,True,True,Informational,False
+3319,17.1.3 Informational,155.0,Lane Indication Ahead (6 lanes),8,Lane Indication Ahead (6 lanes),True,True,Informational,False
+3320,17.1.3 Informational,155.0,Narrow Lanes Ahead,1,Narrow Lanes Ahead,True,True,Informational,False
+3321,17.1.3 Informational,155.0,Confirmation sign - KPE (PIE) - left,3,Confirmation sign - KPE (PIE),True,True,Informational,True
+3322,17.1.3 Informational,155.0,Advance Directional Sign KPE (electronic sign),2,Advance Directional Sign KPE (PIE),True,True,Informational,True
+3323,17.1.3 Informational,155.0,Left Lane To Bartley Rd/Upp Serangoon Rd Only,0,,True,False,Informational,False
+3324,17.1.3 Informational,156.0,Please Push Bicycle Across,22,Please Push Bicycle Across,True,True,Informational,False
+3325,17.1.3 Informational,156.0,Safety Reminder,21,Safety Reminder,True,True,Informational,False
+3326,17.1.3 Informational,156.0,Advance Directional Sign - Places of Interest (Left Arrow),19,Advance Directional Sign - Places of Interest (Left arrow),True,True,Informational,False
+3327,17.1.3 Informational,156.0,Advance Directional Sign - Places of Interest (Right Arrow),15,Advance Directional Sign - Places of Interest (Right arrow),True,True,Informational,False
+3328,17.1.3 Informational,156.0,Advance Directional Sign - Places of Interest (Ahead Arrow),8,Advance Directional Sign - Places of Interest (Ahead arrow),True,True,Informational,False
+3329,17.1.3 Informational,156.0,No Parking On Turf (graphic),3,No Parking On Turf (graphic),True,True,Informational,False
+3330,17.1.3 Informational,156.0,Advance Directional Sign - Places (Left arrow),42,Advance Directional Sign - Places (Left arrow),True,True,Informational,False
+3331,17.1.3 Informational,156.0,Advance Directional Sign - Places (Right arrow),30,Advance Directional Sign - Places (Right arrow),True,True,Informational,False
+3332,17.1.3 Informational,156.0,Advance Directional Sign - Places (Ahead arrow),39,Advance Directional Sign - Places (Ahead arrow),True,True,Informational,False
+3333,17.1.3 Informational,156.0,Underpass (graphic),3,Underpass (words & graphics),True,True,Informational,True
+3334,17.1.3 Informational,156.0,Cyclists Ahead,190,Cyclists Ahead (words & graphic),True,True,Informational,True
+3335,17.1.3 Informational,156.0,No Riding Of Bicycle & Motorcycle,3,No Riding Of Bicycle & Motorcycle,True,True,Informational,False
+3336,17.1.3 Informational,156.0,BEWARE OF TRAFFIC,19,BEWARE OF TRAFFIC,True,True,Informational,False
+3337,17.1.3 Informational,156.0,BARRIER,2,BARRIER,True,True,Informational,False
+3338,17.1.3 Informational,157.0,ERP At ECP(City)/AYE,1,ERP At ECP (City)/AYE,True,True,Informational,False
+3339,17.1.3 Informational,157.0,Give Way To Fire Engine,1,Give Way To Fire Engine,True,True,Informational,False
+3340,17.1.3 Informational,157.0,Concealed Entrance And Exit Ahead,4,Concealed Entrance And Exit Ahead,True,True,Informational,False
+3341,17.1.3 Informational,157.0,Alternative U-Turn Ahead,1,Alternative U-Turn Ahead,True,True,Informational,False
+3342,17.1.3 Informational,157.0,Place Ahead,5,Place with Ahead arrow,True,True,Informational,True
+3343,17.1.3 Informational,157.0,ERP at Crawford St (Republic Ave),2,ERP at Crawford St (Republic Ave),True,True,Informational,False
+3344,17.1.3 Informational,157.0,ERP At Entry To ECP (CITY/AYE),0,,True,False,Informational,False
+3345,17.1.3 Informational,157.0,Lane Indication Ahead (Waiting Lanes Ahead)(Arrow Left),2,Lane Indication Ahead ( waiting lanes) - Left,True,True,Informational,True
+3346,17.1.3 Informational,157.0,Watch Out For Vehicle Exiting Ahead,2,Watch Out For Vehicle Exiting Ahead,True,True,Informational,False
+3347,17.1.3 Informational,157.0,OUT (with left/right arrow),1,OUT (with left/right arrow),True,True,Informational,False
+3348,17.1.3 Informational,157.0,SCHOOL CHILDREN CROSSING AHEAD,1,SCHOOL CHILDREN CROSSING AHEAD,True,True,Informational,False
+3349,17.1.3 Informational,157.0,Roads Junction - Directional sign,2,Directional sign - Roads Junction,True,True,Informational,True
+3350,17.1.3 Informational,157.0,Queue Here For Taxi (arrow right),1,Queue Here For Taxi (arrow Right),True,True,Informational,False
+3351,17.1.3 Informational,157.0,No Parking of Lorry,2,No Parking of Lorry,True,True,Informational,False
+3352,17.1.3 Informational,157.0,U-Turn Ahead To Public Carpark,1,U-Turn Ahead To Public Carpark,True,True,Informational,False
+3353,17.1.3 Informational,158.0,U-turn & To Car Park KEEP RIGHT,0,,True,False,Informational,False
+3354,17.1.3 Informational,158.0,Concealed Exit/Entrance Ahead,1,Concealed Exit/Entrance Ahead,True,True,Informational,False
+3355,17.1.3 Informational,158.0,Watch out for Vehicles,98,Watch Out For Vehicles,True,True,Informational,False
+3356,17.1.3 Informational,158.0,No Access To Kg Java Rd Via Hampshire Rd On Sundays Between 6pm-11.00pm,3,No Access To Kg Java Rd Via Hamphire Rd On Sundays Between 6pm-11.00pm,True,True,Informational,True
+3357,17.1.3 Informational,158.0,Condominiums/Side Roads KEEP LEFT,1,Condominiums/Side Roads KEEP LEFT,True,True,Informational,False
+3358,17.1.3 Informational,158.0,Taxi Stand at Bus Stop,0,,True,False,Informational,False
+3359,17.1.3 Informational,158.0,Verdun Rd (arrow left),1,Verdun Rd (arrow left),True,True,Informational,False
+3360,17.1.3 Informational,158.0,Verdun Rd (arrow right),3,Verdun Rd (arrow right),True,True,Informational,False
+3361,17.1.3 Informational,158.0,Verdun Rd Use Desker Rd (arrow Left),3,Verdun Rd Use Desker Rd (arrow Left),True,True,Informational,False
+3362,17.1.3 Informational,158.0,Verdun Rd Use Desker Rd (arrow Right),1,Verdun Rd Use Desker Rd (arrow Right),True,True,Informational,False
+3363,17.1.3 Informational,158.0,Verdun Rd Use Desker Rd (arrow Ahead),4,Verdun Rd Use Desker Rd (arrow Ahead),True,True,Informational,False
+3364,17.1.3 Informational,158.0,Exit to Sungei Rd (arrow Right),3,Exit to Sungei Rd (arrow Right),True,True,Informational,False
+3365,17.1.3 Informational,158.0,Exit to Sungei Rd (arrow Ahead),1,Exit to Sungei Rd (arrow Ahead),True,True,Informational,False
+3366,17.1.3 Informational,158.0,Alternative Route to Balestier Rd Use Race Course Rd (arrow Left),0,,True,False,Informational,False
+3367,17.1.3 Informational,158.0,Alternative Route to Balestier Rd Use Race Course Rd (arrow Ahead),0,,True,False,Informational,False
+3368,17.1.3 Informational,159.0,Alternative Route to Kitchener Rd Use Clive St (arrow Ahead),0,,True,False,Informational,False
+3369,17.1.3 Informational,159.0,Alternative Route to Kitchener Rd Use Clive St via Sungei Rd (arrow Right),1,Alternative Route to Kitchener Rd Use Clive St via Sungei Rd (arrow Right),True,True,Informational,False
+3370,17.1.3 Informational,159.0,Alternative Route to Kitchener Rd Use Clive St via Sungei Rd (arrow Ahead),1,Alternative Route to Kitchener Rd Use Clive St via Sungei Rd (arrow Ahead),True,True,Informational,False
+3371,17.1.3 Informational,159.0,Alternative Route to Kitchener Rd Use Clive St via Sungei Rd (U-Turn),0,,True,False,Informational,False
+3372,17.1.3 Informational,159.0,Direction Of Temporary Pedestrian Route (arrow to right),2,Direction of Pedestrian Route (arrow to the Right),True,True,Informational,True
+3373,17.1.3 Informational,159.0,NO RIGHT TURN FOR SAF VEHICLES,1,NO RIGHT TURN FOR SAF VEHICLES,True,True,Informational,False
+3374,17.1.3 Informational,159.0,Alternative Route - Farrer Rd (Adam Rd),0,,True,False,Informational,False
+3375,17.1.3 Informational,159.0,Modified Lane Indication (4 lanes),7,Modified Lane Indication (4 lanes),True,True,Informational,False
+3376,17.1.3 Informational,159.0,Bus Lane AHEAD,5,Bus Lane AHEAD,True,True,Informational,False
+3377,17.1.3 Informational,159.0,Left Turn/Right Turn Only,5,Left Turn/Right Turn Only,True,True,Informational,False
+3378,17.1.3 Informational,159.0,Confirmation Sign - SLE (BKE) - Right,4,Confirmation Sign - SLE (BKE) - Right,True,True,Informational,False
+3379,17.1.3 Informational,159.0,Carpark Confirmation Sign - Right,2,Carpark Confirmation Sign - Right,True,True,Informational,False
+3380,17.1.3 Informational,159.0,Please Push Your Bicycle Across The Overpass,15,Please Push Your Bicycle Across The Overpass,True,True,Informational,False
+3381,17.1.3 Informational,159.0,Cycling Prohibited,5,Cyling Prohibited,True,True,Informational,True
+3382,17.1.3 Informational,160.0,Watch Out For Buses On Right,3,Watch Out For Buses On Right,True,True,Informational,False
+3383,17.1.3 Informational,160.0,Alternative Route To Balestier Rd Use Shan Rd,1,Alternative Route To Balestier Rd Use Shan Rd (arrow right),True,True,Informational,True
+3384,17.1.3 Informational,160.0,Dismount & Push Bicycle,53,Dismount & Push Bicycle,True,True,Informational,False
+3385,17.1.3 Informational,160.0,ERP At CTE (City/PIE) 11km & 9km,0,,True,False,Informational,False
+3386,17.1.3 Informational,160.0,Give Way to Buses Exiting (word & graphic),210,Give Way to Buses Exiting (word & graphic),True,True,Informational,False
+3387,17.1.3 Informational,160.0,EXIT No (with 45 degree arrow left),5,EXIT No (with 45 degree arrow left),True,True,Informational,False
+3388,17.1.3 Informational,160.0,Brickland Rd (KJE) Use U-turn 650m AHEAD,0,,True,False,Informational,False
+3389,17.1.3 Informational,160.0,Directional sign to Tampines Rd/KPE/ECP,9,Directional sign to Tampines Rd/KPE/ECP,True,True,Informational,False
+3390,17.1.3 Informational,160.0,Directional sign to Upp Paya Lebar Rd/Hougang Ave 3/ Tampines Ave 10/Bedok North Rd,4,Directional sign to Upp Paya Lebar Rd/Hougang Ave 3/Tampines Ave 10/Bedok North Rd,True,True,Informational,False
+3391,17.1.3 Informational,160.0,1 Taxi Only,0,,True,False,Informational,False
+3392,17.1.3 Informational,160.0,2 Taxis Only,17,2 Taxis Only,True,True,Informational,False
+3393,17.1.3 Informational,160.0,3 Taxis Only,0,,True,False,Informational,False
+3394,17.1.3 Informational,160.0,4 Taxis Only,0,,True,False,Informational,False
+3395,17.1.3 Informational,160.0,5 Taxis Only,0,,True,False,Informational,False
+3396,17.1.3 Informational,161.0,"Advance directional sign - Road, Exit XX with 45 degree arrow Left",38,"Advance Directional Sign - Road, ExitT XX with 45 degrees Left arrow",True,True,Informational,True
+3397,17.1.3 Informational,161.0,"Advance directional sign - Road, Exit XX with down arrow",0,,True,False,Informational,False
+3398,17.1.3 Informational,161.0,"No Cycling In The Bicycle Park, Please Dismount & Push Your Bicycle",0,,True,False,Informational,False
+3399,17.1.3 Informational,161.0,Bicycle Park,15,Bicycle Park,True,True,Informational,False
+3400,17.1.3 Informational,161.0,QUEUE HERE FOR TAXI,4,QUEUE HERE FOR TAXI,True,True,Informational,False
+3401,17.1.3 Informational,161.0,SPEEDING KILLS Drive Safely,0,,True,False,Informational,False
+3402,17.1.3 Informational,161.0,Nanyang Polytechnic Use EXIT 12B,0,,True,False,Informational,False
+3403,17.1.3 Informational,161.0,HDB Blocks Directional sign,14,HDB Blocks Directional sign,True,True,Informational,False
+3404,17.1.3 Informational,161.0,Taxi Stand Confirmation sign - Right,2,Taxi Stand Confirmation sign - Right,True,True,Informational,False
+3405,17.1.3 Informational,161.0,XX m Ahead Confirmation sign - Right,1,XXm Ahead Confirmation sign - Right,True,True,Informational,False
+3406,17.1.3 Informational,161.0,No U -Turn (graphics),5,No U-Turn (graphics),True,True,Informational,False
+3407,17.1.3 Informational,161.0,Rain Shelter,10,Rain Shelter,True,True,Informational,False
+3408,17.1.3 Informational,161.0,6 Taxis Only,7,6 Taxis Only,True,True,Informational,False
+3409,17.1.3 Informational,162.0,U-Turns 150m & 350m AHEAD,0,,True,False,Informational,False
+3410,17.1.3 Informational,162.0,Robin Road 100m Ahead,0,,True,False,Informational,False
+3411,17.1.3 Informational,162.0,Directional Sign -Road Names with Down arrows,57,Directional Sign -Road Name with Down Arrow,True,True,Informational,True
+3412,17.1.3 Informational,162.0,GIVE WAY TO PEDESTRIAN,13,GIVE WAY TO PEDESTRIAN,True,True,Informational,False
+3413,17.1.3 Informational,162.0,Directional sign -Road Name - arrow down,7,Lornie Rd - arrow down,True,True,Informational,True
+3414,17.1.3 Informational,162.0,Max Height Limit 2.0m,2,Max Height Limit 2.0m,True,True,Informational,False
+3415,17.1.3 Informational,162.0,Car Parks - with directional arrows,8,Car Park - with directional arrow,True,True,Informational,True
+3416,17.1.3 Informational,162.0,Taxi Stand Confirmation sign - Left,6,Taxi Stand Confirmation sign - Left,True,True,Informational,False
+3417,17.1.3 Informational,162.0,To Stay Within Restricted Zone (Arrow Right),4,To Stay Within Restricted Zone (Arrow Right),True,True,Informational,False
+3418,17.1.3 Informational,162.0,Please Push Your Bicycle Across Overhead Bridge,23,Please Push Your Bicycle Across Overhead Bridge,True,True,Informational,False
+3419,17.1.3 Informational,162.0,ERP At PIE (Tuas/CTE) Near Kallang Bahru,2,ERP At PIE (Tuas/CTE) Near Kallang Bahru,True,True,Informational,False
+3420,17.1.3 Informational,162.0,Alternative Right Turn At Ubi Ave 3 400m Ahead,1,Alternative Right Turn At Ubi Ave 3 400m Ahead,True,True,Informational,False
+3421,17.1.3 Informational,162.0,Drop-Off/Pick-Up Point Opposite,10,Drop-Off/Pick-Up Point Opposite,True,True,Informational,False
+3422,17.1.3 Informational,162.0,Confirmation Sign - Road/Expressway - Left,70,Confirmation Sign - Road/Expressway - Left,True,True,Informational,False
+3423,17.1.3 Informational,163.0,Motorcycle Parking Place,6,Motorcycle Parking Place,True,True,Informational,False
+3424,17.1.3 Informational,163.0,Area Under Camera Surveillance,41,Area Under Camera Surveillance (graphic),True,True,Informational,True
+3425,17.1.3 Informational,163.0,Confirmation sign - Fort Canning Park,1,Confirmation Sign - Fort Canning Park,True,True,Informational,False
+3426,17.1.3 Informational,163.0,Look Out For Traffic From Left,2,Look Out For Traffic From Left,True,True,Informational,False
+3427,17.1.3 Informational,163.0,Adam Rd Use Centre Lane,1,Adam Rd Use Centre Lane,True,True,Informational,False
+3428,17.1.3 Informational,163.0,Cyclists Ahead (in words),3,Cyclists Ahead (in words),True,True,Informational,False
+3429,17.1.3 Informational,163.0,Electric Vehicle Quick Charger,1,Electric Vehicle Quick Charger,True,True,Informational,False
+3430,17.1.3 Informational,163.0,To cross Paterson Rd please use the Underpass via ION-Paterson Link @ B2 (words) - Entrance to Underpass (graphic),1,To cross Paterson Rd please use the Underpass via ION-Paterson Link @ B2 (words) - Entrance to Underpass (graphic),True,True,Informational,False
+3432,17.1.3 Informational,163.0,Animals Ahead Next XXkm,5,Animals Ahead Next XXkm,True,True,Informational,False
+3433,17.1.3 Informational,163.0,U-Turn XXm Ahead,14,U-Turn XX m Ahead,True,True,Informational,False
+3434,17.1.3 Informational,163.0,Alternative U-Turn XXm Ahead,3,Alternative U-Turn XXm Ahead,True,True,Informational,False
+3435,17.1.3 Informational,163.0,Lane indication with destination(s)/road name(s),8,Lane indicator with destination(s)/road name(s),True,True,Informational,True
+3436,17.1.3 Informational,164.0,Bus Lane on the Right XXm Ahead,2,Bus Lane on the Right XXm Ahead,True,True,Informational,False
+3437,17.1.3 Informational,164.0,Bus Lane on the Right Indication,1,Bus Lane on the Right Indication,True,True,Informational,False
+3438,17.1.3 Informational,164.0,Give Way to Pedestrians with Indication,59,Give Way to Pedestrians with Indication,True,True,Informational,False
+3439,17.1.3 Informational,164.0,Pedestrian Crossing (back to back),1872,Pedestrian Crossing (back to back),True,True,Informational,False
+3440,17.1.3 Informational,164.0,Watch Out For Vehicles From Kg Bahru Rd,0,,True,False,Informational,False
+3441,17.1.3 Informational,164.0,Give Way TO Vehicles From Duke-NUS,0,,True,False,Informational,False
+3463,17.1.3 Informational,164.0,CAUTION Bus Stopping Ahead,3,CAUTION Bus Stopping Ahead,True,True,Informational,False
+3464,17.1.3 Informational,164.0,Trailers with Containers (graphic) Keep Right to <Road/Expressway> to <Road/Expressway> (words),0,,True,False,Informational,False
+3465,17.1.3 Informational,164.0,Trailers with Containers (graphic) Keep Left to <Road/Expressway> to <Road/Expressway> (words),0,,True,False,Informational,False
+3466,17.1.3 Informational,164.0,Trailers with Containers (graphic) Keep Right to <Road/Expressway> (words),0,,True,False,Informational,False
+3467,17.1.3 Informational,164.0,Trailers with Containers (graphic) Keep Left to <Road/Expressway> (words),0,,True,False,Informational,False
+3468,17.1.3 Informational,164.0,Trailers with Containers (graphic) Turn Right Arrow (graphic) Turn Right to <Road/Expressway> (words),3,Trailers with Containers (graphic) Turn Right Arrow (graphic) Turn Right to <Road/Expressway> (words),True,True,Informational,False
+3469,17.1.3 Informational,165.0,Trailers with Containers (graphic) Turn Left Arrow (graphic) Turn Right to <Road/Expressway> (words),0,,True,False,Informational,False
+3470,17.1.3 Informational,165.0,Trailers with Containers (graphic) Turn Left Arrow (graphic) Turn Left to <Road/Expressway> (words),1,Trailers with Containers (graphic) Turn Left Arrow (graphic) Turn Left to <Road/Expressway> (words),True,True,Informational,False
+3471,17.1.3 Informational,165.0,Trailers with Containers (graphic) Turn Right Arrow (graphic) Turn Right to <Road/Expressway> (words),0,,True,False,Informational,False
+3472,17.1.3 Informational,165.0,To Stay Within Restricted Zone (words) Left Arrow (graphic),1,To Stay Within Restricted Zone (words) Left Arrow (graphic),True,True,Informational,False
+3473,17.1.3 Informational,165.0,To Stay Within Restricted Zone (words) Right Arrow (graphic),2,To Stay Within Restricted Zone (words) Right Arrow (graphic),True,True,Informational,False
+3474,17.1.3 Informational,165.0,TPE (PIE-Changi) (words) Aeroplane (graphic) KPE Keep Right (words),0,,True,False,Informational,False
+3475,17.1.3 Informational,165.0,Traffic Police Camera Zone,29,Traffic Police Camera Zone,True,True,Informational,False
+3476,17.1.3 Informational,165.0,Lane Indication (XX Lanes) (arrow markings shall tally with site condition),9,Lane Indication (XX Lanes),True,True,Informational,True
+3477,17.1.3 Informational,165.0,Lane Indication for Expressway,7,Lane Indication for Expressway,True,True,Informational,False
+3478,17.1.3 Informational,165.0,Silver Zone Slow Down,76,Silver Zone Slow Down,True,True,Informational,False
+3479,17.1.3 Informational,165.0,End of Silver Zone,34,End of Silver Zone,True,True,Informational,False
+3480,17.1.3 Informational,165.0,Look Out for Turning Buses,5,Look Out for Turning Buses,True,True,Informational,False
+3481,17.1.3 Informational,166.0,Advance Directional Sign - Road Names / Expressway (multiple signs with directional arrows),140,Advance Directional Sign - Road Names / Expressway (mutiple signs with arrows),True,True,Informational,True
+3482,17.1.3 Informational,166.0,Advance Directional sign - Road Name / Expressway (arrow Ahead),18,Advance Directional Sign - Road Name / Expressway (Ahead arrow),True,True,Informational,True
+3483,17.1.3 Informational,166.0,No U-Turn - Reminder,7,No U-Turn - Reminder,True,True,Informational,False
+3484,17.1.3 Informational,166.0,Parking Enforcement Camera,126,Parking Enforcement Camera,True,True,Informational,False
+3485,17.1.3 Informational,166.0,Taxi Stand (with directional arrow),5,Taxi Stand  (with directional arrow),True,True,Informational,False
+3486,17.1.3 Informational,166.0,Watch Out For Pedestrians Crossing,6,Watch Out For Pedestrians Crossing,True,True,Informational,False
+3487,17.1.3 Informational,166.0,Overpass (Facility) with left arrow,2,Overpass (Facility) with left arrow,True,True,Informational,False
+3488,17.1.3 Informational,166.0,Overpass (Facility) with right arrow,0,,True,False,Informational,False
+3489,17.1.3 Informational,166.0,Overpass (Facility) with straight arrow,0,,True,False,Informational,False
+3490,17.1.3 Informational,166.0,Pedestrian wayfinding (Facility) with left arrow,3,Pedestrian wayfinding (Facility) with left arrow,True,True,Informational,False
+3491,17.1.3 Informational,166.0,Pedestrian wayfinding (Facility) with right arrow,1,Pedestrian wayfinding (Facility) with right arrow,True,True,Informational,False
+3492,17.1.3 Informational,167.0,Pedestrian wayfinding (Facility) with straight arrow,1,Pedestrian wayfinding (Facility) with straight arrow,True,True,Informational,False
+3493,17.1.3 Informational,167.0,Underpass (XXm) (Facility) with left arrow,3,Underpass (Xm) (Facility) with left arrow,True,True,Informational,True
+3494,17.1.3 Informational,167.0,Underpass (XXm) (Facility) with right arrow,3,Underpass (Xm) (Facility) with right arrow,True,True,Informational,True
+3495,17.1.3 Informational,167.0,Underpass (XXm) (Facility) with straight arrow,4,Underpass (Xm) (Facility) with straight arrow,True,True,Informational,True
+3496,17.1.3 Informational,167.0,New Pedestrian Crossing (right arrow),2,New Pedestrian Crossing (right arrow),True,True,Informational,False
+3497,17.1.3 Informational,167.0,PIE (TUAS) Keep Right,1,PIE (TUAS) Keep Right,True,True,Informational,False
+3498,17.1.3 Informational,167.0,Underpass (Facility) with straight arrow,0,,True,False,Informational,False
+3499,17.1.3 Informational,167.0,Watch Out For Traffic,19,Watch Out For Traffic,True,True,Informational,False
+3500,17.1.3 Informational,167.0,Cyclist Crossing Ahead,21,Cyclist Crossing Ahead,True,True,Informational,False
+3501,17.1.3 Informational,167.0,Please Push Your Bicycle Across The Ramp,4,Please Push Your Bicycle Across The Ramp,True,True,Informational,False
+3502,17.1.3 Informational,167.0,Confirmation sign - Clementi Ave 6 - AYE - Right,2,Confirmation sign - Clementi Ave 6 - AYE - Right,True,True,Informational,False
+3503,17.1.3 Informational,167.0,To NUS Use Left Most Lane,1,To NUS Use Left Most Lane,True,True,Informational,False
+3504,17.1.3 Informational,168.0,Bus Lane (full day) 0730 to 2300,30,Bus Lane (full day) 0730 to 2300,True,True,Informational,False
+3505,17.1.3 Informational,168.0,Bus Only Lane,17,Bus Only Lane (with graphics),True,True,Informational,True
+3506,17.1.3 Informational,168.0,Slower Vehicles KEEP LEFT,6,Slower Vehicles KEEP LEFT,True,True,Informational,False
+3507,17.1.3 Informational,168.0,Taxi Stand X Taxis Only,1,Taxi Stand X Taxis Only,True,True,Informational,False
+3508,17.1.3 Informational,168.0,Your Speed Sign,4,Your Speed Sign,True,True,Informational,False
+3509,17.1.3 Informational,168.0,U-Turn at Traffic Light Junction,1,U-Turn at Traffic Light Junction,True,True,Informational,False
+3515,17.1.3 Informational,168.0,Lane Begins,1,Lane Begins,True,True,Informational,False
+3516,17.1.3 Informational,168.0,Lane Ends,2,Lane Ends,True,True,Informational,False
+3517,17.1.3 Informational,168.0,Animals Ahead,37,Aminals Ahead,True,True,Informational,True
+3518,17.1.3 Informational,168.0,Marina Coastal Expressway (MCE),2,Marina Coastal Expressway (MCE),True,True,Informational,False
+3519,17.1.3 Informational,168.0,E-scooter Reminder,6,Escooter REMINDER,True,True,Informational,False
+3520,17.1.3 Informational,169.0,Bus Lane Indication on Lentor Ave,1,Bus Lane Indication on Lentor Ave,True,True,Informational,False
+3521,17.1.3 Informational,169.0,No Queuing At Storage Lane,1,No Queuing At Storage Lane,True,True,Informational,False
+3522,17.1.3 Informational,169.0,Pedestrian directional (arrow pointing to right),7,Pedestrian Directional (Arrow Pointing to Right),True,True,Informational,False
+3523,17.1.3 Informational,169.0,Pedestrian directional (arrow pointing to left),9,Pedestrian Directional (Arrow Pointing to Left),True,True,Informational,False
+3524,17.1.3 Informational,169.0,End Of Expressway 1km (words),1,End Of Expressway 1km (words),True,True,Informational,False
+3525,17.1.3 Informational,169.0,Four Waiting Lanes Ahead,1,Four Waiting Lanes Ahead,True,True,Informational,False
+3526,17.1.3 Informational,169.0,Cars to Tuas Checkpoint with Right Arrow,1,Cars to Tuas Checkpoint with Right Arrow,True,True,Informational,False
+3527,17.1.3 Informational,169.0,Cars to Tuas Checkpoint with Left Arrow,6,Cars to Tuas Checkpoint with Left Arrow,True,True,Informational,False
+3528,17.1.3 Informational,169.0,Cars to Tuas Checkpoint with Straight Arrow,1,Cars to Tuas Checkpoint with Straight Arrow,True,True,Informational,False
+3529,17.1.3 Informational,169.0,Alternative Route for Cars to Tuas Checkpoint,1,Alternative Route for Cars to Tuas Checkpoint,True,True,Informational,False
+3530,17.1.3 Informational,169.0,Waiting Area for Motorcyclist,1,Waiting Area for Motorcyclist,True,True,Informational,False
+3531,17.1.3 Informational,169.0,KPE & TPE,0,,True,False,Informational,False
+3532,17.1.3 Informational,170.0,Area Under Surveillance (graphic and words),1,Area Under Surveillance (graphic and words),True,True,Informational,False
+3533,17.1.3 Informational,170.0,ERP At CTE (City) 9 Km,0,,True,False,Informational,False
+4001,17.1.4 Supplementary,171.0,Except School Buses,59,Except School Buses,True,True,Supplementary,False
+4002,17.1.4 Supplementary,171.0,Exceeding 2500kg In Unladen Weight,435,Exceeding 2500kg In Unladen Weight,True,True,Supplementary,False
+4003,17.1.4 Supplementary,171.0,School Zone For 400m,11,School Zone For 400m,True,True,Supplementary,False
+4004,17.1.4 Supplementary,171.0,Except Authorised Vehicles,1126,Except Authorised Vehicles,True,True,Supplementary,False
+4005,17.1.4 Supplementary,171.0,Except SBS Buses,22,Except SBS Buses,True,True,Supplementary,False
+4006,17.1.4 Supplementary,171.0,Directional Arrows (Single Headed),13183,Directional Arrows (single headed),True,True,Supplementary,False
+4007,17.1.4 Supplementary,171.0,Vehicles Not Exceeding 2500 Kg In Unladen Weight,498,Vehicles Not Exceeding 2500 Kg In Unladen Weight,True,True,Supplementary,False
+4008,17.1.4 Supplementary,171.0,Except Ambulance & Police Vehicles,8,Except Ambulance And Police Vehicles,True,True,Supplementary,True
+4009,17.1.4 Supplementary,171.0,Way Out (Right),12,Way Out (right),True,True,Supplementary,False
+4010,17.1.4 Supplementary,171.0,Except Loading / Unloading,78,Except Loading/Unloading,True,True,Supplementary,False
+4011,17.1.4 Supplementary,171.0,Vehicles Not Exceeding 1500 Kg In Unladen Weight,243,Vehicles Not Exceeding 1500 Kg In Unladen Weight,True,True,Supplementary,False
+4012,17.1.4 Supplementary,171.0,Distance Ahead,15,Distance Ahead,True,True,Supplementary,False
+4013,17.1.4 Supplementary,171.0,Exceeding 1500kg In Unladen Weight,267,Exceeding 1500 kg In Unladen Weight,True,True,Supplementary,False
+4014,17.1.4 Supplementary,171.0,"Except Cars, SBS Buses & School Buses",0,,True,False,Supplementary,False
+4016,17.1.4 Supplementary,171.0,School Zone For 300m,8,School Zone For 300m,True,True,Supplementary,False
+4017,17.1.4 Supplementary,172.0,School Zone For 200m,2,School Zone For 200m,True,True,Supplementary,False
+4018,17.1.4 Supplementary,172.0,Except Buses & Authorised Vehicles,11,Except Buses & Authorised Vehicles,True,True,Supplementary,False
+4019,17.1.4 Supplementary,172.0,School Zone For 250 m,5,School Zone for 250m,True,True,Supplementary,False
+4020,17.1.4 Supplementary,172.0,School Zone for 500 m,0,,True,False,Supplementary,False
+4021,17.1.4 Supplementary,172.0,Except Buses,29,Except Buses,True,True,Supplementary,False
+4022,17.1.4 Supplementary,172.0,Except Refuse Trucks,0,,True,False,Supplementary,False
+4023,17.1.4 Supplementary,172.0,School Zone For 150m,0,,True,False,Supplementary,False
+4024,17.1.4 Supplementary,172.0,School Zone For 350m,4,School Zone for 350m,True,True,Supplementary,False
+4025,17.1.4 Supplementary,172.0,Time Plate (For School Days),44,Time Plate (for School Days),True,True,Supplementary,False
+4026,17.1.4 Supplementary,172.0,Way Out (Left),2,Way Out (Left),True,True,Supplementary,False
+4027,17.1.4 Supplementary,172.0,Way Out (Ahead),21,Way Out (Ahead),True,True,Supplementary,False
+4028,17.1.4 Supplementary,172.0,Directional Arrows (Double Headed),864,Directional arrow (double headed),True,True,Supplementary,True
+4029,17.1.4 Supplementary,172.0,Except Coaches,15,Except Coaches,True,True,Supplementary,False
+4030,17.1.4 Supplementary,172.0,Time Plate (General),240,Time Plate (general),True,True,Supplementary,False
+4031,17.1.4 Supplementary,172.0,Distance to MRT Station (Left),3,Distance to MRT Station - Confirmation sign (Left),True,True,Supplementary,True
+4032,17.1.4 Supplementary,173.0,Except Fire Engine,29,Except Fire Engine,True,True,Supplementary,False
+4033,17.1.4 Supplementary,173.0,School Zone For 600 m,0,,True,False,Supplementary,False
+4034,17.1.4 Supplementary,173.0,Except Heavy Vehicle Only,3,Except Heavy Vehicle Only,True,True,Supplementary,False
+4035,17.1.4 Supplementary,173.0,School,20,School,True,True,Supplementary,False
+4036,17.1.4 Supplementary,173.0,Except Public Buses,22,Except Public Buses,True,True,Supplementary,False
+4037,17.1.4 Supplementary,173.0,NParks Vehicles Only,4,NParks Vehicles Only,True,True,Supplementary,False
+4038,17.1.4 Supplementary,173.0,CTE,6,CTE,True,True,Supplementary,False
+4039,17.1.4 Supplementary,173.0,Except Taxi,8,Except Taxi,True,True,Supplementary,False
+4040,17.1.4 Supplementary,173.0,Except Authorised Military Vehicles,1,Except Authorised Military Vehicles,True,True,Supplementary,False
+4041,17.1.4 Supplementary,173.0,Except Buses Only,11,Except Buses Only,True,True,Supplementary,False
+4042,17.1.4 Supplementary,173.0,No Entry Except Taxis,0,,True,False,Supplementary,False
+4043,17.1.4 Supplementary,173.0,Except SMRT Buses,4,Except SMRT Buses,True,True,Supplementary,False
+4044,17.1.4 Supplementary,173.0,Exit With Arrow To Right,15,Exit with arrow to right,True,True,Supplementary,False
+4045,17.1.4 Supplementary,173.0,Except On Driving Test,2,Except On Driving Test,True,True,Supplementary,False
+4046,17.1.4 Supplementary,173.0,PIE,8,PIE,True,True,Supplementary,False
+4047,17.1.4 Supplementary,173.0,AYE,6,AYE,True,True,Supplementary,False
+4048,17.1.4 Supplementary,174.0,SLE,2,SLE,True,True,Supplementary,False
+4049,17.1.4 Supplementary,174.0,ECP,19,ECP,True,True,Supplementary,False
+4050,17.1.4 Supplementary,174.0,BKE,3,BKE,True,True,Supplementary,False
+4051,17.1.4 Supplementary,174.0,KPE,14,KPE,True,True,Supplementary,False
+4052,17.1.4 Supplementary,174.0,KJE,0,,True,False,Supplementary,False
+4053,17.1.4 Supplementary,174.0,TPE,6,TPE,True,True,Supplementary,False
+4054,17.1.4 Supplementary,174.0,No walking (With Directional Arrow),4,No walking (with directional arrow),True,True,Supplementary,False
+4055,17.1.4 Supplementary,174.0,Distance to MRT Station (Right),1,Distance to MRT Station - Confirmation sign (Right),True,True,Supplementary,True
+4056,17.1.4 Supplementary,174.0,To HDB Carpark Only,13,To HDB Carpark Only,True,True,Supplementary,False
+4057,17.1.4 Supplementary,174.0,Heavy Vehicle Turning Ahead XX m,9,Heavy Vehicle Turning Ahead  XX m,True,True,Supplementary,False
+4058,17.1.4 Supplementary,174.0,Except Fire Engine & Authorised Vehicles,3,Except Fire Engine & Authorised Vehicles,True,True,Supplementary,False
+4059,17.1.4 Supplementary,174.0,No Entry Except Loading & Unloading,4,No Entry Except Loading & Unloading,True,True,Supplementary,False
+4060,17.1.4 Supplementary,174.0,No Parking On Grass Verge And Pedestrian Footpath,0,,True,False,Supplementary,False
+4061,17.1.4 Supplementary,174.0,Except SCDF Vehicles,4,Except SCDF Vehicles,True,True,Supplementary,False
+4062,17.1.4 Supplementary,174.0,School Zone For 450 m,5,School Zone For 450m,True,True,Supplementary,False
+4063,17.1.4 Supplementary,174.0,Exit Only,2,Exit Only,True,True,Supplementary,False
+4064,17.1.4 Supplementary,175.0,Except NParks Vehicles,38,Except NParks Vehicles,True,True,Supplementary,False
+4065,17.1.4 Supplementary,175.0,Public Car Park,14,Public Car Park,True,True,Supplementary,False
+4066,17.1.4 Supplementary,175.0,"Except Cars, Lorries & Buses",2,"Except Cars, Lorries & Buses",True,True,Supplementary,False
+4067,17.1.4 Supplementary,175.0,Except Taxi & Authorised Vehicles,1,Except Taxi & Authorised Vehicles,True,True,Supplementary,False
+4068,17.1.4 Supplementary,175.0,Except Vehicles With Parking Labels,6,Except Vehicles With Parking Labels,True,True,Supplementary,False
+4069,17.1.4 Supplementary,175.0,On CTE,3,On CTE,True,True,Supplementary,False
+4070,17.1.4 Supplementary,175.0,MRT Station,89,MRT Station (graphic),True,True,Supplementary,True
+4071,17.1.4 Supplementary,175.0,Bus Stop,6,Bus Stop (graphic),True,True,Supplementary,True
+4072,17.1.4 Supplementary,175.0,Taxi,19,Taxi (graphic),True,True,Supplementary,True
+4073,17.1.4 Supplementary,175.0,Except Police Vehicle,5,Except Police Vehicle,True,True,Supplementary,False
+4074,17.1.4 Supplementary,175.0,Except Tour Buses,1,Except Tour Buses,True,True,Supplementary,False
+4075,17.1.4 Supplementary,175.0,School Zone For 550m,0,,True,False,Supplementary,False
+4076,17.1.4 Supplementary,175.0,Except Coaches & Handicapped Driven Vehicles Only,0,,True,False,Supplementary,False
+4077,17.1.4 Supplementary,175.0,Taxi Stand (With Directional Arrow),3,Taxi Stand,True,True,Supplementary,True
+4078,17.1.4 Supplementary,175.0,For Taxi Only,2,For Taxi Only,True,True,Supplementary,False
+4079,17.1.4 Supplementary,175.0,Within Bay Except Authorised Vehicles,41,Within Bay Except Authorised Vehicles,True,True,Supplementary,False
+4080,17.1.4 Supplementary,176.0,Except Public Buses Time Restriction,2,Except Public Buses with Time Restriction,True,True,Supplementary,True
+4081,17.1.4 Supplementary,176.0,No Right Turn Except Public Buses Time Restriction,2,No Right Turn Except Public Buses with Time Restriction,True,True,Supplementary,True
+4082,17.1.4 Supplementary,176.0,School Zone For 270m,0,,True,False,Supplementary,False
+4083,17.1.4 Supplementary,176.0,Mon - Fri,138,Mon - Fri,True,True,Supplementary,False
+4084,17.1.4 Supplementary,176.0,Time plate - ERP,20,Time plate - ERP,True,True,Supplementary,False
+4085,17.1.4 Supplementary,176.0,Reminder,13,Reminder,True,True,Supplementary,False
+4086,17.1.4 Supplementary,176.0,Motorcycles Parking,0,,True,False,Supplementary,False
+4087,17.1.4 Supplementary,176.0,Exit with arrow to left,7,Exit with arrow to left,True,True,Supplementary,False
+4088,17.1.4 Supplementary,176.0,Except Alighting/Pickup Passenger,4,Except Alighting/Pickup Passenger,True,True,Supplementary,False
+4089,17.1.4 Supplementary,176.0,School Zone For 100m,0,,True,False,Supplementary,False
+4090,17.1.4 Supplementary,176.0,Reserved For Handicap,2,Reserved For Handicap,True,True,Supplementary,False
+4091,17.1.4 Supplementary,176.0,Except Residents & Authorised Vehicles,5,Except Residents & Authorised Vehicles,True,True,Supplementary,False
+4092,17.1.4 Supplementary,176.0,Except TAS Postal Vehicles,1,Except TAS Postal Vehicles,True,True,Supplementary,False
+4093,17.1.4 Supplementary,176.0,Except SBS Buses 7am - 7pm,0,,True,False,Supplementary,False
+4094,17.1.4 Supplementary,176.0,Except For Scheme A Buses - Time,0,,True,False,Supplementary,False
+4095,17.1.4 Supplementary,176.0,EXCEPT FIRE ENG LOADING / UNLOADING,1,EXCEPT FIRE ENG LOADING/UNLOADING,True,True,Supplementary,False
+4096,17.1.4 Supplementary,177.0,Fire Engine Access,3,Fire Engine Access,True,True,Supplementary,False
+4097,17.1.4 Supplementary,177.0,Except Emergency Vehicles,1,Except Emergency Vehicles,True,True,Supplementary,False
+4098,17.1.4 Supplementary,177.0,Sundays 6.00pm-11.00pm,12,Sundays 6.00pm -11.00pm,True,True,Supplementary,False
+4099,17.1.4 Supplementary,177.0,Authorised Vehicles Only,4,Authorised Vehicles Only,True,True,Supplementary,False
+4100,17.1.4 Supplementary,177.0,Time Restriction for No Stopping,6,Time Restriction for No Stopping,True,True,Supplementary,False
+4101,17.1.4 Supplementary,177.0,CD Bomb Shelter XXm Ahead,1,CD Bomb Sheter XX m,True,True,Supplementary,True
+4102,17.1.4 Supplementary,177.0,EXCEPT AUTHORISED VEHICLES ONLY,4,EXCEPT AUTHORISED VEHICLES ONLY,True,True,Supplementary,False
+4103,17.1.4 Supplementary,177.0,Mon - Sat,12,Mon - Sat,True,True,Supplementary,False
+4104,17.1.4 Supplementary,177.0,Except Loading/Unloading at VIVOCITY,0,,True,False,Supplementary,False
+4105,17.1.4 Supplementary,177.0,RESERVED - Handicap Parking Lot,2,RESERVED - Handicap Parking Lot,True,True,Supplementary,False
+4106,17.1.4 Supplementary,177.0,Mon - Fri 7.00am -9.00am Except SBS Buses,5,Mon - Fri 7.00am -9.00am Except SBS Buses,True,True,Supplementary,False
+4107,17.1.4 Supplementary,177.0,MRT Station with distance and directional arrow right,52,MRT Station 300m to the Right,True,True,Supplementary,True
+4108,17.1.4 Supplementary,177.0,PIE (arrow Left),1,PIE (arrow Left),True,True,Supplementary,False
+4109,17.1.4 Supplementary,177.0,MRT Station with distance and directional arrow Left,19,MRT Station 150m to the Left,True,True,Supplementary,True
+4110,17.1.4 Supplementary,178.0,MRT Station with distance and directional arrow Ahead,30,MRT Station 225m Ahead,True,True,Supplementary,True
+4111,17.1.4 Supplementary,178.0,EXCEPT FOR AUTHORISED VEHICLES,1,EXCEPT FOR AUTHORISED VEHICLES,True,True,Supplementary,False
+4112,17.1.4 Supplementary,178.0,House No,8,House No,True,True,Supplementary,False
+4113,17.1.4 Supplementary,178.0,80m Ahead,0,,True,False,Supplementary,False
+4114,17.1.4 Supplementary,178.0,Distance with directional arrow Left,2,150m - arrow Left,True,True,Supplementary,True
+4115,17.1.4 Supplementary,178.0,Distance with directional arrow Right,0,,True,False,Supplementary,False
+4116,17.1.4 Supplementary,178.0,Distance with directional arrow Ahead,0,,True,False,Supplementary,False
+4117,17.1.4 Supplementary,178.0,Bt Batok Town,1,Bt Batok Town,True,True,Supplementary,False
+4118,17.1.4 Supplementary,178.0,Taxi 40m - Arrow Left,2,Taxi 40m - arrow left,True,True,Supplementary,False
+4119,17.1.4 Supplementary,178.0,Taxi 40m - Arrow Right,3,Taxi 40m - arrow right,True,True,Supplementary,False
+4120,17.1.4 Supplementary,178.0,Taxi 90m - Arrow Left,2,Taxi 90m - arrow left,True,True,Supplementary,False
+4121,17.1.4 Supplementary,178.0,Lift access to MRT Via SMU - Arrow Left,3,Lift Access to MRT Via SMU - arrow left,True,True,Supplementary,False
+4122,17.1.4 Supplementary,178.0,Orchard,2,Orchard,True,True,Supplementary,False
+4123,17.1.4 Supplementary,179.0,MRT Station 75m Ahead,5,MRT Station 75m Ahead,True,True,Supplementary,False
+4124,17.1.4 Supplementary,179.0,MRT Station 75m to the Right,3,MRT Station 75m to the Right,True,True,Supplementary,False
+4125,17.1.4 Supplementary,179.0,MRT Station 100m to the Right,6,MRT Station 100m to the Right,True,True,Supplementary,False
+4126,17.1.4 Supplementary,179.0,MRT Station 175m Ahead,6,MRT Station 175m Ahead,True,True,Supplementary,False
+4127,17.1.4 Supplementary,179.0,MRT Station 300m Ahead,18,MRT Station 300m Ahead,True,True,Supplementary,False
+4128,17.1.4 Supplementary,179.0,MRT Station 325m Ahead,5,MRT Station 325m Ahead,True,True,Supplementary,False
+4129,17.1.4 Supplementary,179.0,MRT Station 325m to the Right,3,MRT Station 325m to the Right,True,True,Supplementary,False
+4130,17.1.4 Supplementary,179.0,MRT Station 325m to the Left,4,MRT Station 325m to the Left,True,True,Supplementary,False
+4131,17.1.4 Supplementary,179.0,MRT Station 350m Ahead,7,MRT Station 350m Ahead,True,True,Supplementary,False
+4132,17.1.4 Supplementary,179.0,MRT Station 400m Ahead,8,MRT Station 400m Ahead,True,True,Supplementary,False
+4133,17.1.4 Supplementary,179.0,300m,8,300m,True,True,Supplementary,False
+4134,17.1.4 Supplementary,179.0,NO PARKING,4,NO PARKING,True,True,Supplementary,False
+4135,17.1.4 Supplementary,179.0,Bicycle Park-Notice,0,,True,False,Supplementary,False
+4136,17.1.4 Supplementary,179.0,No movement of vehicles with 3 or more axles,1,No movement of vehicles with 3 or more axles,True,True,Supplementary,False
+4137,17.1.4 Supplementary,180.0,"Alternative Crossings A - POB to the Right, Traffic Crossing to the Left",2,"Alternative Crossings A - POB to the Right, Traffic Crossing to the Left",True,True,Supplementary,False
+4138,17.1.4 Supplementary,180.0,"Alternative Crossings B - POB to the Left, Traffic Crossing to the Right",2,"Alternative Crossings B - POB to the Left, Traffic Crossing to the Right",True,True,Supplementary,False
+4139,17.1.4 Supplementary,180.0,Taxi Pick-up,1,Taxi Pick-up,True,True,Supplementary,False
+4140,17.1.4 Supplementary,180.0,Mon - Fri 7.30am t 8.30am Excluding Public Holidays,5,Mon - Fri 7.30am - 9.30am Excluding Public Holiday,True,True,Supplementary,True
+4141,17.1.4 Supplementary,180.0,Except Mon - Fri 7.30am t 8.30am Excluding Public Holidays,2,Except Mon - Fri 7.30am - 9.30am Excluding Public Holiday,True,True,Supplementary,True
+4142,17.1.4 Supplementary,180.0,MRT Station XXm to the Right,63,MRT Station XXm to the Right,True,True,Supplementary,False
+4143,17.1.4 Supplementary,180.0,MRT Station XXm to the Left,52,MRT Station XXm to the Left,True,True,Supplementary,False
+4144,17.1.4 Supplementary,180.0,MRT Station XXm Ahead,145,MRT Station XXm Ahead,True,True,Supplementary,False
+4145,17.1.4 Supplementary,180.0,No Movement of Trailers with Containers Mon - Fri: 7.30am to 8.00pm Except Public Holiday,2,No Movement of Trailers with Containers,True,True,Supplementary,True
+4146,,,,2,Mon - Fri: 7.30am - 8.00pm Except Public Holiday,False,True,Supplementary,False
+4147,17.1.4 Supplementary,180.0,Mon - Fri 6.30am to 7.20am,0,,True,False,Supplementary,False
+4148,17.1.4 Supplementary,180.0,No Riding Fine : $1000,1,No Riding Fine : $1000,True,True,Supplementary,False
+4149,17.1.4 Supplementary,180.0,Mon - Fri 7.00am - 7.30am,1,4D6F6E20962046726920372E3030616D209620372E3330616D205B343134395D,True,True,Supplementary,True
+4150,17.1.4 Supplementary,180.0,When Lights Flash (accompanied by a pair of amber LED lights),344,When Lights Flash (accompanied by a pair of amber LED lights),True,True,Supplementary,False
+4151,17.1.4 Supplementary,180.0,Fine up to $XXX & X Demerit points,87,Fine up to $XXX & X Demerit points,True,True,Supplementary,False
+4152,17.1.4 Supplementary,181.0,XXXm,23,XXXm,True,True,Supplementary,False
+4153,17.1.4 Supplementary,181.0,Transit Logo,12,Transit Logo,True,True,Supplementary,False
+4154,17.1.4 Supplementary,181.0,Drop off,53,Dropoff,True,True,Supplementary,False
+4155,17.1.4 Supplementary,181.0,Mon - Sat 7.30am - 11am Except Sunday and Public Holidays,0,,True,False,Supplementary,False
+4156,17.1.4 Supplementary,181.0,Mon - Fri 6.30am - 7.30am,1,Mon - Fri 6.30am - 7.30am,True,True,Supplementary,False
+4157,17.1.4 Supplementary,181.0,Exceeding 2000kg In Unladen Weight,16,Exceeding 2000kg In Unladen Weight,True,True,Supplementary,False
+4158,17.1.4 Supplementary,181.0,Mon - Fri 6.45am - 7.45am Excluding Public Holiday,4,4D6F6E20962046726920362E3435616D209620372E3435616D204578636C7564696E67205075626C696320486F6C69646179205B343135385D,True,True,Supplementary,True
+4159,17.1.4 Supplementary,181.0,Except School Days Mon - Fri 6.30am - 7.45am,1,457863657074205363686F6F6C2044617973204D6F6E20962046726920362E3330616D209620372E3435616D205B343135395D,True,True,Supplementary,True
+4160,17.1.4 Supplementary,181.0,MON - FRI 7.30am - 9.30am 5.30pm - 7.30pm EXCEPT PUBLIC HOLIDAY,17,4D4F4E20962046524920372E3330616D209620392E3330616D20352E3330706D209620372E3330706D20455843455054205055424C494320484F4C49444159205B343136305D,True,True,Supplementary,True
+4161,17.1.4 Supplementary,181.0,"12mn -5am Thu, Sat - Sun & Public Holidays",2,31326D6E202D35616D205468752C2053617420962053756E2026205075626C696320486F6C6964617973205B343136315D,True,True,Supplementary,True
+4162,17.1.4 Supplementary,181.0,"6.30am - 7.30am Except Sat, Sun & Public Holidays",2,362E3330616D209620372E3330616D20457863657074205361742C2053756E2026205075626C696320486F6C6964617973205B343136325D,True,True,Supplementary,True
+4163,17.1.4 Supplementary,181.0,X.XXam to X.XXam,1,X.XXam to X.XXam,True,True,Supplementary,False
+4164,17.1.4 Supplementary,181.0,Except For Public Buses Only On Left Lane,1,Except For Public Buses Only On Left Lane,True,True,Supplementary,False
+4165,17.1.4 Supplementary,181.0,Except LTA & NParks Vehicles,4,Except LTA & NParks Vehicles,True,True,Supplementary,False
+4166,17.1.4 Supplementary,182.0,Mon - Fri 6.45am - 7.45am 1.30pm - 3.00pm,1,Mon - Fri 6.45am - 7.45am 1.30pm - 3.00 pm,True,True,Supplementary,False
+4167,17.1.4 Supplementary,182.0,Vehicles Not Exceeding 1800 Kg In Unladen Weight,1,Vehicles Not Exceeding 1800 Kg In Unladen Weight,True,True,Supplementary,False
+4168,17.1.4 Supplementary,182.0,Except for Public Buses Only On Right Lane,1,Except For Public Buses Only On Right Lane,True,True,Supplementary,False
+4169,17.1.4 Supplementary,182.0,Except Public Buses (1 Line),0,,True,False,Supplementary,False
+4170,17.1.4 Supplementary,182.0,Except Authorised Vehicles,19,Except Authorised Vehicles,True,True,Supplementary,False
+5001,17.1.5 Mandatory,183.0,Stop,8786,Stop,True,True,Mandatory,False
+5002,17.1.5 Mandatory,183.0,Give Way,2959,Give Way,True,True,Mandatory,False
+5003,17.1.5 Mandatory,183.0,Stop Children,7,Stop Children,True,True,Mandatory,False
+5004,17.1.5 Mandatory,183.0,Ahead Only,23,Ahead Only,True,True,Mandatory,False
+5005,17.1.5 Mandatory,183.0,Turn Left,2079,Turn Left,True,True,Mandatory,False
+5006,17.1.5 Mandatory,183.0,Turn Right,464,Turn Right,True,True,Mandatory,False
+5007,17.1.5 Mandatory,183.0,Keep Left,4718,Keep Left,True,True,Mandatory,False
+5008,17.1.5 Mandatory,183.0,Keep Right,163,Keep Right,True,True,Mandatory,False
+5009,17.1.5 Mandatory,183.0,Turn Left Ahead,46,Turn Left Ahead,True,True,Mandatory,False
+5010,17.1.5 Mandatory,183.0,Turn Right Ahead,44,Turn Right Ahead,True,True,Mandatory,False
+5011,17.1.5 Mandatory,183.0,Pass Either Side,3850,Pass Either Side,True,True,Mandatory,False
+6001,17.1.6 Street and structure,184.0,"Street Name (Single-Sided, in English only)",641,"Street Name Single-Sided, Non-Ethnic",True,True,Street,True
+6002,17.1.6 Street and structure,184.0,"Street Name (Double-Sided, in English only)",13115,"Street Name Double-Sided, Non-Ethnic",True,True,Street,True
+6003,17.1.6 Street and structure,184.0,"Street Name (Single-Sided, in English and other languages)",213,"Street Name Single-Sided, Ethnic",True,True,Street,True
+6004,17.1.6 Street and structure,184.0,"Street Name (Double-Sided, in English and other languages)",241,"Street Name Double-Sided, Ethnic",True,True,Street,True
+7000,,,,3,,False,True,Outside Note 6 ranges,False
+7001,17.3 Cycling,189.0,Dismount and Push (graphics & words),0,,True,False,Cycling,False
+7002,17.3 Cycling,189.0,Arrow - Right,0,,True,False,Cycling,False
+7003,17.3 Cycling,189.0,Arrow - Left,0,,True,False,Cycling,False
+7004,17.3 Cycling,189.0,Arrow - Ahead,0,,True,False,Cycling,False
+7005,17.3 Cycling,189.0,Shared Path (graphics),0,,True,False,Cycling,False
+7006,17.3 Cycling,189.0,"Stay on Path - Cyclist Left, Pedestrian Right (graphics & words)",0,,True,False,Cycling,False
+7007,17.3 Cycling,189.0,"Stay on Path - Pedestrian Left, Cyclist Right (graphics & words)",0,,True,False,Cycling,False
+7008,17.3 Cycling,189.0,Give Way to Pedestrians (graphics & words),0,,True,False,Cycling,False
+7009,17.3 Cycling,189.0,Beware of Vehicles (graphics & words),0,,True,False,Cycling,False
+7010,17.3 Cycling,189.0,Cycling Path across road - Right,0,,True,False,Cycling,False
+7011,17.3 Cycling,190.0,Cycling Path across road - Left,0,,True,False,Cycling,False
+7012,17.3 Cycling,190.0,Cycling Path XXX m - Right,0,,True,False,Cycling,False
+7013,17.3 Cycling,190.0,Cycling Path XXX m - Left,0,,True,False,Cycling,False
+7014,17.3 Cycling,190.0,Cycling Path XXX m - Ahead,0,,True,False,Cycling,False
+7015,17.3 Cycling,190.0,Cycling Path across road - Right (graphics & words),0,,True,False,Cycling,False
+7016,17.3 Cycling,190.0,Cycling Path across road - Left (graphics & words),0,,True,False,Cycling,False
+7017,17.3 Cycling,190.0,Cycling Path XXX m - Right (graphics & words),0,,True,False,Cycling,False
+7018,17.3 Cycling,190.0,Cycling Path XXX m - Left (graphics & words),0,,True,False,Cycling,False
+7019,17.3 Cycling,190.0,Cycling Path XXX m - Ahead (graphics & words),0,,True,False,Cycling,False
+7020,17.3 Cycling,190.0,Pedestrians - Right,0,,True,False,Cycling,False
+7021,17.3 Cycling,190.0,Pedestrians - Left,0,,True,False,Cycling,False
+7022,17.3 Cycling,191.0,Dismount (graphics & words),1,,True,True,Cycling,True
+7023,17.3 Cycling,191.0,"Stay On Track - Cyclist Left, Pedestrian Right (graphics & words)",0,,True,False,Cycling,False
+7024,17.3 Cycling,191.0,"Stay On Track - Pedestrian Left, Cyclist Right (graphics & words)",0,,True,False,Cycling,False
+7025,17.3 Cycling,191.0,Shared Track (graphics & words),2,,True,True,Cycling,True
+7026,17.3 Cycling,191.0,Give Way To Pedestrians (graphics & words),0,,True,False,Cycling,False
+7027,17.3 Cycling,191.0,Watch Out For Vehicles (graphics & words),0,,True,False,Cycling,False
+7028,17.3 Cycling,191.0,SLOW (Supplementary),6,,True,True,Cycling,True
+7029,17.3 Cycling,191.0,Shared Path Keep Left (graphics & words),0,,True,False,Cycling,False
+7030,17.3 Cycling,191.0,Cyclists Only (graphics & words),2,,True,True,Cycling,True
+7031,17.3 Cycling,191.0,No Stopping on Cycling Lane,2,,True,True,Cycling,True
+7032,17.3 Cycling,191.0,Cyclists Ahead (graphics & words),1,,True,True,Cycling,True
+7033,17.3 Cycling,192.0,Watch Out For Cyclists (graphics & words),0,,True,False,Cycling,False
+7034,17.3 Cycling,192.0,Caution Low Headroom (graphics & words),0,,True,False,Cycling,False
+7035,17.3 Cycling,192.0,Slope Ahead (graphics & words),0,,True,False,Cycling,False
+7036,17.3 Cycling,192.0,No Riding (graphics),0,,True,False,Cycling,False
+7037,17.3 Cycling,192.0,No Riding - Ahead,0,,True,False,Cycling,False
+7038,17.3 Cycling,192.0,No Riding - Left,0,,True,False,Cycling,False
+7039,17.3 Cycling,192.0,No Riding - Right,0,,True,False,Cycling,False
+7040,17.3 Cycling,192.0,End Of Shared Track,0,,True,False,Cycling,False
+7041,17.3 Cycling,192.0,Bicycle Park Sign,0,,True,False,Cycling,False
+7042,17.3 Cycling,192.0,Bicycle Park Directional Sign - xx m to Left,0,,True,False,Cycling,False
+7043,17.3 Cycling,192.0,Bicycle Park Directional Sign - xx m to Right,0,,True,False,Cycling,False
+7044,17.3 Cycling,193.0,Bicycle Park Directional Sign - xx m Ahead,0,,True,False,Cycling,False
+7045,17.3 Cycling,193.0,Bicycle Park Directional Sign - xx m to Left (for Bicycle Parking within 5m radius),0,,True,False,Cycling,False
+7046,17.3 Cycling,193.0,Bicycle Park Directional Sign - xx m to Right (for Bicycle Parking within 5m radius),0,,True,False,Cycling,False
+7047,17.3 Cycling,193.0,Bicycle Park Directional Sign - xx m to Left (for Bicycle Parking within 5m radius),0,,True,False,Cycling,False
+7048,17.3 Cycling,193.0,Bicycle Park Sign with Notice,0,,True,False,Cycling,False
+7049,17.3 Cycling,193.0,Bicycle Crossing Sign,0,,True,False,Cycling,False
+7050,17.3 Cycling,193.0,Bicycle Crossing Plate,0,,True,False,Cycling,False
+7052,17.3 Cycling,193.0,Dismount and Push (graphics & words)(Brown),0,,True,False,Cycling,False
+9000,17.1.6 Street and structure,184.0,Flyover,0,,True,False,Flyover,False
+9001,17.2 Structure names,185.0,Ajunied Flyover,11,Aljunied Flyover,True,True,Flyover,True
+9002,17.2 Structure names,185.0,Anak Bukit Flyover,5,Anak Bukit Flyover,True,True,Flyover,False
+9003,17.2 Structure names,185.0,Ang Mo Kio South Flyover,4,Ang Mo Kio South Flyover,True,True,Flyover,False
+9004,17.2 Structure names,185.0,Ang Mo Kio Central Flyover,4,Ang Mo Kio Central Flyover,True,True,Flyover,False
+9005,17.2 Structure names,185.0,Ang Mo Kio North Flyover,3,Ang Mo Kio North Flyover,True,True,Flyover,False
+9006,17.2 Structure names,185.0,Api Api Flyover,7,Api Api Flyover,True,True,Flyover,False
+9007,17.2 Structure names,185.0,Bahar Flyover,5,Bahar Flyover,True,True,Flyover,False
+9008,17.2 Structure names,185.0,Bedok North Flyover,4,Bedok North Flyover,True,True,Flyover,False
+9009,17.2 Structure names,185.0,Bedok Reservoir Flyover,4,Bedok Reservoir Flyover,True,True,Flyover,False
+9010,17.2 Structure names,185.0,Benjamin Sheares Bridge,4,Benjamin Sheares Bridge,True,True,Flyover,False
+9011,17.2 Structure names,185.0,Benoi Flyover .,5,Benoi Flyover,True,True,Flyover,False
+9012,17.2 Structure names,185.0,Bishan Flyover,3,Bishan Flyover,True,True,Flyover,False
+9013,17.2 Structure names,185.0,Braddell Flyover,4,Braddell Flyover,True,True,Flyover,False
+9014,17.2 Structure names,185.0,Bukit Batok Flyover,4,Bukit Batok Flyover,True,True,Flyover,False
+9015,17.2 Structure names,185.0,Bukit Merah Flyover,4,Bukit Merah Flyover,True,True,Flyover,False
+9016,17.2 Structure names,185.0,Buona Vista Flyover,1,Buona Vista Flyover,True,True,Flyover,False
+9017,17.2 Structure names,185.0,Changi Airport Aircraft Flyover,0,,True,False,Flyover,False
+9018,17.2 Structure names,185.0,Changi Flyover,4,Changi Flyover,True,True,Flyover,False
+9019,17.2 Structure names,185.0,Chantek Flyover,4,Chantek Flyover,True,True,Flyover,False
+9020,17.2 Structure names,185.0,Choa Chu Kang East Flyover,4,Choa Chu Kang East Flyover,True,True,Flyover,False
+9021,17.2 Structure names,185.0,Choa Chu Kang West Flyover,4,Choa Chu Kang West Flyover,True,True,Flyover,False
+9022,17.2 Structure names,185.0,Clementi Flyover,4,Clementi Flyover,True,True,Flyover,False
+9023,17.2 Structure names,185.0,Clementi North Flyover,2,Clementi North Flyover,True,True,Flyover,False
+9024,17.2 Structure names,185.0,Corporation Flyover,3,Corporation Flyover,True,True,Flyover,False
+9025,17.2 Structure names,185.0,Dairy Farm Flyover,5,Dairy Farm Flyover,True,True,Flyover,False
+9026,17.2 Structure names,185.0,Eng Neo Flyover,3,Eng Neo Flyover,True,True,Flyover,False
+9027,17.2 Structure names,185.0,Eunos Flyover,2,Eunos Flyover,True,True,Flyover,False
+9028,17.2 Structure names,185.0,Farrer Flyover,5,Farrer Flyover,True,True,Flyover,False
+9029,17.2 Structure names,185.0,Gall Batu Flyover,5,Gali Batu Flyover,True,True,Flyover,True
+9030,17.2 Structure names,185.0,Gillman Flyover,4,Gillman Flyover,True,True,Flyover,False
+9031,17.2 Structure names,185.0,Henderson Flyover,6,Henderson Flyover,True,True,Flyover,False
+9032,17.2 Structure names,185.0,Holland Flyover,4,Holland Flyover,True,True,Flyover,False
+9033,17.2 Structure names,185.0,Hong Kah Flyover,5,Hong Kah Flyover,True,True,Flyover,False
+9034,17.2 Structure names,185.0,Jalan Kayu Flyover,4,Jalan Kayu Flyover,True,True,Flyover,False
+9035,17.2 Structure names,185.0,Jurong East Flyover,4,Jurong East Flyover,True,True,Flyover,False
+9036,17.2 Structure names,185.0,Jurong Hill Flyover,5,Jurong Hill Flyover,True,True,Flyover,False
+9037,17.2 Structure names,185.0,Kampong Bahru Flyover,4,Kampong Bahru Flyover,True,True,Flyover,False
+9038,17.2 Structure names,185.0,Kampong Java Flyover,4,Kampong Java Flyover,True,True,Flyover,False
+9039,17.2 Structure names,185.0,Kim Keat Flyover,3,Kim Keat Flyover,True,True,Flyover,False
+9040,17.2 Structure names,185.0,Laguna Flyover,3,Laguna Flyover,True,True,Flyover,False
+9041,17.2 Structure names,185.0,Lam San Flyover,4,Lam San Flyover,True,True,Flyover,False
+9042,17.2 Structure names,185.0,Lentor Flyover,5,Lentor Flyover,True,True,Flyover,False
+9043,17.2 Structure names,185.0,Lower Delta Flyover,6,Lower Delta Flyover,True,True,Flyover,False
+9044,17.2 Structure names,185.0,Loyang Flyover,1,Loyang Flyover,True,True,Flyover,False
+9045,17.2 Structure names,185.0,Mandai Flyover,2,Mandai Flyover,True,True,Flyover,False
+9046,17.2 Structure names,185.0,Mandal Lake Flyover,5,Mandai Lake Flyover,True,True,Flyover,True
+9047,17.2 Structure names,185.0,Marine Parade Flyover,3,Marine Parade Flyover,True,True,Flyover,False
+9048,17.2 Structure names,186.0,Marsiling Flyover,4,Marsiling Flyover,True,True,Flyover,False
+9049,17.2 Structure names,186.0,Marymount Flyover,2,Marymount Flyover,True,True,Flyover,False
+9050,17.2 Structure names,186.0,Moulmein Flyover,4,Moulmein Flyover,True,True,Flyover,False
+9051,17.2 Structure names,186.0,Mount Pleasant Flyover,3,Mount Pleasant Flyover,True,True,Flyover,False
+9052,17.2 Structure names,186.0,Nanyang Flyover,5,Nanyang Flyover,True,True,Flyover,False
+9053,17.2 Structure names,186.0,Nee Soon Flyover,4,Nee Soon Flyover,True,True,Flyover,False
+9054,17.2 Structure names,186.0,Newton Flyover,4,Newton Flyover,True,True,Flyover,False
+9055,17.2 Structure names,186.0,Ophir Flyover,3,Ophir Flyover,True,True,Flyover,False
+9056,17.2 Structure names,186.0,Outram Flyover,4,Outram Flyover,True,True,Flyover,False
+9057,17.2 Structure names,186.0,Oxley Flyover,3,Oxley Flyover,True,True,Flyover,False
+9058,17.2 Structure names,186.0,Pandan Flyover,4,Pandan Flyover,True,True,Flyover,False
+9059,17.2 Structure names,186.0,Pasir Laba Flyover,4,Pasir Laba Flyover,True,True,Flyover,False
+9060,17.2 Structure names,186.0,Pasir Ris Flyover,4,Pasir Ris Flyover,True,True,Flyover,False
+9061,17.2 Structure names,186.0,Paya Lebar Flyover,4,Paya Lebar Flyover,True,True,Flyover,False
+9062,17.2 Structure names,186.0,Pioneer Flyover,5,Pioneer Flyover,True,True,Flyover,False
+9063,17.2 Structure names,186.0,Punggol Flyover,2,Punggol Flyover,True,True,Flyover,False
+9064,17.2 Structure names,186.0,Radin Mas Flyover,1,Radin Mas Flyover,True,True,Flyover,False
+9065,17.2 Structure names,186.0,Rifle Range Flyover,5,Rifle Range Flyover,True,True,Flyover,False
+9066,17.2 Structure names,186.0,Rochor Flyover,3,Rochor Flyover,True,True,Flyover,False
+9067,17.2 Structure names,186.0,Seletar Flyover (Cte),4,Seletar Flyover,True,True,Flyover,True
+9068,17.2 Structure names,186.0,Sembawang Flyover,5,Sembawang Flyover,True,True,Flyover,False
+9069,17.2 Structure names,186.0,Tampines Flyover,5,Tampines Flyover,True,True,Flyover,False
+9070,17.2 Structure names,186.0,Tampines South Flyover,6,Tampines South Flyover,True,True,Flyover,False
+9071,17.2 Structure names,186.0,Tanah Merah Flyover,7,Tanah Merah Flyover,True,True,Flyover,False
+9072,17.2 Structure names,186.0,Tanjong Katong Flyover,4,Tanjong Katong Flyover,True,True,Flyover,False
+9073,17.2 Structure names,186.0,Tanjong Rhu Flyover,3,Tanjong Rhu Flyover,True,True,Flyover,False
+9074,17.2 Structure names,186.0,Teban Flyover,2,Teban Flyover,True,True,Flyover,False
+9075,17.2 Structure names,186.0,Telok Ayer Flyover,0,,True,False,Flyover,False
+9076,17.2 Structure names,186.0,Tengah Flyover,7,Tengah Flyover,True,True,Flyover,False
+9077,17.2 Structure names,186.0,Thomson Flyover,5,Thomson Flyover,True,True,Flyover,False
+9078,17.2 Structure names,186.0,Toa Payoh North Flyover,0,,True,False,Flyover,False
+9079,17.2 Structure names,186.0,Toa Payoh South Flyover,3,Toa Payoh South Flyover,True,True,Flyover,False
+9080,17.2 Structure names,186.0,Toh Tuck Flyover,4,Toh Tuck Flyover,True,True,Flyover,False
+9081,17.2 Structure names,186.0,Tuas Flyover,5,Tuas Flyover,True,True,Flyover,False
+9082,17.2 Structure names,186.0,Turf Club Flyover,3,Turf Club Flyover,True,True,Flyover,False
+9083,17.2 Structure names,186.0,Ulu Sembawang Flyover,3,Ulu Sembawang Flyover,True,True,Flyover,False
+9084,17.2 Structure names,186.0,University Flyover,5,University Flyover,True,True,Flyover,False
+9085,17.2 Structure names,186.0,Upper Changi Flyover,10,Upper Changi Flyover,True,True,Flyover,False
+9086,17.2 Structure names,186.0,Upper Seletar Flyover,4,Upper Seletar Flyover,True,True,Flyover,False
+9087,17.2 Structure names,186.0,Upper Thomson Flyover,4,Upper Thomson Flyover,True,True,Flyover,False
+9088,17.2 Structure names,186.0,Wayang Satu (Whitley) Flyover,4,Wayang Satu (Whitley) Flyover,True,True,Flyover,False
+9089,17.2 Structure names,186.0,Whampoa Flyover,3,Whampoa Flyover,True,True,Flyover,False
+9090,17.2 Structure names,186.0,Woodlands Flyover,4,Woodlands Flyover,True,True,Flyover,False
+9091,17.2 Structure names,186.0,Woodlands South Flyover,7,Woodlands South Flyover,True,True,Flyover,False
+9092,17.2 Structure names,186.0,Woodsville Flyover,2,Woodsville Flyover,True,True,Flyover,False
+9093,17.2 Structure names,186.0,Yew Tee Flyover,4,Yew Tee Flyover,True,True,Flyover,False
+9094,17.2 Structure names,186.0,Yio Chu Kang Flyover,2,Yio Chu Kang Flyover,True,True,Flyover,False
+9095,17.2 Structure names,186.0,Zhenghua Flyover,3,Zhenghua Flyover,True,True,Flyover,False
+9096,17.2 Structure names,187.0,Adam Flyover,4,Adam Flyover,True,True,Flyover,False
+9097,17.2 Structure names,187.0,Merdeka Bridge,2,Merdeka Bridge,True,True,Flyover,False
+9098,17.2 Structure names,187.0,Punggol East Flyover,4,Punggol East Flyover,True,True,Flyover,False
+9099,17.2 Structure names,187.0,Punggol West Flyover,4,Punggol West Flyover,True,True,Flyover,False
+9100,17.2 Structure names,187.0,Bukit Timah Seven Mile Flyover,2,Bukit Timah Seven Mile Flyover,True,True,Flyover,False
+9101,17.2 Structure names,187.0,Buangkok Flyover,4,Buangkok Flyover,True,True,Flyover,False
+9102,17.2 Structure names,187.0,Toh Guan Flyover,2,Toh Guan Flyover,True,True,Flyover,False
+9103,17.2 Structure names,187.0,West Coast Flyover,2,West Coast Flyover,True,True,Flyover,False
+9104,17.2 Structure names,187.0,Penjuru Flyover,2,Penjuru Flyover,True,True,Flyover,False
+9105,17.2 Structure names,187.0,Aljunied West Flyover,1,Aljunied West Flyover,True,True,Flyover,False
+9106,17.2 Structure names,187.0,Kallang Way Flyover,1,Kallang Way Flyover,True,True,Flyover,False
+9107,17.2 Structure names,187.0,Defu Flyover,0,,True,False,Flyover,False
+9108,17.2 Structure names,187.0,Jurong Pier Flyover,0,,True,False,Flyover,False
+9109,17.2 Structure names,187.0,Jurong Port Flyover,0,,True,False,Flyover,False
+9110,17.2 Structure names,187.0,Keppel Flyover,0,,True,False,Flyover,False
+9111,17.2 Structure names,187.0,Portsdown Flyover,1,Portsdown Flyover,True,True,Flyover,False
+9112,17.2 Structure names,187.0,Queenstown Flyover,0,,True,False,Flyover,False
+9113,17.2 Structure names,187.0,Simei Flyover,0,,True,False,Flyover,False
+9114,17.2 Structure names,187.0,Utown Flyover,0,,True,False,Flyover,False
+9115,17.2 Structure names,187.0,Seletar Aerospace Flyover,5,Seletar Aerospace Flyover,True,True,Flyover,False
+9116,17.2 Structure names,187.0,Bukit Panjang Flyover,2,Bukit Panjang Flyover,True,True,Flyover,False
+9117,17.2 Structure names,187.0,Hillview Flyover,0,,True,False,Flyover,False
+9118,17.2 Structure names,187.0,Buroh Flyover,1,Buroh Flyover,True,True,Flyover,False
+9300,17.1.6 Street and structure,184.0,Tunnel,2,Chin Swee Tunnel,True,True,Tunnel,True
+9301,17.2 Structure names,187.0,Kampong Java Tunnel,1,Kampong Java Tunnel,True,True,Tunnel,False
+9302,17.2 Structure names,187.0,Woodsville Tunnel,0,,True,False,Tunnel,False
+9303,17.2 Structure names,187.0,Fort Canning Tunnel,0,,True,False,Tunnel,False
+9304,17.2 Structure names,187.0,KPE Tunnel,0,,True,False,Tunnel,False
+9400,17.1.6 Street and structure,184.0,Underpass,3,Ang Mo Kio Underpass,True,True,Underpass,True
+9401,17.2 Structure names,187.0,Bartley Underpass,0,,True,False,Underpass,False
+9402,17.2 Structure names,187.0,Bukit Timah Underpass,1,Bukit Timah Underpass,True,True,Underpass,False
+9403,17.2 Structure names,187.0,Dunearn Underpass,2,Dunearn Underpass,True,True,Underpass,False
+9404,17.2 Structure names,187.0,Tuas Underpass,2,Tuas Underpass,True,True,Underpass,False
+9405,17.2 Structure names,187.0,Tuas West Underpass,2,Tuas West Underpass,True,True,Underpass,False
+9406,17.2 Structure names,187.0,Queensway Underpass,1,Queensway Underpass,True,True,Underpass,False
+9407,17.2 Structure names,187.0,Braddell Underpass,1,Braddell Underpass,True,True,Underpass,False
+9408,17.2 Structure names,187.0,Clementi Avenue 6 Underpass,2,Clementi Avenue 6 Underpass,True,True,Underpass,False
+9409,17.2 Structure names,187.0,Anak Bukit Underpass,2,Anak Bukit Underpass,True,True,Underpass,False
+9410,17.2 Structure names,187.0,Farrer Underpass,2,Farrer Underpass,True,True,Underpass,False
+9411,17.2 Structure names,187.0,Upper Paya Lebar Underpass,0,,True,False,Underpass,False
+9500,17.1.6 Street and structure,184.0,Viaduct,15,Keppel Viaduct,True,True,Viaduct,True
+9501,17.2 Structure names,187.0,Macritchie Viaduct,7,MacRitchie Viaduct,True,True,Viaduct,False
+9502,17.2 Structure names,188.0,Telok Blangah Viaduct,0,,True,False,Viaduct,False
+9503,17.2 Structure names,188.0,Tuas Checkpoint Viaduct,3,Tuas Checkpoint Viaduct,True,True,Viaduct,False
+9504,17.2 Structure names,188.0,Upper Serangoon Viaduct,0,,True,False,Viaduct,False
+9505,17.2 Structure names,188.0,Serangoon Viaduct,1,Serangoon Viaduct,True,True,Viaduct,False
+9506,17.2 Structure names,188.0,Lornie Viaduct,1,Lornie Viaduct,True,True,Viaduct,False
+9507,17.2 Structure names,188.0,Bartley Viaduct,4,Bartley Viaduct,True,True,Viaduct,False
+9508,17.2 Structure names,188.0,West Coast Highway Viaduct,1,West Coast Highway Viaduct,True,True,Viaduct,False

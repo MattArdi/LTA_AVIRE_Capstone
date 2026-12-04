@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cyclingRouteList>
+
+	<route id="1" name="Marina Bay">
+		<area>Central</area>
+		<coordinates>103.85994896292686,1.2828366280745163</coordinates>
+		<file>cyclingRoute/centralRoute/cyclingroute-Central-MarinaBay.kml</file>
+	</route>
+
+	<route id="2" name="Bishan">
+		<area>Central</area>
+		<coordinates>103.84929656982422,1.355333273948132</coordinates>
+		<file>cyclingRoute/centralRoute/cyclingroute-Central-Bishan.kml</file>
+	</route>
+
+	<route id="3" name="Geylang">
+		<area>Central</area>
+		<coordinates>103.8889416307211,1.3082018279939844</coordinates>
+		<file>cyclingRoute/centralRoute/cyclingroute-Central-Geylang.kml</file>
+	</route>
+
+	<route id="4" name="Kallang/Whampoa">
+		<area>Central</area>
+		<coordinates>103.86747524142265,1.3341939869213553</coordinates>
+		<file>cyclingRoute/centralRoute/cyclingroute-Central-KallangWhampoa.kml</file>
+	</route>
+
+	<route id="5" name="Ang Mo Kio">
+		<area>North East</area>
+		<coordinates>103.84434705600145,1.3671469137774603</coordinates>
+		<file>cyclingRoute/northEastRoute/cyclingroute-NorthEast-AMK.kml</file>
+	</route>
+
+	<route id="6" name="Hougang">
+		<area>North East</area>
+		<coordinates>103.89259815216066,1.3764201722595617</coordinates>
+		<file>cyclingRoute/northEastRoute/cyclingroute-NorthEast-Hougang.kml</file>
+	</route>
+
+	<route id="7" name="Punggol">
+		<area>North East</area>
+		<coordinates>103.90796083956958,1.4014916253436207</coordinates>
+		<file>cyclingRoute/northEastRoute/cyclingroute-NorthEast-Punggol.kml</file>
+	</route>
+
+	<route id="8" name="Sengkang">
+		<area>North East</area>
+		<coordinates>103.89068221673371,1.3944571120612008</coordinates>
+		<file>cyclingRoute/northEastRoute/cyclingroute-NorthEast-Sengkang.kml</file>
+	</route>
+
+	<route id="9" name="Woodlands">
+		<area>North</area>
+		<coordinates>103.7937755137682,1.4394732720430727</coordinates>
+		<file>cyclingRoute/northRoute/cyclingroute-North-Woodlands.kml</file>
+	</route>
+
+	<route id="10" name="Yishun">
+		<area>North</area>
+		<coordinates>103.83814997971058,1.4256588503979142</coordinates>
+		<file>cyclingRoute/northRoute/cyclingroute-North-Yishun.kml</file>
+	</route>
+
+	<route id="11" name="Sembawang">
+		<area>North</area>
+		<coordinates>103.81978221237662,1.4491690584133374</coordinates>
+		<file>cyclingRoute/northRoute/cyclingroute-North-Sembawang.kml</file>
+	</route>
+
+	<route id="12" name="Bukit Batok">
+		<area>West</area>
+		<coordinates>103.74775886535646,1.3615327983323098</coordinates>
+		<file>cyclingRoute/westRoute/cyclingroute-West-Bukitbatok.kml</file>
+	</route>
+
+	<route id="13" name="Bukit Panjang">
+		<area>West</area>
+		<coordinates>103.76871714368464,1.3758017662116429</coordinates>
+		<file>cyclingRoute/westRoute/cyclingroute-West-BukitPanjang.kml</file>
+	</route>
+
+	<route id="14" name="Choa Chu Kang">
+		<area>West</area>
+		<coordinates>103.74617099761964,1.3941819318640705</coordinates>
+		<file>cyclingRoute/westRoute/cyclingroute-West-CCK.kml</file>
+	</route>
+
+	<route id="15" name="Clementi">
+		<area>West</area>
+		<coordinates>103.77142064273359,1.3111652298718246</coordinates>
+		<file>cyclingRoute/westRoute/cyclingroute-West-Clementi.kml</file>
+	</route>
+
+	<route id="16" name="Jurong Lake">
+		<area>West</area>
+		<coordinates>103.73315893113613,1.345750559877729</coordinates>
+		<file>cyclingRoute/westRoute/cyclingroute-West-JurongLake.kml</file>
+	</route>
+
+	<route id="17" name="Jurong West">
+		<area>West</area>
+		<coordinates>103.72230134904385,1.334810141094449</coordinates>
+		<file>cyclingRoute/westRoute/cyclingroute-West-JurongWest.kml</file>
+	</route>
+
+	<route id="18" name="Bedok">
+		<area>East</area>
+		<coordinates>103.93303178250791,1.328172628283405</coordinates>
+		<file>cyclingRoute/eastRoute/cyclingroute-East-Bedok.kml</file>
+	</route>
+
+	<route id="19" name="Changi-Simei">
+		<area>East</area>
+		<coordinates>103.95521163940431,1.343427568490875</coordinates>
+		<file>cyclingRoute/eastRoute/cyclingroute-East-ChangiSimei.kml</file>
+	</route>
+
+	<route id="20" name="Tampines">
+		<area>East</area>
+		<coordinates>103.94435405731203,1.353080847659598</coordinates>
+		<file>cyclingRoute/eastRoute/cyclingroute-East-Tampines.kml</file>
+	</route>
+
+	<route id="21" name="Pasir Ris">
+		<area>East</area>
+		<coordinates>103.94878573715687,1.37335344649393</coordinates>
+		<file>cyclingRoute/eastRoute/cyclingroute-East-PasirRis.kml</file>
+	</route>
+
+</cyclingRouteList>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="West-ChoaChuKang" id="West-ChoaChuKang">
+	<SimpleField name="CYL_PATH_C" type="string"></SimpleField>
+	<SimpleField name="CYL_PATH_1" type="string"></SimpleField>
+	<SimpleField name="orig_ogc_fid" type="int"></SimpleField>
+</Schema>
+<Folder><name>West-Choa Chu Kang</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Choa Chu Kang</SimpleData>
+		<SimpleData name="orig_ogc_fid">2880</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.745049649006,1.39250192195006 103.745177672859,1.39277324481959 103.74533939741,1.39302421782197 103.7454758448,1.39321916445017 103.745747436237,1.39358039151048</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Choa Chu Kang</SimpleData>
+		<SimpleData name="orig_ogc_fid">2881</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.745747436237,1.39358039151048 103.745884372999,1.39376473784433 103.74600818645,1.39393932108562 103.746190388491,1.39418492472307 103.746314581657,1.39437865033414 103.74642698338,1.39454634185248 103.746620404576,1.39486736688977 103.746924614393,1.39540895133559 103.74701445405,1.39561696548973 103.747078640254,1.39580772584195 103.747111008452,1.3959006732882 103.747123632691,1.3959785395641 103.747191357976,1.39617154104436 103.747201091725,1.39623623025759 103.747186561691,1.39627097563832 103.747169442845,1.39629538155688</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Choa Chu Kang</SimpleData>
+		<SimpleData name="orig_ogc_fid">2882</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.745049649006,1.39250192195006 103.745029815063,1.39245620715603 103.744997067965,1.39242412907677 103.744991135791,1.39242246862321</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Choa Chu Kang</SimpleData>
+		<SimpleData name="orig_ogc_fid">2883</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.744991135791,1.39242246862321 103.744961966506,1.39241427286913 103.744919861769,1.39240685432951 103.744807565706,1.3924315505749 103.744778935768,1.39243727565029</coordinates></LineString></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

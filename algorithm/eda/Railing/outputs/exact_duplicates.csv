@@ -1,0 +1,1784 @@
+OBJECTID,length_m,planning_area,group
+37460,12.69,Ang Mo Kio,0
+32713,12.69,Ang Mo Kio,0
+36995,2.43,Sengkang,1
+32247,2.43,Sengkang,1
+37318,18.09,Ang Mo Kio,2
+37663,18.09,Ang Mo Kio,2
+31700,7.23,Sengkang,3
+4997,7.23,Sengkang,3
+37392,6.23,Sengkang,4
+36870,6.23,Sengkang,4
+25699,5.98,Sengkang,5
+32480,5.98,Sengkang,5
+37059,9.01,Ang Mo Kio,6
+37524,9.01,Ang Mo Kio,6
+37455,10.25,Ang Mo Kio,7
+32708,10.25,Ang Mo Kio,7
+24300,8.09,Sengkang,8
+32087,8.09,Sengkang,8
+37636,4.74,Sengkang,9
+32300,4.74,Sengkang,9
+25692,11.4,Sengkang,10
+32094,11.4,Sengkang,10
+37558,5.47,Sengkang,11
+38307,5.47,Sengkang,11
+38746,21.68,Sengkang,12
+37180,21.68,Sengkang,12
+37587,8.33,Ang Mo Kio,13
+36815,8.33,Ang Mo Kio,13
+31513,6.1,Sengkang,14
+37434,6.1,Sengkang,14
+37459,9.46,Ang Mo Kio,15
+32712,9.46,Ang Mo Kio,15
+32979,11.63,Ang Mo Kio,16
+38549,11.63,Ang Mo Kio,16
+3288,8.94,Sengkang,17
+31115,8.94,Sengkang,17
+31216,23.19,Ang Mo Kio,18
+37444,23.19,Ang Mo Kio,18
+37968,1.09,Sengkang,19
+37306,1.09,Sengkang,19
+1320,15.0,Tampines,20
+293,15.0,Tampines,20
+38166,17.0,Ang Mo Kio,21
+37136,17.0,Ang Mo Kio,21
+36823,6.74,Ang Mo Kio,22
+37956,6.74,Ang Mo Kio,22
+38208,6.4,Sengkang,23
+37555,6.4,Sengkang,23
+37173,4.61,Ang Mo Kio,24
+31496,4.61,Ang Mo Kio,24
+22109,6.14,Tampines,25
+1195,6.14,Tampines,25
+37254,12.56,Sengkang,26
+37547,12.56,Sengkang,26
+32228,13.72,Sengkang,27
+32137,13.72,Sengkang,27
+37567,7.04,Ang Mo Kio,28
+37416,7.04,Ang Mo Kio,28
+38345,9.27,Sengkang,29
+37007,9.27,Sengkang,29
+32982,17.09,Ang Mo Kio,30
+38642,17.09,Ang Mo Kio,30
+37185,11.97,Sengkang,31
+38751,11.97,Sengkang,31
+32299,5.22,Sengkang,32
+37635,5.22,Sengkang,32
+37001,13.25,Sengkang,33
+32253,13.25,Sengkang,33
+36878,6.01,Sengkang,34
+37400,6.01,Sengkang,34
+37511,14.95,Ang Mo Kio,35
+32100,14.95,Ang Mo Kio,35
+31309,24.01,Sengkang,36
+38660,24.01,Sengkang,36
+37300,8.97,Sengkang,37
+37887,8.97,Sengkang,37
+37501,32.74,Ang Mo Kio,38
+38230,32.74,Ang Mo Kio,38
+37082,29.84,Sengkang,39
+38745,29.84,Sengkang,39
+1448,0.92,Tampines,40
+22719,0.92,Tampines,40
+38057,27.18,Ang Mo Kio,41
+37311,27.18,Ang Mo Kio,41
+37906,3.71,Ang Mo Kio,42
+32569,3.71,Ang Mo Kio,42
+37892,21.43,Sengkang,43
+38791,21.43,Sengkang,43
+36813,7.34,Ang Mo Kio,44
+37585,7.34,Ang Mo Kio,44
+36907,9.6,Sengkang,45
+37265,9.6,Sengkang,45
+37802,12.17,Ang Mo Kio,46
+32012,12.17,Ang Mo Kio,46
+12151,5.52,Sengkang,47
+31604,5.52,Sengkang,47
+36926,8.92,Ang Mo Kio,48
+31383,8.92,Ang Mo Kio,48
+38170,11.78,Ang Mo Kio,49
+37137,11.78,Ang Mo Kio,49
+33554,18.18,Ang Mo Kio,50
+31239,18.18,Ang Mo Kio,50
+38233,15.34,Ang Mo Kio,51
+37504,15.34,Ang Mo Kio,51
+32757,6.08,Sengkang,52
+38008,6.08,Sengkang,52
+38795,12.2,Sengkang,53
+38252,12.2,Sengkang,53
+32136,20.98,Sengkang,54
+32227,20.98,Sengkang,54
+37801,10.83,Ang Mo Kio,55
+32011,10.83,Ang Mo Kio,55
+37557,4.29,Sengkang,56
+38210,4.29,Sengkang,56
+32296,6.28,Sengkang,57
+37632,6.28,Sengkang,57
+37564,19.69,Ang Mo Kio,58
+31987,19.69,Ang Mo Kio,58
+38343,13.03,Sengkang,59
+37005,13.03,Sengkang,59
+32873,3.99,Sengkang,60
+38101,3.99,Sengkang,60
+32317,5.61,Sengkang,61
+37725,5.61,Sengkang,61
+36994,9.07,Sengkang,62
+32246,9.07,Sengkang,62
+37326,39.96,Ang Mo Kio,63
+37155,39.96,Ang Mo Kio,63
+38206,5.37,Sengkang,64
+37553,5.37,Sengkang,64
+5654,8.99,Sengkang,65
+32084,8.99,Sengkang,65
+38656,54.67,Sengkang,66
+31305,54.67,Sengkang,66
+38224,11.84,Ang Mo Kio,67
+32265,11.84,Ang Mo Kio,67
+7166,11.22,Sengkang,68
+32082,11.22,Sengkang,68
+36871,11.7,Sengkang,69
+37393,11.7,Sengkang,69
+37580,7.7,Ang Mo Kio,70
+37429,7.7,Ang Mo Kio,70
+36798,13.87,Yishun,71
+38740,13.87,Yishun,71
+37309,20.31,Sengkang,72
+38055,20.31,Sengkang,72
+32326,6.01,Sengkang,73
+31617,6.01,Sengkang,73
+37902,12.79,Ang Mo Kio,74
+32474,12.79,Ang Mo Kio,74
+37080,18.7,Seletar,75
+38743,18.7,Seletar,75
+37654,11.66,Sengkang,76
+37931,11.66,Sengkang,76
+37591,5.12,Ang Mo Kio,77
+36819,5.12,Ang Mo Kio,77
+38010,11.6,Sengkang,78
+31121,11.6,Sengkang,78
+32813,9.65,Sengkang,79
+37436,9.65,Sengkang,79
+38089,7.15,Sengkang,80
+31874,7.15,Sengkang,80
+36313,2.99,Bukit Timah,81
+36418,2.99,Bukit Timah,81
+38468,9.26,Sengkang,82
+32242,9.26,Sengkang,82
+32803,26.18,Ang Mo Kio,83
+38770,26.18,Ang Mo Kio,83
+32268,14.91,Ang Mo Kio,84
+31243,14.91,Ang Mo Kio,84
+37038,5.87,Ang Mo Kio,85
+37467,5.87,Ang Mo Kio,85
+31389,12.21,Ang Mo Kio,86
+38173,12.21,Ang Mo Kio,86
+37527,1.15,Ang Mo Kio,87
+37062,1.15,Ang Mo Kio,87
+37247,9.09,Sengkang,88
+37540,9.09,Sengkang,88
+36803,4.29,Sengkang,89
+37560,4.29,Sengkang,89
+37390,7.61,Sengkang,90
+36868,7.61,Sengkang,90
+37512,14.97,Ang Mo Kio,91
+32101,14.97,Ang Mo Kio,91
+32660,6.31,Sengkang,92
+37647,6.31,Sengkang,92
+32476,10.36,Ang Mo Kio,93
+37904,10.36,Ang Mo Kio,93
+37658,13.98,Sengkang,94
+37313,13.98,Sengkang,94
+32318,4.76,Sengkang,95
+37726,4.76,Sengkang,95
+37121,11.98,Ang Mo Kio,96
+37803,11.98,Ang Mo Kio,96
+38255,12.23,Sengkang,97
+38798,12.23,Sengkang,97
+37246,3.29,Sengkang,98
+37539,3.29,Sengkang,98
+37721,5.94,Sengkang,99
+32767,5.94,Sengkang,99
+37183,9.38,Sengkang,100
+38749,9.38,Sengkang,100
+37468,5.34,Ang Mo Kio,101
+37039,5.34,Ang Mo Kio,101
+32081,3.28,Sengkang,102
+6043,3.28,Sengkang,102
+31759,4.72,Sengkang,103
+38128,4.72,Sengkang,103
+38103,4.68,Sengkang,104
+32875,4.68,Sengkang,104
+37898,29.8,Ang Mo Kio,105
+32207,29.8,Ang Mo Kio,105
+37401,9.22,Ang Mo Kio,106
+38227,9.22,Ang Mo Kio,106
+32267,0.59,Ang Mo Kio,107
+38226,0.59,Ang Mo Kio,107
+1221,3.03,Tampines,108
+22111,3.03,Tampines,108
+37181,19.2,Sengkang,109
+38747,19.2,Sengkang,109
+32761,4.41,Sengkang,110
+37329,4.41,Sengkang,110
+38231,20.98,Ang Mo Kio,111
+37502,20.98,Ang Mo Kio,111
+36996,22.87,Sengkang,112
+32248,22.87,Sengkang,112
+37036,6.66,Ang Mo Kio,113
+37465,6.66,Ang Mo Kio,113
+32812,36.69,Ang Mo Kio,114
+37052,36.69,Ang Mo Kio,114
+31233,26.33,Ang Mo Kio,115
+33548,26.33,Ang Mo Kio,115
+37122,7.82,Ang Mo Kio,116
+37804,7.82,Ang Mo Kio,116
+37249,8.99,Sengkang,117
+37542,8.99,Sengkang,117
+37955,6.6,Ang Mo Kio,118
+36822,6.6,Ang Mo Kio,118
+36866,8.99,Sengkang,119
+37388,8.99,Sengkang,119
+37664,23.36,Ang Mo Kio,120
+31990,23.36,Ang Mo Kio,120
+25033,3.79,Clementi,121
+29792,3.79,Clementi,121
+37418,5.32,Ang Mo Kio,122
+37569,5.32,Ang Mo Kio,122
+31884,9.4,Sengkang,123
+38464,9.4,Sengkang,123
+37516,16.0,Ang Mo Kio,124
+32105,16.0,Ang Mo Kio,124
+31314,27.56,Sengkang,125
+38665,27.56,Sengkang,125
+37189,23.46,Sengkang,126
+38755,23.46,Sengkang,126
+32698,11.94,Sengkang,127
+37777,11.94,Sengkang,127
+32256,30.53,Ang Mo Kio,128
+37673,30.53,Ang Mo Kio,128
+31622,4.68,Sengkang,129
+32331,4.68,Sengkang,129
+22238,9.02,Tampines,130
+29209,9.02,Tampines,130
+37178,6.83,Ang Mo Kio,131
+31501,6.83,Ang Mo Kio,131
+37160,21.01,Ang Mo Kio,132
+1808,21.01,Ang Mo Kio,132
+37509,17.84,Ang Mo Kio,133
+32098,17.84,Ang Mo Kio,133
+6766,15.81,Bukit Panjang,134
+6655,15.81,Bukit Panjang,134
+32091,8.99,Sengkang,135
+23943,8.99,Sengkang,135
+38236,13.66,Ang Mo Kio,136
+37507,13.66,Ang Mo Kio,136
+1807,24.98,Ang Mo Kio,137
+37159,24.98,Ang Mo Kio,137
+37639,5.14,Sengkang,138
+32303,5.14,Sengkang,138
+38280,9.18,Sengkang,139
+32771,9.18,Sengkang,139
+3609,7.59,Sengkang,140
+31704,7.59,Sengkang,140
+32799,17.09,Serangoon,141
+38673,17.09,Serangoon,141
+37456,6.38,Ang Mo Kio,142
+32709,6.38,Ang Mo Kio,142
+32718,10.07,Ang Mo Kio,143
+37843,10.07,Ang Mo Kio,143
+5935,12.01,Sengkang,144
+32085,12.01,Sengkang,144
+31499,4.55,Ang Mo Kio,145
+37176,4.55,Ang Mo Kio,145
+37676,36.05,Ang Mo Kio,146
+32259,36.05,Ang Mo Kio,146
+32706,5.58,Sengkang,147
+38127,5.58,Sengkang,147
+31110,14.49,Sengkang,148
+33580,14.49,Sengkang,148
+36307,3.45,Bukit Timah,149
+36412,3.45,Bukit Timah,149
+37900,14.19,Ang Mo Kio,150
+32209,14.19,Ang Mo Kio,150
+38159,10.27,Ang Mo Kio,151
+37129,10.27,Ang Mo Kio,151
+32007,7.18,Ang Mo Kio,152
+37797,7.18,Ang Mo Kio,152
+31701,12.7,Sengkang,153
+6934,12.7,Sengkang,153
+38341,9.63,Sengkang,154
+37003,9.63,Sengkang,154
+38085,41.84,Sengkang,155
+31638,41.84,Sengkang,155
+32886,17.12,Ang Mo Kio,156
+38546,17.12,Ang Mo Kio,156
+37067,17.0,Ang Mo Kio,157
+37532,17.0,Ang Mo Kio,157
+37630,0.19,Ang Mo Kio,158
+37068,0.19,Ang Mo Kio,158
+31498,7.61,Ang Mo Kio,159
+37175,7.61,Ang Mo Kio,159
+36817,9.09,Ang Mo Kio,160
+37589,9.09,Ang Mo Kio,160
+32107,17.86,Ang Mo Kio,161
+37894,17.86,Ang Mo Kio,161
+37328,4.53,Sengkang,162
+32760,4.53,Sengkang,162
+32386,6.04,Sengkang,163
+25695,6.04,Sengkang,163
+37760,14.34,Ang Mo Kio,164
+37319,14.34,Ang Mo Kio,164
+37064,8.1,Ang Mo Kio,165
+37529,8.1,Ang Mo Kio,165
+37049,14.82,Ang Mo Kio,166
+32809,14.82,Ang Mo Kio,166
+7276,9.9,Sengkang,167
+32083,9.9,Sengkang,167
+37774,17.69,Sengkang,168
+32695,17.69,Sengkang,168
+31116,5.99,Sengkang,169
+3289,5.99,Sengkang,169
+32141,9.41,Sengkang,170
+32232,9.41,Sengkang,170
+32481,6.37,Sengkang,171
+25700,6.37,Sengkang,171
+31996,20.61,Ang Mo Kio,172
+37670,20.61,Ang Mo Kio,172
+32880,6.71,Ang Mo Kio,173
+38540,6.71,Ang Mo Kio,173
+36930,10.09,Ang Mo Kio,174
+31387,10.09,Ang Mo Kio,174
+37012,21.1,Sengkang,175
+36864,21.1,Sengkang,175
+5863,8.45,Sengkang,176
+31706,8.45,Sengkang,176
+31632,7.51,Sengkang,177
+32691,7.51,Sengkang,177
+38209,4.73,Sengkang,178
+37556,4.73,Sengkang,178
+37029,5.34,Ang Mo Kio,179
+37075,5.34,Ang Mo Kio,179
+31304,27.58,Sengkang,180
+38655,27.58,Sengkang,180
+38657,19.92,Ang Mo Kio,181
+31306,19.92,Ang Mo Kio,181
+37775,17.69,Sengkang,182
+32696,17.69,Sengkang,182
+37770,7.43,Sengkang,183
+32601,7.43,Sengkang,183
+32239,5.08,Sengkang,184
+37767,5.08,Sengkang,184
+16991,1.2,Bedok,185
+22283,1.2,Bedok,185
+36814,8.1,Ang Mo Kio,186
+37586,8.1,Ang Mo Kio,186
+38792,8.2,Sengkang,187
+37893,8.2,Sengkang,187
+33578,14.84,Sengkang,188
+31108,14.84,Sengkang,188
+32721,4.95,Ang Mo Kio,189
+37846,4.95,Ang Mo Kio,189
+25318,14.99,Jurong East,190
+27298,14.99,Jurong East,190
+32810,11.31,Ang Mo Kio,191
+37050,11.31,Ang Mo Kio,191
+31993,14.8,Ang Mo Kio,192
+37667,14.8,Ang Mo Kio,192
+32805,21.92,Serangoon,193
+36951,21.92,Serangoon,193
+37764,5.35,Sengkang,194
+32236,5.35,Sengkang,194
+37531,11.78,Ang Mo Kio,195
+37066,11.78,Ang Mo Kio,195
+37963,12.17,Ang Mo Kio,196
+37208,12.17,Ang Mo Kio,196
+38095,2.68,Sengkang,197
+32867,2.68,Sengkang,197
+32881,5.34,Ang Mo Kio,198
+38541,5.34,Ang Mo Kio,198
+32263,10.5,Ang Mo Kio,199
+38222,10.5,Ang Mo Kio,199
+38750,9.33,Sengkang,200
+37184,9.33,Sengkang,200
+37588,7.84,Ang Mo Kio,201
+36816,7.84,Ang Mo Kio,201
+37443,27.2,Sengkang,202
+31215,27.2,Sengkang,202
+37164,35.02,Ang Mo Kio,203
+36806,35.02,Ang Mo Kio,203
+32103,17.34,Ang Mo Kio,204
+37514,17.34,Ang Mo Kio,204
+36862,6.26,Sengkang,205
+37010,6.26,Sengkang,205
+32690,10.29,Sengkang,206
+31631,10.29,Sengkang,206
+31500,7.74,Ang Mo Kio,207
+37177,7.74,Ang Mo Kio,207
+32866,4.65,Sengkang,208
+38094,4.65,Sengkang,208
+37662,7.18,Ang Mo Kio,209
+37317,7.18,Ang Mo Kio,209
+37550,1.55,Ang Mo Kio,210
+38203,1.55,Ang Mo Kio,210
+32602,6.04,Sengkang,211
+37771,6.04,Sengkang,211
+36310,1.52,Bukit Timah,212
+36415,1.52,Bukit Timah,212
+38175,10.58,Ang Mo Kio,213
+31391,10.58,Ang Mo Kio,213
+37433,9.15,Sengkang,214
+31512,9.15,Sengkang,214
+37722,4.67,Sengkang,215
+32768,4.67,Sengkang,215
+36776,2.71,Bukit Timah,216
+36320,2.71,Bukit Timah,216
+32485,6.63,Sengkang,217
+25563,6.63,Sengkang,217
+37918,9.24,Sengkang,218
+37255,9.24,Sengkang,218
+37806,27.7,Ang Mo Kio,219
+37124,27.7,Ang Mo Kio,219
+32127,7.44,Sengkang,220
+32791,7.44,Sengkang,220
+37889,21.4,Sengkang,221
+38788,21.4,Sengkang,221
+37076,7.78,Ang Mo Kio,222
+37030,7.78,Ang Mo Kio,222
+37025,12.96,Ang Mo Kio,223
+37071,12.96,Ang Mo Kio,223
+31629,6.06,Sengkang,224
+32688,6.06,Sengkang,224
+32773,15.2,Ang Mo Kio,225
+38282,15.2,Ang Mo Kio,225
+32687,12.25,Sengkang,226
+31628,12.25,Sengkang,226
+32763,4.14,Sengkang,227
+37717,4.14,Sengkang,227
+37188,20.5,Sengkang,228
+38754,20.5,Sengkang,228
+37466,6.61,Ang Mo Kio,229
+37037,6.61,Ang Mo Kio,229
+37530,2.99,Ang Mo Kio,230
+37065,2.99,Ang Mo Kio,230
+32684,18.26,Sengkang,231
+31625,18.26,Sengkang,231
+32261,21.23,Ang Mo Kio,232
+37678,21.23,Ang Mo Kio,232
+31636,10.48,Sengkang,233
+38083,10.48,Sengkang,233
+32774,15.04,Yishun,234
+38283,15.04,Yishun,234
+38125,5.89,Sengkang,235
+32704,5.89,Sengkang,235
+36905,9.95,Sengkang,236
+37263,9.95,Sengkang,236
+32870,5.24,Sengkang,237
+38098,5.24,Sengkang,237
+25693,4.98,Sengkang,238
+32095,4.98,Sengkang,238
+32483,6.97,Sengkang,239
+23389,6.97,Sengkang,239
+37269,12.0,Sengkang,240
+36911,12.0,Sengkang,240
+38020,17.58,Sengkang,241
+31510,17.58,Sengkang,241
+37026,15.49,Ang Mo Kio,242
+37072,15.49,Ang Mo Kio,242
+32130,7.99,Sengkang,243
+32794,7.99,Sengkang,243
+32097,33.83,Ang Mo Kio,244
+37508,33.83,Ang Mo Kio,244
+32662,5.93,Sengkang,245
+38006,5.93,Sengkang,245
+32492,5.54,Sengkang,246
+25327,5.54,Sengkang,246
+37545,19.44,Sengkang,247
+37252,19.44,Sengkang,247
+32782,12.29,Sengkang,248
+38650,12.29,Sengkang,248
+32230,14.32,Sengkang,249
+32139,14.32,Sengkang,249
+38535,10.15,Ang Mo Kio,250
+32577,10.15,Ang Mo Kio,250
+27060,6.09,Sengkang,251
+32489,6.09,Sengkang,251
+37063,8.18,Ang Mo Kio,252
+37528,8.18,Ang Mo Kio,252
+38669,14.64,Serangoon,253
+31318,14.64,Serangoon,253
+37060,13.41,Ang Mo Kio,254
+37525,13.41,Ang Mo Kio,254
+37526,1.47,Ang Mo Kio,255
+37061,1.47,Ang Mo Kio,255
+32328,3.46,Sengkang,256
+31619,3.46,Sengkang,256
+36919,29.96,Yishun,257
+29050,29.96,Yishun,257
+37330,4.24,Sengkang,258
+32762,4.24,Sengkang,258
+37077,5.74,Ang Mo Kio,259
+37031,5.74,Ang Mo Kio,259
+37002,7.76,Sengkang,260
+38340,7.76,Sengkang,260
+37844,19.57,Ang Mo Kio,261
+32719,19.57,Ang Mo Kio,261
+37645,4.43,Sengkang,262
+32392,4.43,Sengkang,262
+37964,10.7,Ang Mo Kio,263
+37209,10.7,Ang Mo Kio,263
+37584,6.82,Ang Mo Kio,264
+36812,6.82,Ang Mo Kio,264
+38664,13.05,Sengkang,265
+31313,13.05,Sengkang,265
+37161,12.03,Ang Mo Kio,266
+1809,12.03,Ang Mo Kio,266
+37792,5.91,Sengkang,267
+37287,5.91,Sengkang,267
+38758,4.09,Ang Mo Kio,268
+31487,4.09,Ang Mo Kio,268
+1002,12.01,Ang Mo Kio,269
+37162,12.01,Ang Mo Kio,269
+37510,14.95,Ang Mo Kio,270
+32099,14.95,Ang Mo Kio,270
+37653,5.99,Sengkang,271
+37930,5.99,Sengkang,271
+31249,3.32,Ang Mo Kio,272
+38079,3.32,Ang Mo Kio,272
+22812,3.06,Tampines,273
+1046,3.06,Tampines,273
+32477,4.31,Ang Mo Kio,274
+37905,4.31,Ang Mo Kio,274
+32092,8.97,Sengkang,275
+25683,8.97,Sengkang,275
+38108,6.09,Sengkang,276
+32294,6.09,Sengkang,276
+31247,7.15,Ang Mo Kio,277
+32272,7.15,Ang Mo Kio,277
+32327,4.05,Sengkang,278
+31618,4.05,Sengkang,278
+32570,9.45,Ang Mo Kio,279
+37907,9.45,Ang Mo Kio,279
+37517,19.27,Ang Mo Kio,280
+32106,19.27,Ang Mo Kio,280
+32868,5.83,Sengkang,281
+38096,5.83,Sengkang,281
+31310,23.27,Sengkang,282
+38661,23.27,Sengkang,282
+37325,17.84,Sengkang,283
+37154,17.84,Sengkang,283
+31985,2.3,Sengkang,284
+38136,2.3,Sengkang,284
+32777,0.69,Sengkang,285
+38645,0.69,Sengkang,285
+9130,6.02,Sengkang,286
+31697,6.02,Sengkang,286
+32003,7.46,Ang Mo Kio,287
+37697,7.46,Ang Mo Kio,287
+37054,38.6,Ang Mo Kio,288
+37519,38.6,Ang Mo Kio,288
+37925,8.97,Sengkang,289
+37262,8.97,Sengkang,289
+37926,12.0,Sengkang,290
+37649,12.0,Sengkang,290
+31224,6.59,Ang Mo Kio,291
+37452,6.59,Ang Mo Kio,291
+32244,9.58,Sengkang,292
+38470,9.58,Sengkang,292
+36875,1.93,Sengkang,293
+37397,1.93,Sengkang,293
+31118,6.64,Sengkang,294
+3291,6.64,Sengkang,294
+37790,10.34,Sengkang,295
+36916,10.34,Sengkang,295
+11003,5.95,Sengkang,296
+31608,5.95,Sengkang,296
+31388,10.44,Ang Mo Kio,297
+38172,10.44,Ang Mo Kio,297
+33542,31.12,Ang Mo Kio,298
+31227,31.12,Ang Mo Kio,298
+36771,0.62,Bukit Timah,299
+36315,0.62,Bukit Timah,299
+31620,6.14,Sengkang,300
+32329,6.14,Sengkang,300
+38759,7.93,Ang Mo Kio,301
+31488,7.93,Ang Mo Kio,301
+31319,4.59,Ang Mo Kio,302
+37453,4.59,Ang Mo Kio,302
+38277,15.48,Ang Mo Kio,303
+31397,15.48,Ang Mo Kio,303
+36998,17.49,Sengkang,304
+32250,17.49,Sengkang,304
+38100,4.5,Sengkang,305
+32872,4.5,Sengkang,305
+32576,16.09,Ang Mo Kio,306
+38534,16.09,Ang Mo Kio,306
+37058,1.43,Ang Mo Kio,307
+37523,1.43,Ang Mo Kio,307
+31315,2.23,Sengkang,308
+38666,2.23,Sengkang,308
+32243,11.86,Sengkang,309
+38469,11.86,Sengkang,309
+37152,30.59,Ang Mo Kio,310
+37323,30.59,Ang Mo Kio,310
+37789,7.35,Sengkang,311
+36915,7.35,Sengkang,311
+37695,2.08,Ang Mo Kio,312
+32001,2.08,Ang Mo Kio,312
+32686,15.23,Sengkang,313
+31627,15.23,Sengkang,313
+38802,18.59,Sengkang,314
+38259,18.59,Sengkang,314
+31611,8.89,Sengkang,315
+37534,8.89,Sengkang,315
+38760,12.12,Ang Mo Kio,316
+31489,12.12,Ang Mo Kio,316
+31502,5.88,Ang Mo Kio,317
+37689,5.88,Ang Mo Kio,317
+32255,17.46,Ang Mo Kio,318
+37672,17.46,Ang Mo Kio,318
+31122,11.98,Sengkang,319
+38011,11.98,Sengkang,319
+22018,12.29,Tampines,320
+1220,12.29,Tampines,320
+38007,3.42,Sengkang,321
+32663,3.42,Sengkang,321
+32683,15.24,Sengkang,322
+31624,15.24,Sengkang,322
+39685,6.38,Yishun,323
+39684,6.38,Yishun,323
+25697,6.1,Sengkang,324
+32478,6.1,Sengkang,324
+38134,6.25,Sengkang,325
+31983,6.25,Sengkang,325
+37261,14.98,Sengkang,326
+37924,14.98,Sengkang,326
+37769,5.36,Sengkang,327
+32600,5.36,Sengkang,327
+36865,8.8,Sengkang,328
+37387,8.8,Sengkang,328
+32772,18.34,Sengkang,329
+38281,18.34,Sengkang,329
+36824,6.4,Ang Mo Kio,330
+37957,6.4,Ang Mo Kio,330
+32090,8.99,Sengkang,331
+24653,8.99,Sengkang,331
+32479,6.22,Sengkang,332
+25698,6.22,Sengkang,332
+37669,12.24,Ang Mo Kio,333
+31995,12.24,Ang Mo Kio,333
+36879,16.64,Sengkang,334
+36898,16.64,Sengkang,334
+37131,12.65,Ang Mo Kio,335
+38161,12.65,Ang Mo Kio,335
+37500,11.59,Ang Mo Kio,336
+38229,11.59,Ang Mo Kio,336
+38163,8.82,Ang Mo Kio,337
+37133,8.82,Ang Mo Kio,337
+38543,12.1,Ang Mo Kio,338
+32883,12.1,Ang Mo Kio,338
+947,1.43,Serangoon,339
+951,1.43,Serangoon,339
+32241,9.65,Sengkang,340
+38467,9.65,Sengkang,340
+38228,9.72,Ang Mo Kio,341
+37499,9.72,Ang Mo Kio,341
+27062,6.18,Sengkang,342
+32491,6.18,Sengkang,342
+37423,5.68,Ang Mo Kio,343
+37574,5.68,Ang Mo Kio,343
+37259,17.97,Sengkang,344
+37922,17.97,Sengkang,344
+31385,9.57,Ang Mo Kio,345
+36928,9.57,Ang Mo Kio,345
+32390,6.0,Sengkang,346
+37643,6.0,Sengkang,346
+952,18.34,Tampines,347
+22107,18.34,Tampines,347
+37253,18.02,Sengkang,348
+37546,18.02,Sengkang,348
+31641,12.54,Sengkang,349
+38088,12.54,Sengkang,349
+31879,10.12,Sengkang,350
+38459,10.12,Sengkang,350
+37462,6.97,Ang Mo Kio,351
+37033,6.97,Ang Mo Kio,351
+15270,0.62,Queenstown,352
+7854,0.62,Queenstown,352
+31384,9.03,Ang Mo Kio,353
+36927,9.03,Ang Mo Kio,353
+36321,0.51,Bukit Timah,354
+36777,0.51,Bukit Timah,354
+36778,15.21,Bukit Timah,355
+36322,15.21,Bukit Timah,355
+32235,5.94,Sengkang,356
+37763,5.94,Sengkang,356
+32102,15.07,Ang Mo Kio,357
+37513,15.07,Ang Mo Kio,357
+36802,4.47,Sengkang,358
+37559,4.47,Sengkang,358
+31392,10.38,Ang Mo Kio,359
+38176,10.38,Ang Mo Kio,359
+31220,8.84,Ang Mo Kio,360
+37448,8.84,Ang Mo Kio,360
+31885,9.37,Sengkang,361
+38465,9.37,Sengkang,361
+37074,4.51,Ang Mo Kio,362
+37028,4.51,Ang Mo Kio,362
+37520,35.79,Ang Mo Kio,363
+37055,35.79,Ang Mo Kio,363
+25691,12.01,Sengkang,364
+32093,12.01,Sengkang,364
+32009,24.4,Ang Mo Kio,365
+37799,24.4,Ang Mo Kio,365
+37538,11.97,Sengkang,366
+31615,11.97,Sengkang,366
+37009,8.96,Sengkang,367
+36861,8.96,Sengkang,367
+37515,21.61,Ang Mo Kio,368
+32104,21.61,Ang Mo Kio,368
+32129,6.9,Sengkang,369
+32793,6.9,Sengkang,369
+38284,15.15,Sengkang,370
+32775,15.15,Sengkang,370
+37778,9.01,Sengkang,371
+32699,9.01,Sengkang,371
+37291,9.07,Yishun,372
+37878,9.07,Yishun,372
+31214,27.44,Sengkang,373
+37442,27.44,Sengkang,373
+37102,24.54,Woodlands,374
+37104,24.54,Woodlands,374
+37961,7.35,Ang Mo Kio,375
+36828,7.35,Ang Mo Kio,375
+38529,6.95,Ang Mo Kio,376
+32571,6.95,Ang Mo Kio,376
+5866,6.41,Sengkang,377
+31707,6.41,Sengkang,377
+37024,30.48,Ang Mo Kio,378
+37070,30.48,Ang Mo Kio,378
+38131,5.52,Sengkang,379
+31980,5.52,Sengkang,379
+31286,9.94,Ang Mo Kio,380
+36925,9.94,Ang Mo Kio,380
+38256,21.32,Sengkang,381
+38799,21.32,Sengkang,381
+32770,6.06,Sengkang,382
+38279,6.06,Sengkang,382
+12446,5.79,Tampines,383
+1029,5.79,Tampines,383
+37186,19.37,Sengkang,384
+38752,19.37,Sengkang,384
+37537,8.96,Sengkang,385
+31614,8.96,Sengkang,385
+31613,8.99,Sengkang,386
+37536,8.99,Sengkang,386
+36804,2.88,Sengkang,387
+37561,2.88,Sengkang,387
+31394,1.43,Ang Mo Kio,388
+38274,1.43,Ang Mo Kio,388
+37056,10.02,Ang Mo Kio,389
+37521,10.02,Ang Mo Kio,389
+38739,14.46,Sengkang,390
+36797,14.46,Sengkang,390
+36917,12.23,Sengkang,391
+37791,12.23,Sengkang,391
+32298,2.87,Sengkang,392
+37634,2.87,Sengkang,392
+32324,5.64,Sengkang,393
+37827,5.64,Sengkang,393
+37568,7.34,Ang Mo Kio,394
+37417,7.34,Ang Mo Kio,394
+37134,12.16,Ang Mo Kio,395
+38164,12.16,Ang Mo Kio,395
+32231,17.66,Sengkang,396
+32140,17.66,Sengkang,396
+32089,11.98,Sengkang,397
+30511,11.98,Sengkang,397
+12355,7.16,Sengkang,398
+31605,7.16,Sengkang,398
+31437,13.73,Bukit Timah,399
+32901,13.73,Bukit Timah,399
+37882,10.16,Sengkang,400
+37295,10.16,Sengkang,400
+37135,3.17,Ang Mo Kio,401
+38165,3.17,Ang Mo Kio,401
+37389,6.24,Sengkang,402
+36867,6.24,Sengkang,402
+32985,8.41,Ang Mo Kio,403
+36830,8.41,Ang Mo Kio,403
+38223,26.94,Ang Mo Kio,404
+32264,26.94,Ang Mo Kio,404
+30467,30.54,Ang Mo Kio,405
+28679,30.54,Ang Mo Kio,405
+32716,36.16,Ang Mo Kio,406
+37841,36.16,Ang Mo Kio,406
+1806,23.95,Ang Mo Kio,407
+37158,23.95,Ang Mo Kio,407
+37446,8.2,Ang Mo Kio,408
+31218,8.2,Ang Mo Kio,408
+22715,9.0,Tampines,409
+1396,9.0,Tampines,409
+31113,8.81,Sengkang,410
+28950,8.81,Sengkang,410
+37666,15.81,Ang Mo Kio,411
+31992,15.81,Ang Mo Kio,411
+37210,20.41,Sengkang,412
+37965,20.41,Sengkang,412
+37008,8.69,Sengkang,413
+38346,8.69,Sengkang,413
+32980,20.74,Ang Mo Kio,414
+38550,20.74,Ang Mo Kio,414
+32758,4.69,Sengkang,415
+38009,4.69,Sengkang,415
+36413,0.27,Bukit Timah,416
+36308,0.27,Bukit Timah,416
+30437,6.15,Sembawang,417
+23837,6.15,Sembawang,417
+32142,5.74,Sengkang,418
+32233,5.74,Sengkang,418
+36306,2.05,Bukit Timah,419
+36411,2.05,Bukit Timah,419
+37153,28.42,Ang Mo Kio,420
+37324,28.42,Ang Mo Kio,420
+37419,5.36,Ang Mo Kio,421
+37570,5.36,Ang Mo Kio,421
+32210,7.93,Ang Mo Kio,422
+37901,7.93,Ang Mo Kio,422
+38674,21.37,Serangoon,423
+32800,21.37,Serangoon,423
+37927,11.95,Sengkang,424
+37650,11.95,Sengkang,424
+33550,17.98,Ang Mo Kio,425
+31235,17.98,Ang Mo Kio,425
+38533,10.37,Ang Mo Kio,426
+32575,10.37,Ang Mo Kio,426
+36920,14.8,Sengkang,427
+31107,14.8,Sengkang,427
+31882,13.59,Sengkang,428
+38462,13.59,Sengkang,428
+36999,24.05,Sengkang,429
+32251,24.05,Sengkang,429
+36929,5.06,Ang Mo Kio,430
+31386,5.06,Ang Mo Kio,430
+37079,21.17,Seletar,431
+38742,21.17,Seletar,431
+32249,24.0,Sengkang,432
+36997,24.0,Sengkang,432
+32208,7.04,Ang Mo Kio,433
+37899,7.04,Ang Mo Kio,433
+22879,21.05,Changi,434
+29984,21.05,Changi,434
+6936,4.23,Sengkang,435
+31703,4.23,Sengkang,435
+32109,19.52,Ang Mo Kio,436
+37896,19.52,Ang Mo Kio,436
+38204,14.57,Ang Mo Kio,437
+37551,14.57,Ang Mo Kio,437
+30945,61.92,Tuas,438
+14081,61.92,Tuas,438
+38053,32.98,Sengkang,439
+37307,32.98,Sengkang,439
+38651,4.9,Sengkang,440
+32783,4.9,Sengkang,440
+37897,19.63,Ang Mo Kio,441
+32110,19.63,Ang Mo Kio,441
+33547,13.45,Ang Mo Kio,442
+31232,13.45,Ang Mo Kio,442
+31303,33.36,Sengkang,443
+38654,33.36,Sengkang,443
+37562,2.83,Sengkang,444
+36805,2.83,Sengkang,444
+37891,18.27,Sengkang,445
+38790,18.27,Sengkang,445
+31211,20.72,Sengkang,446
+37439,20.72,Sengkang,446
+31494,6.38,Ang Mo Kio,447
+37171,6.38,Ang Mo Kio,447
+31219,6.74,Ang Mo Kio,448
+37447,6.74,Ang Mo Kio,448
+31640,20.17,Sengkang,449
+38087,20.17,Sengkang,449
+37399,8.67,Sengkang,450
+36877,8.67,Sengkang,450
+37128,14.39,Ang Mo Kio,451
+38158,14.39,Ang Mo Kio,451
+36903,19.58,Sengkang,452
+36884,19.58,Sengkang,452
+37876,6.05,Ang Mo Kio,453
+37289,6.05,Ang Mo Kio,453
+37288,23.47,Sengkang,454
+37793,23.47,Sengkang,454
+37458,14.44,Ang Mo Kio,455
+32711,14.44,Ang Mo Kio,455
+31308,24.39,Sengkang,456
+38659,24.39,Sengkang,456
+37440,15.24,Sengkang,457
+31212,15.24,Sengkang,457
+32784,18.52,Sengkang,458
+38652,18.52,Sengkang,458
+37130,8.7,Ang Mo Kio,459
+38160,8.7,Ang Mo Kio,459
+37298,14.83,Sengkang,460
+37885,14.83,Sengkang,460
+32579,9.02,Ang Mo Kio,461
+38537,9.02,Ang Mo Kio,461
+32096,5.42,Sengkang,462
+25694,5.42,Sengkang,462
+31250,28.08,Ang Mo Kio,463
+38080,28.08,Ang Mo Kio,463
+6452,1.84,Tampines,464
+4362,1.84,Tampines,464
+17680,2.98,Queenstown,465
+15196,2.98,Queenstown,465
+31400,41.26,Western Water Catchment,466
+38384,41.26,Western Water Catchment,466
+31398,41.26,Western Water Catchment,466
+38653,9.69,Sengkang,467
+32785,9.69,Sengkang,467
+38285,12.31,Sengkang,468
+32776,12.31,Sengkang,468
+38082,15.58,Sengkang,469
+31635,15.58,Sengkang,469
+32864,5.21,Sengkang,470
+32126,5.21,Sengkang,470
+37794,5.99,Ang Mo Kio,471
+32004,5.99,Ang Mo Kio,471
+37903,12.27,Ang Mo Kio,472
+32475,12.27,Ang Mo Kio,472
+31810,15.4,Western Water Catchment,473
+31811,15.4,Western Water Catchment,473
+20900,6.22,Sengkang,474
+32862,6.22,Sengkang,474
+37966,5.19,Ang Mo Kio,475
+37211,5.19,Ang Mo Kio,475
+31988,16.38,Ang Mo Kio,476
+37565,16.38,Ang Mo Kio,476
+38207,5.75,Sengkang,477
+37554,5.75,Sengkang,477
+19326,8.9,Sengkang,478
+37563,8.9,Sengkang,478
+31493,15.52,Ang Mo Kio,479
+37170,15.52,Ang Mo Kio,479
+37172,6.07,Ang Mo Kio,480
+31495,6.07,Ang Mo Kio,480
+37081,22.97,Seletar,481
+38744,22.97,Seletar,481
+38662,26.69,Sengkang,482
+31311,26.69,Sengkang,482
+37581,8.82,Ang Mo Kio,483
+37430,8.82,Ang Mo Kio,483
+11005,8.42,Sengkang,484
+31609,8.42,Sengkang,484
+32388,6.09,Sengkang,485
+37641,6.09,Sengkang,485
+37660,12.57,Sengkang,486
+37315,12.57,Sengkang,486
+31246,0.71,Ang Mo Kio,487
+32271,0.71,Ang Mo Kio,487
+31245,1.0,Ang Mo Kio,488
+32270,1.0,Ang Mo Kio,488
+38250,15.29,Sengkang,489
+38793,15.29,Sengkang,489
+37268,19.28,Sengkang,490
+36910,19.28,Sengkang,490
+36909,9.43,Sengkang,491
+37267,9.43,Sengkang,491
+38536,12.59,Ang Mo Kio,492
+32578,12.59,Ang Mo Kio,492
+37533,8.91,Sengkang,493
+31610,8.91,Sengkang,493
+37505,10.57,Ang Mo Kio,494
+38234,10.57,Ang Mo Kio,494
+32697,7.04,Sengkang,495
+37776,7.04,Sengkang,495
+38105,4.67,Sengkang,496
+32877,4.67,Sengkang,496
+32661,4.84,Sengkang,497
+37648,4.84,Sengkang,497
+32871,7.47,Sengkang,498
+38099,7.47,Sengkang,498
+51,8.84,Ang Mo Kio,499
+37163,8.84,Ang Mo Kio,499
+38162,12.62,Ang Mo Kio,500
+37132,12.62,Ang Mo Kio,500
+37659,18.07,Sengkang,501
+37314,18.07,Sengkang,501
+32766,5.98,Sengkang,502
+37720,5.98,Sengkang,502
+38794,9.13,Sengkang,503
+38251,9.13,Sengkang,503
+31986,4.44,Sengkang,504
+38137,4.44,Sengkang,504
+37727,4.99,Sengkang,505
+32319,4.99,Sengkang,505
+31230,15.31,Ang Mo Kio,506
+33545,15.31,Ang Mo Kio,506
+32138,5.23,Sengkang,507
+32229,5.23,Sengkang,507
+37958,7.3,Ang Mo Kio,508
+36825,7.3,Ang Mo Kio,508
+31226,6.04,Ang Mo Kio,509
+33541,6.04,Ang Mo Kio,509
+14323,10.59,Tampines,510
+1500,10.59,Tampines,510
+37264,5.08,Sengkang,511
+36906,5.08,Sengkang,511
+37292,15.25,Yishun,512
+37879,15.25,Yishun,512
+37441,18.51,Sengkang,513
+31213,18.51,Sengkang,513
+38016,11.62,Sengkang,514
+31506,11.62,Sengkang,514
+36914,10.88,Sengkang,515
+37788,10.88,Sengkang,515
+37457,11.81,Ang Mo Kio,516
+32710,11.81,Ang Mo Kio,516
+32714,10.71,Ang Mo Kio,517
+37461,10.71,Ang Mo Kio,517
+37518,37.6,Ang Mo Kio,518
+37053,37.6,Ang Mo Kio,518
+38014,0.23,Sengkang,519
+31504,0.23,Sengkang,519
+37638,4.75,Sengkang,520
+32302,4.75,Sengkang,520
+37297,8.48,Seletar,521
+37884,8.48,Seletar,521
+38649,15.12,Sengkang,522
+32781,15.12,Sengkang,522
+32226,19.62,Sengkang,523
+32135,19.62,Sengkang,523
+37449,0.03,Ang Mo Kio,524
+31221,0.03,Ang Mo Kio,524
+31222,13.29,Ang Mo Kio,525
+37450,13.29,Ang Mo Kio,525
+38658,19.0,Sengkang,526
+31307,19.0,Sengkang,526
+36807,15.1,Ang Mo Kio,527
+37165,15.1,Ang Mo Kio,527
+36912,12.05,Sengkang,528
+37270,12.05,Sengkang,528
+32389,4.94,Sengkang,529
+37642,4.94,Sengkang,529
+37934,5.92,Sengkang,530
+37657,5.92,Sengkang,530
+31705,8.95,Sengkang,531
+6021,8.95,Sengkang,531
+38122,9.72,Sengkang,532
+32701,9.72,Sengkang,532
+38539,5.56,Ang Mo Kio,533
+32879,5.56,Ang Mo Kio,533
+31998,4.04,Ang Mo Kio,534
+37692,4.04,Ang Mo Kio,534
+39222,0.37,Queenstown,535
+14819,0.37,Queenstown,535
+31241,3.03,Ang Mo Kio,536
+33556,3.03,Ang Mo Kio,536
+32315,4.59,Sengkang,537
+37723,4.59,Sengkang,537
+37696,7.64,Ang Mo Kio,538
+32002,7.64,Ang Mo Kio,538
+37257,14.25,Sengkang,539
+37920,14.25,Sengkang,539
+37877,12.73,Sengkang,540
+37290,12.73,Sengkang,540
+32297,5.29,Sengkang,541
+37633,5.29,Sengkang,541
+37428,6.12,Ang Mo Kio,542
+37579,6.12,Ang Mo Kio,542
+38018,11.99,Sengkang,543
+31508,11.99,Sengkang,543
+37190,4.12,Ang Mo Kio,544
+38756,4.12,Ang Mo Kio,544
+37299,11.86,Sengkang,545
+37886,11.86,Sengkang,545
+37327,4.94,Sengkang,546
+32759,4.94,Sengkang,546
+37027,3.75,Ang Mo Kio,547
+37073,3.75,Ang Mo Kio,547
+38021,11.68,Sengkang,548
+31511,11.68,Sengkang,548
+31248,11.9,Ang Mo Kio,549
+32273,11.9,Ang Mo Kio,549
+36808,17.96,Ang Mo Kio,550
+37166,17.96,Ang Mo Kio,550
+37694,3.89,Ang Mo Kio,551
+32000,3.89,Ang Mo Kio,551
+32301,0.25,Sengkang,552
+37637,0.25,Sengkang,552
+32869,5.32,Sengkang,553
+38097,5.32,Sengkang,553
+7675,7.27,Bukit Panjang,554
+6752,7.27,Bukit Panjang,554
+37125,23.2,Ang Mo Kio,555
+37807,23.2,Ang Mo Kio,555
+38156,9.47,Ang Mo Kio,556
+37126,9.47,Ang Mo Kio,556
+37571,3.19,Ang Mo Kio,557
+37420,3.19,Ang Mo Kio,557
+18535,9.17,Geylang,558
+16074,9.17,Geylang,558
+31507,14.85,Sengkang,559
+38017,14.85,Sengkang,559
+36419,6.91,Bukit Timah,560
+36314,6.91,Bukit Timah,560
+37890,9.52,Sengkang,561
+38789,9.52,Sengkang,561
+37693,4.21,Ang Mo Kio,562
+31999,4.21,Ang Mo Kio,562
+32720,6.94,Ang Mo Kio,563
+37845,6.94,Ang Mo Kio,563
+32707,11.68,Ang Mo Kio,564
+37454,11.68,Ang Mo Kio,564
+32133,8.04,Sengkang,565
+32224,8.04,Sengkang,565
+12345,8.93,Sengkang,566
+31607,8.93,Sengkang,566
+38647,12.15,Sengkang,567
+32779,12.15,Sengkang,567
+32792,8.75,Sengkang,568
+32128,8.75,Sengkang,568
+38544,8.17,Ang Mo Kio,569
+32884,8.17,Ang Mo Kio,569
+37766,6.1,Sengkang,570
+32238,6.1,Sengkang,570
+37773,18.74,Sengkang,571
+32694,18.74,Sengkang,571
+38091,2.87,Sengkang,572
+31876,2.87,Sengkang,572
+31210,8.39,Sengkang,573
+37438,8.39,Sengkang,573
+15798,29.66,Tanglin,574
+13952,29.66,Tanglin,574
+31708,7.33,Sengkang,575
+5867,7.33,Sengkang,575
+31994,12.83,Ang Mo Kio,576
+37668,12.83,Ang Mo Kio,576
+38084,10.06,Sengkang,577
+31637,10.06,Sengkang,577
+37881,12.2,Yishun,578
+37294,12.2,Yishun,578
+36809,9.14,Ang Mo Kio,579
+37167,9.14,Ang Mo Kio,579
+2554,1.5,Geylang,580
+2390,1.5,Geylang,580
+9236,8.84,Sengkang,581
+31698,8.84,Sengkang,581
+32321,4.75,Sengkang,582
+37824,4.75,Sengkang,582
+31639,31.15,Sengkang,583
+38086,31.15,Sengkang,583
+37895,16.69,Ang Mo Kio,584
+32108,16.69,Ang Mo Kio,584
+36899,9.72,Sengkang,585
+36880,9.72,Sengkang,585
+37541,8.87,Sengkang,586
+37248,8.87,Sengkang,586
+31312,26.38,Sengkang,587
+38663,26.38,Sengkang,587
+34345,1.58,Tanglin,588
+33978,1.58,Tanglin,588
+22718,18.37,Tampines,589
+1446,18.37,Tampines,589
+38171,13.81,Ang Mo Kio,590
+37138,13.81,Ang Mo Kio,590
+32254,16.49,Ang Mo Kio,591
+37671,16.49,Ang Mo Kio,591
+36872,8.7,Sengkang,592
+37394,8.7,Sengkang,592
+37057,19.61,Ang Mo Kio,593
+37522,19.61,Ang Mo Kio,593
+31396,9.12,Ang Mo Kio,594
+38276,9.12,Ang Mo Kio,594
+38458,13.65,Sengkang,595
+31878,13.65,Sengkang,595
+38797,13.75,Sengkang,596
+38254,13.75,Sengkang,596
+37032,6.97,Ang Mo Kio,597
+37078,6.97,Ang Mo Kio,597
+33544,27.7,Ang Mo Kio,598
+31229,27.7,Ang Mo Kio,598
+32391,1.91,Sengkang,599
+37644,1.91,Sengkang,599
+37396,26.86,Sengkang,600
+36874,26.86,Sengkang,600
+37772,12.36,Sengkang,601
+32693,12.36,Sengkang,601
+32717,6.74,Ang Mo Kio,602
+37842,6.74,Ang Mo Kio,602
+37572,10.21,Ang Mo Kio,603
+37421,10.21,Ang Mo Kio,603
+37762,6.02,Sengkang,604
+32234,6.02,Sengkang,604
+32088,3.87,Sengkang,605
+24301,3.87,Sengkang,605
+37321,14.35,Ang Mo Kio,606
+37150,14.35,Ang Mo Kio,606
+36827,6.31,Ang Mo Kio,607
+37960,6.31,Ang Mo Kio,607
+37006,7.91,Sengkang,608
+38344,7.91,Sengkang,608
+36913,7.0,Sengkang,609
+37271,7.0,Sengkang,609
+32487,6.67,Sengkang,610
+25565,6.67,Sengkang,610
+37503,13.82,Ang Mo Kio,611
+38232,13.82,Ang Mo Kio,611
+31390,12.14,Ang Mo Kio,612
+38174,12.14,Ang Mo Kio,612
+25564,5.17,Sengkang,613
+32486,5.17,Sengkang,613
+31117,6.53,Sengkang,614
+3290,6.53,Sengkang,614
+36818,7.28,Ang Mo Kio,615
+37590,7.28,Ang Mo Kio,615
+1333,15.0,Tampines,616
+1026,15.0,Tampines,616
+32387,6.93,Sengkang,617
+25696,6.93,Sengkang,617
+37395,17.72,Sengkang,618
+36873,17.72,Sengkang,618
+32865,4.68,Sengkang,619
+38093,4.68,Sengkang,619
+37437,12.57,Sengkang,620
+31209,12.57,Sengkang,620
+32330,9.15,Sengkang,621
+31621,9.15,Sengkang,621
+37266,24.32,Sengkang,622
+36908,24.32,Sengkang,622
+31979,3.51,Sengkang,623
+38130,3.51,Sengkang,623
+37959,3.48,Ang Mo Kio,624
+36826,3.48,Ang Mo Kio,624
+6751,3.05,Bukit Panjang,625
+6650,3.05,Bukit Panjang,625
+1397,0.95,Tampines,626
+22717,0.95,Tampines,626
+1459,9.04,Tampines,627
+22397,9.04,Tampines,627
+36316,2.97,Bukit Timah,628
+36772,2.97,Bukit Timah,628
+32863,5.01,Sengkang,629
+19500,5.01,Sengkang,629
+36885,4.07,Sengkang,630
+36904,4.07,Sengkang,630
+31699,6.06,Sengkang,631
+4565,6.06,Sengkang,631
+25566,4.19,Sengkang,632
+32488,4.19,Sengkang,632
+37592,5.03,Ang Mo Kio,633
+36820,5.03,Ang Mo Kio,633
+38013,8.31,Sengkang,634
+31124,8.31,Sengkang,634
+32797,17.39,Serangoon,635
+38671,17.39,Serangoon,635
+32304,4.27,Sengkang,636
+37640,4.27,Sengkang,636
+38466,7.5,Sengkang,637
+32240,7.5,Sengkang,637
+37583,5.79,Ang Mo Kio,638
+37432,5.79,Ang Mo Kio,638
+32876,5.09,Sengkang,639
+38104,5.09,Sengkang,639
+32490,4.4,Sengkang,640
+27061,4.4,Sengkang,640
+37187,14.68,Sengkang,641
+38753,14.68,Sengkang,641
+31883,11.22,Sengkang,642
+38463,11.22,Sengkang,642
+37548,7.24,Ang Mo Kio,643
+36810,7.24,Ang Mo Kio,643
+38644,11.62,Ang Mo Kio,644
+32984,11.62,Ang Mo Kio,644
+37880,15.22,Yishun,645
+37293,15.22,Yishun,645
+38748,15.22,Sengkang,646
+37182,15.22,Sengkang,646
+33552,9.47,Ang Mo Kio,647
+31237,9.47,Ang Mo Kio,647
+32322,5.32,Sengkang,648
+37825,5.32,Sengkang,648
+31981,5.36,Sengkang,649
+38132,5.36,Sengkang,649
+25783,14.24,Tuas,650
+14869,14.24,Tuas,650
+37544,17.6,Sengkang,651
+37251,17.6,Sengkang,651
+38800,12.19,Sengkang,652
+38257,12.19,Sengkang,652
+32132,8.55,Sengkang,653
+32796,8.55,Sengkang,653
+32807,21.45,Serangoon,654
+36953,21.45,Serangoon,654
+36309,1.55,Bukit Timah,655
+36414,1.55,Bukit Timah,655
+36319,0.59,Bukit Timah,656
+36775,0.59,Bukit Timah,656
+37543,5.57,Sengkang,657
+37250,5.57,Sengkang,657
+31503,6.13,Ang Mo Kio,658
+37690,6.13,Ang Mo Kio,658
+37826,4.27,Sengkang,659
+32323,4.27,Sengkang,659
+31395,10.7,Ang Mo Kio,660
+38275,10.7,Ang Mo Kio,660
+32574,12.71,Ang Mo Kio,661
+38532,12.71,Ang Mo Kio,661
+7852,0.68,Queenstown,662
+15001,0.68,Queenstown,662
+32010,24.1,Ang Mo Kio,663
+37800,24.1,Ang Mo Kio,663
+31880,11.27,Sengkang,664
+38460,11.27,Sengkang,664
+37805,8.14,Ang Mo Kio,665
+37123,8.14,Ang Mo Kio,665
+31634,20.64,Ang Mo Kio,666
+38081,20.64,Ang Mo Kio,666
+36952,16.3,Serangoon,667
+32806,16.3,Serangoon,667
+32692,8.84,Sengkang,668
+31633,8.84,Sengkang,668
+32006,3.12,Ang Mo Kio,669
+37796,3.12,Ang Mo Kio,669
+37656,11.9,Sengkang,670
+37933,11.9,Sengkang,670
+32685,18.35,Sengkang,671
+31626,18.35,Sengkang,671
+37431,6.64,Ang Mo Kio,672
+37582,6.64,Ang Mo Kio,672
+38090,8.95,Sengkang,673
+31875,8.95,Sengkang,673
+37675,28.61,Ang Mo Kio,674
+32258,28.61,Ang Mo Kio,674
+37840,20.21,Ang Mo Kio,675
+32715,20.21,Ang Mo Kio,675
+31760,4.37,Sengkang,676
+38129,4.37,Sengkang,676
+32659,3.33,Sengkang,677
+37646,3.33,Sengkang,677
+32887,0.01,Ang Mo Kio,678
+38547,0.01,Ang Mo Kio,678
+38761,12.09,Ang Mo Kio,679
+31490,12.09,Ang Mo Kio,679
+37575,3.06,Ang Mo Kio,680
+37424,3.06,Ang Mo Kio,680
+22606,4.36,Geylang,681
+21064,4.36,Geylang,681
+31417,21.06,Serangoon,682
+38670,21.06,Serangoon,682
+37674,13.45,Ang Mo Kio,683
+32257,13.45,Ang Mo Kio,683
+31109,12.03,Sengkang,684
+33579,12.03,Sengkang,684
+32237,5.15,Sengkang,685
+37765,5.15,Sengkang,685
+32765,5.33,Sengkang,686
+37719,5.33,Sengkang,686
+38092,7.07,Sengkang,687
+31877,7.07,Sengkang,687
+37728,5.35,Sengkang,688
+32320,5.35,Sengkang,688
+38648,18.39,Sengkang,689
+32780,18.39,Sengkang,689
+37156,23.94,Ang Mo Kio,690
+3440,23.94,Ang Mo Kio,690
+37593,5.56,Ang Mo Kio,691
+36821,5.56,Ang Mo Kio,691
+32874,5.38,Sengkang,692
+38102,5.38,Sengkang,692
+37847,8.13,Ang Mo Kio,693
+32722,8.13,Ang Mo Kio,693
+37577,4.84,Ang Mo Kio,694
+37426,4.84,Ang Mo Kio,694
+32888,13.47,Ang Mo Kio,695
+38548,13.47,Ang Mo Kio,695
+32086,9.03,Sengkang,696
+3287,9.03,Sengkang,696
+31123,8.99,Sengkang,697
+38012,8.99,Sengkang,697
+37463,5.32,Ang Mo Kio,698
+37034,5.32,Ang Mo Kio,698
+32878,5.45,Sengkang,699
+38106,5.45,Sengkang,699
+32245,20.91,Sengkang,700
+38471,20.91,Sengkang,700
+37069,13.44,Ang Mo Kio,701
+37023,13.44,Ang Mo Kio,701
+31989,24.21,Ang Mo Kio,702
+37566,24.21,Ang Mo Kio,702
+31238,20.11,Ang Mo Kio,703
+33553,20.11,Ang Mo Kio,703
+101448,2.34,Bukit Panjang,704
+101447,2.34,Bukit Panjang,704
+37464,6.88,Ang Mo Kio,705
+37035,6.88,Ang Mo Kio,705
+37718,4.41,Sengkang,706
+32764,4.41,Sengkang,706
+31491,3.17,Ang Mo Kio,707
+37168,3.17,Ang Mo Kio,707
+31881,10.41,Sengkang,708
+38461,10.41,Sengkang,708
+38019,14.92,Sengkang,709
+31509,14.92,Sengkang,709
+31486,7.78,Ang Mo Kio,710
+38757,7.78,Ang Mo Kio,710
+32778,6.07,Sengkang,711
+38646,6.07,Sengkang,711
+37677,54.26,Ang Mo Kio,712
+32260,54.26,Ang Mo Kio,712
+38135,2.32,Sengkang,713
+31984,2.32,Sengkang,713
+38258,3.71,Sengkang,714
+38801,3.71,Sengkang,714
+37932,3.78,Sengkang,715
+37655,3.78,Sengkang,715
+37169,2.99,Ang Mo Kio,716
+31492,2.99,Ang Mo Kio,716
+32252,10.83,Sengkang,717
+37000,10.83,Sengkang,717
+38278,6.04,Sengkang,718
+32769,6.04,Sengkang,718
+31236,23.94,Ang Mo Kio,719
+33551,23.94,Ang Mo Kio,719
+33543,15.13,Ang Mo Kio,720
+31228,15.13,Ang Mo Kio,720
+36829,15.49,Ang Mo Kio,721
+37962,15.49,Ang Mo Kio,721
+37425,4.92,Ang Mo Kio,722
+37576,4.92,Ang Mo Kio,722
+36883,9.31,Sengkang,723
+36902,9.31,Sengkang,723
+38015,8.44,Sengkang,724
+31505,8.44,Sengkang,724
+25701,5.67,Sengkang,725
+32482,5.67,Sengkang,725
+32981,1.63,Ang Mo Kio,726
+38551,1.63,Ang Mo Kio,726
+31623,12.2,Sengkang,727
+32682,12.2,Sengkang,727
+37761,14.98,Ang Mo Kio,728
+37320,14.98,Ang Mo Kio,728
+38741,10.36,Yishun,729
+36799,10.36,Yishun,729
+37552,3.61,Sengkang,730
+38205,3.61,Sengkang,730
+36773,0.54,Bukit Timah,731
+36317,0.54,Bukit Timah,731
+36318,10.5,Bukit Timah,732
+36774,10.5,Bukit Timah,732
+32795,6.39,Sengkang,733
+32131,6.39,Sengkang,733
+37549,12.9,Ang Mo Kio,734
+36811,12.9,Ang Mo Kio,734
+31497,4.7,Ang Mo Kio,735
+37174,4.7,Ang Mo Kio,735
+37768,6.04,Sengkang,736
+32599,6.04,Sengkang,736
+14521,17.58,Western Water Catchment,737
+14899,17.58,Western Water Catchment,737
+15023,1.62,Western Water Catchment,738
+14889,1.62,Western Water Catchment,738
+33546,23.64,Ang Mo Kio,739
+31231,23.64,Ang Mo Kio,739
+31316,13.06,Sengkang,740
+38667,13.06,Sengkang,740
+32808,27.64,Ang Mo Kio,741
+36954,27.64,Ang Mo Kio,741
+32811,28.15,Ang Mo Kio,742
+37051,28.15,Ang Mo Kio,742
+32005,9.1,Ang Mo Kio,743
+37795,9.1,Ang Mo Kio,743
+38542,9.11,Ang Mo Kio,744
+32882,9.11,Ang Mo Kio,744
+31114,8.68,Sengkang,745
+28213,8.68,Sengkang,745
+33540,6.16,Ang Mo Kio,746
+31225,6.16,Ang Mo Kio,746
+28549,20.72,Queenstown,747
+28548,20.72,Queenstown,747
+38126,3.61,Sengkang,748
+32705,3.61,Sengkang,748
+37631,4.2,Sengkang,749
+32295,4.2,Sengkang,749
+37004,13.48,Sengkang,750
+38342,13.48,Sengkang,750
+31242,9.14,Ang Mo Kio,751
+33557,9.14,Ang Mo Kio,751
+15613,19.51,Tampines,752
+1035,19.51,Tampines,752
+38123,6.71,Sengkang,753
+32702,6.71,Sengkang,753
+31234,18.2,Ang Mo Kio,754
+33549,18.2,Ang Mo Kio,754
+37651,11.98,Sengkang,755
+37928,11.98,Sengkang,755
+31612,8.69,Sengkang,756
+37535,8.69,Sengkang,756
+27355,15.0,Bishan,757
+27363,15.0,Bishan,757
+28674,15.0,Bishan,757
+38643,12.61,Ang Mo Kio,758
+32983,12.61,Ang Mo Kio,758
+38796,15.25,Sengkang,759
+38253,15.25,Sengkang,759
+31630,6.12,Sengkang,760
+32689,6.12,Sengkang,760
+37256,8.72,Sengkang,761
+37919,8.72,Sengkang,761
+31616,5.19,Sengkang,762
+32325,5.19,Sengkang,762
+31702,6.35,Sengkang,763
+6935,6.35,Sengkang,763
+36881,9.55,Sengkang,764
+36900,9.55,Sengkang,764
+36901,2.92,Sengkang,765
+36882,2.92,Sengkang,765
+37427,6.07,Ang Mo Kio,766
+37578,6.07,Ang Mo Kio,766
+37573,4.38,Ang Mo Kio,767
+37422,4.38,Ang Mo Kio,767
+32008,10.94,Ang Mo Kio,768
+37798,10.94,Ang Mo Kio,768
+37258,5.38,Sengkang,769
+37921,5.38,Sengkang,769
+33301,1.06,Sengkang,770
+16460,1.06,Sengkang,770
+32703,5.67,Sengkang,771
+38124,5.67,Sengkang,771
+38771,19.65,Ang Mo Kio,772
+32804,19.65,Ang Mo Kio,772
+33555,20.69,Ang Mo Kio,773
+31240,20.69,Ang Mo Kio,773
+31317,17.0,Sengkang,774
+38668,17.0,Sengkang,774
+32700,6.24,Sengkang,775
+38121,6.24,Sengkang,775
+32573,12.7,Ang Mo Kio,776
+38531,12.7,Ang Mo Kio,776
+37157,23.93,Ang Mo Kio,777
+1794,23.93,Ang Mo Kio,777
+31393,1.25,Ang Mo Kio,778
+38177,1.25,Ang Mo Kio,778
+36876,7.22,Sengkang,779
+37398,7.22,Sengkang,779
+31111,11.99,Sengkang,780
+33581,11.99,Sengkang,780
+37151,15.28,Ang Mo Kio,781
+37322,15.28,Ang Mo Kio,781
+36779,4.23,Bukit Timah,782
+36410,4.23,Bukit Timah,782
+12249,4.8,Sengkang,783
+31606,4.8,Sengkang,783
+1449,21.58,Tampines,784
+22721,21.58,Tampines,784
+38225,22.7,Ang Mo Kio,785
+32266,22.7,Ang Mo Kio,785
+31991,19.95,Ang Mo Kio,786
+37665,19.95,Ang Mo Kio,786
+37883,11.98,Sengkang,787
+37296,11.98,Sengkang,787
+32484,5.11,Sengkang,788
+25562,5.11,Sengkang,788
+31997,4.1,Ang Mo Kio,789
+37691,4.1,Ang Mo Kio,789
+38545,9.93,Ang Mo Kio,790
+32885,9.93,Ang Mo Kio,790
+36869,7.2,Sengkang,791
+37391,7.2,Sengkang,791
+37506,9.8,Ang Mo Kio,792
+38235,9.8,Ang Mo Kio,792
+27257,11.89,Sengkang,793
+31112,11.89,Sengkang,793
+3292,8.92,Sengkang,794
+31119,8.92,Sengkang,794
+38133,5.5,Sengkang,795
+31982,5.5,Sengkang,795
+31285,4.63,Ang Mo Kio,796
+36924,4.63,Ang Mo Kio,796
+32798,12.13,Serangoon,797
+38672,12.13,Serangoon,797
+3293,8.95,Sengkang,798
+31120,8.95,Sengkang,798
+37661,11.8,Ang Mo Kio,799
+37316,11.8,Ang Mo Kio,799
+38157,0.77,Ang Mo Kio,800
+37127,0.77,Ang Mo Kio,800
+32134,13.79,Sengkang,801
+32225,13.79,Sengkang,801
+32262,18.55,Ang Mo Kio,802
+38221,18.55,Ang Mo Kio,802
+26168,2.31,Tuas,803
+14873,2.31,Tuas,803
+36416,0.41,Bukit Timah,804
+36311,0.41,Bukit Timah,804
+36417,4.47,Bukit Timah,805
+36312,4.47,Bukit Timah,805
+37260,14.96,Sengkang,806
+37923,14.96,Sengkang,806
+37011,8.74,Sengkang,807
+36863,8.74,Sengkang,807
+37445,12.13,Ang Mo Kio,808
+31217,12.13,Ang Mo Kio,808
+37929,11.7,Sengkang,809
+37652,11.7,Sengkang,809
+37724,4.35,Sengkang,810
+32316,4.35,Sengkang,810
+32580,5.38,Ang Mo Kio,811
+38538,5.38,Ang Mo Kio,811
+31223,26.92,Ang Mo Kio,812
+37451,26.92,Ang Mo Kio,812
+32269,3.81,Ang Mo Kio,813
+31244,3.81,Ang Mo Kio,813
+16203,1.2,Woodlands,814
+18392,1.2,Woodlands,814
+32293,4.59,Sengkang,815
+38107,4.59,Sengkang,815
+37888,11.89,Sengkang,816
+38787,11.89,Sengkang,816
+38530,11.62,Ang Mo Kio,817
+32572,11.62,Ang Mo Kio,817
+944,9.2,Tampines,818
+22112,9.2,Tampines,818
+22586,18.19,Tampines,819
+1196,18.19,Tampines,819
+22585,6.34,Tampines,820
+950,6.34,Tampines,820
+1025,15.0,Tampines,821
+1331,15.0,Tampines,821
+16323,1.72,Tampines,822
+16227,1.72,Tampines,822
+1749,3.03,Bedok,823
+39939,3.03,Bedok,823
+16579,1.72,Tampines,824
+22428,1.72,Tampines,824
+22427,1.72,Tampines,824
+1107,19.17,Paya Lebar,825
+1511,19.17,Paya Lebar,825
+22261,24.33,Tampines,826
+1044,24.33,Tampines,826
+1563,23.05,Tampines,827
+22236,23.05,Tampines,827
+1450,12.32,Tampines,828
+22725,12.32,Tampines,828
+20675,24.54,Tampines,829
+1406,24.54,Tampines,829
+1465,29.55,Paya Lebar,830
+1309,29.55,Paya Lebar,830
+949,7.93,Tampines,831
+22489,7.93,Tampines,831
+9836,0.08,Hougang,832
+27340,0.08,Hougang,832
+22726,58.28,Tampines,833
+1289,58.28,Tampines,833
+948,1.15,Tampines,834
+22262,1.15,Tampines,834
+30325,1.0,Marine Parade,835
+24859,1.0,Marine Parade,835
+21569,1.65,Bedok,836
+30355,1.65,Bedok,836
+1319,17.74,Tampines,837
+1030,17.74,Tampines,837
+22927,15.23,Tampines,838
+1408,15.23,Tampines,838
+24871,1.0,Marine Parade,839
+24872,1.0,Marine Parade,839
+1207,18.35,Tampines,840
+20677,18.35,Tampines,840
+15612,16.88,Tampines,841
+1031,16.88,Tampines,841
+21310,3.0,Serangoon,842
+21311,3.0,Serangoon,842
+6653,7.82,Bukit Panjang,843
+6760,7.82,Bukit Panjang,843
+1337,9.06,Paya Lebar,844
+1027,9.06,Paya Lebar,844
+15315,8.92,Tuas,845
+26167,8.92,Tuas,845
+32848,31.88,Singapore River,846
+32836,31.88,Singapore River,846
+6644,7.73,Bukit Panjang,847
+6654,7.73,Bukit Panjang,847
+27464,14.88,Seletar,848
+27465,14.88,Seletar,848
+75218,29.22,Downtown Core,849
+36583,29.22,Downtown Core,849
+1024,33.15,Tampines,850
+1321,33.15,Tampines,850
+28550,20.39,Queenstown,851
+28547,20.39,Queenstown,851
+34883,54.14,Kallang,852
+34539,54.14,Kallang,852
+1338,4.25,Paya Lebar,853
+1028,4.25,Paya Lebar,853
+17515,6.37,Bedok,854
+22158,6.37,Bedok,854
+1332,33.15,Tampines,855
+1032,33.15,Tampines,855
+32802,178.55,Serangoon,856
+38769,178.55,Serangoon,856
+35147,18.82,Downtown Core,857
+35239,18.82,Downtown Core,857
+27712,23.77,Downtown Core,858
+27714,23.77,Downtown Core,858
+37310,81.75,Sengkang,859
+38056,81.75,Sengkang,859
+33975,110.94,Tanglin,860
+33977,110.94,Tanglin,860
+32801,204.95,Ang Mo Kio,861
+38675,204.95,Ang Mo Kio,861
+1199,21.41,Paya Lebar,862
+1343,21.41,Paya Lebar,862
+1480,50.83,Paya Lebar,863
+1310,50.83,Paya Lebar,863
+33992,17.9,Bukit Timah,864
+33492,17.9,Bukit Timah,864
+27428,23.26,Outram,865
+2259,23.26,Outram,865
+7475,76.68,Kallang,866
+6531,76.68,Kallang,866
+11043,49.07,Novena,867
+9798,49.07,Novena,867
+28821,53.24,Ang Mo Kio,868
+27463,53.24,Ang Mo Kio,868
+1102,31.75,Tampines,869
+1728,31.75,Tampines,869
+7370,50.34,Kallang,870
+7369,50.34,Kallang,870
+75219,31.23,Downtown Core,871
+36582,31.23,Downtown Core,871
+37308,170.11,Ang Mo Kio,872
+38054,170.11,Ang Mo Kio,872
+30191,27.93,Jurong West,873
+30759,27.93,Jurong West,873
+1730,24.4,Tampines,874
+1291,24.4,Tampines,874
+1328,62.73,Tampines,875
+21892,62.73,Tampines,875
+30007,30.8,Jurong West,876
+30760,30.8,Jurong West,876
+27713,88.39,Downtown Core,877
+27711,88.39,Downtown Core,877
+38058,77.57,Sengkang,878
+37312,77.57,Sengkang,878
+22260,77.16,Tampines,879
+1218,77.16,Tampines,879
+30192,27.18,Jurong West,880
+30189,27.18,Jurong West,880
+25025,57.54,Bukit Timah,881
+33151,57.54,Bukit Timah,881
+1211,211.46,Tampines,882
+14324,211.46,Tampines,882
+37305,313.14,Sengkang,883
+37967,313.14,Sengkang,883
+30342,48.21,Jurong West,884
+30190,48.21,Jurong West,884
+24435,653.46,Sengkang,885
+24320,653.46,Sengkang,885
+33987,178.77,Bukit Timah,886
+33767,178.77,Bukit Timah,886
+1059,266.97,Tampines,887
+22251,266.97,Tampines,887
+22947,440.73,Tampines,888
+1286,440.73,Tampines,888
+33498,390.15,Bukit Timah,889
+23540,390.15,Bukit Timah,889

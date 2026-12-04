@@ -1,0 +1,93 @@
+OBJECTID,planning_area,length_m,highway,road_m,type
+329,Novena,7.4,service,,no evidence
+365,Jurong East,5.3,,1.0,no evidence
+391,Jurong East,5.5,,0.7,no evidence
+929,Ang Mo Kio,7.4,primary,,no evidence
+930,Ang Mo Kio,11.5,primary,,no evidence
+936,Bukit Merah,10.2,,5.7,no evidence
+954,Ang Mo Kio,14.4,secondary,,no evidence
+1023,Downtown Core,6.3,service,,no evidence
+1024,Downtown Core,2.6,,10.3,no evidence
+1283,Geylang,5.5,,0.6,no evidence
+1321,Geylang,11.6,tertiary,,no evidence
+1731,Kallang,22.0,secondary,,no evidence
+1734,Kallang,22.4,secondary,,no evidence
+1735,Kallang,10.8,,6.6,no evidence
+1827,Woodlands,6.9,,5.8,no evidence
+1953,Tampines,5.8,,2.4,no evidence
+2023,Bukit Merah,7.4,,0.7,no evidence
+2050,Ang Mo Kio,10.3,,9.9,no evidence
+2159,Ang Mo Kio,8.0,residential,,no evidence
+2412,Ang Mo Kio,9.9,,5.2,no evidence
+2890,Museum,5.9,,0.6,no evidence
+2891,Museum,6.2,service,,no evidence
+2869,Orchard,4.5,,12.7,no evidence
+3112,Bukit Merah,9.5,,12.2,no evidence
+2911,Outram,7.3,primary,,no evidence
+2972,Clementi,5.8,motorway_link,,no evidence
+2994,Newton,7.0,trunk_link,,no evidence
+3020,Downtown Core,7.8,residential,,no evidence
+3047,Downtown Core,6.4,residential,,no evidence
+3205,Kallang,6.5,,7.0,no evidence
+3215,Sengkang,4.5,,35.1,no evidence
+3239,Downtown Core,7.6,,10.8,no evidence
+3243,Downtown Core,6.4,,11.2,no evidence
+3280,Punggol,14.3,residential,,no evidence
+3306,Novena,6.6,service,,no evidence
+3614,Kallang,7.6,service,,no evidence
+3455,Bukit Merah,10.0,motorway,,no evidence
+3494,Downtown Core,2.7,,6.6,no evidence
+3573,Downtown Core,4.3,service,,no evidence
+3710,Bedok,6.0,,6.2,no evidence
+3843,Clementi,14.8,residential,,no evidence
+7065,Bukit Batok,19.7,primary,,no evidence
+7598,Kallang,15.0,primary,,no evidence
+7611,Bukit Merah,6.5,,14.0,no evidence
+7636,Downtown Core,5.3,,2.8,no evidence
+7643,Bukit Merah,6.4,service,,no evidence
+7644,Bukit Merah,5.6,,9.0,no evidence
+6109,Bukit Merah,10.2,motorway,,no evidence
+7143,Jurong West,10.1,residential,,no evidence
+7146,Rochor,5.7,residential,,no evidence
+6729,Tanglin,5.2,service,,no evidence
+6755,Bukit Merah,9.8,,13.7,no evidence
+7255,Downtown Core,10.3,service,,no evidence
+6234,Downtown Core,10.9,service,,no evidence
+6788,Novena,20.6,primary,,no evidence
+6805,Tampines,5.6,,3.2,no evidence
+7837,Serangoon,3.6,,0.1,no evidence
+7855,Serangoon,3.4,,1.3,no evidence
+6841,Western Islands,5.3,,10.2,no evidence
+6364,Downtown Core,5.8,service,,no evidence
+6365,Downtown Core,2.9,,11.8,no evidence
+7471,Tampines,3.0,,0.8,no evidence
+7487,Downtown Core,7.5,residential,,no evidence
+6496,Downtown Core,3.0,,6.3,no evidence
+8051,Downtown Core,8.0,,18.1,no evidence
+6510,Singapore River,8.1,service,,no evidence
+6518,Downtown Core,17.2,service,,no evidence
+6017,Downtown Core,7.4,service,,no evidence
+4128,Western Water Catchment,5.6,service,,no evidence
+4132,Western Islands,5.3,,29.3,no evidence
+5753,Orchard,6.6,secondary,,no evidence
+5787,Kallang,6.4,,6.7,no evidence
+4744,Changi,1.8,,15.0,no evidence
+5851,Sembawang,4.6,residential,,no evidence
+4745,Changi,1.9,,10.9,no evidence
+5309,Yishun,5.4,,4.1,no evidence
+5880,Woodlands,13.8,,91.9,no evidence
+4357,Woodlands,4.1,residential,,no evidence
+4381,Jurong West,6.8,,5.6,no evidence
+4399,Downtown Core,4.8,service,,no evidence
+13765,Seletar,5.6,,1.4,no evidence
+15044,Western Islands,5.5,,184.1,no evidence
+15042,Western Islands,19.9,,154.9,no evidence
+15043,Western Islands,18.8,,158.5,no evidence
+14721,Western Islands,5.5,,59.5,no evidence
+15041,Western Islands,19.6,,169.8,no evidence
+14725,Western Islands,18.9,,72.6,no evidence
+14722,Western Islands,16.2,,69.4,no evidence
+14723,Western Islands,5.5,,71.1,no evidence
+14724,Western Islands,19.8,,76.7,no evidence
+8801,Tampines,7.2,service,,no evidence
+8889,Bukit Panjang,9.8,residential,,no evidence

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="West-BukitPanjang" id="West-BukitPanjang">
+	<SimpleField name="CYL_PATH_C" type="string"></SimpleField>
+	<SimpleField name="CYL_PATH_1" type="string"></SimpleField>
+	<SimpleField name="orig_ogc_fid" type="int"></SimpleField>
+</Schema>
+<Folder><name>West-Bukit Panjang</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Bukit Panjang</SimpleData>
+		<SimpleData name="orig_ogc_fid">228</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.771574274115,1.3742474172943 103.771554380968,1.37432090295776 103.771482580142,1.37437022974763 103.770525622248,1.3749670097664</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Bukit Panjang</SimpleData>
+		<SimpleData name="orig_ogc_fid">724</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.768980279059,1.37592785996358 103.767372962249,1.3769202724055</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Bukit Panjang</SimpleData>
+		<SimpleData name="orig_ogc_fid">730</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.770455544512,1.37501017779898 103.769432512603,1.37564078916248</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Bukit Panjang</SimpleData>
+		<SimpleData name="orig_ogc_fid">742</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.769247925848,1.37575330984491 103.769067094371,1.37586419515612</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Bukit Panjang</SimpleData>
+		<SimpleData name="orig_ogc_fid">900</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.766285084944,1.37754388016977 103.766326526381,1.37753694075129 103.766460377217,1.37745070487412 103.766894268667,1.37717777743403 103.767009397705,1.37711305141206 103.767117476474,1.37706419928022 103.76721352736,1.37703302475729 103.767271463986,1.37697958910708</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Bukit Panjang</SimpleData>
+		<SimpleData name="orig_ogc_fid">1320</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.767271463986,1.37697958910708 103.767371142581,1.37692098815483</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Bukit Panjang</SimpleData>
+		<SimpleData name="orig_ogc_fid">1323</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.770455544512,1.37501017779898 103.770525622248,1.3749670097664</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Bukit Panjang</SimpleData>
+		<SimpleData name="orig_ogc_fid">1325</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.768980279059,1.37592785996358 103.769067094371,1.37586419515612</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Bukit Panjang</SimpleData>
+		<SimpleData name="orig_ogc_fid">1341</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.769247925848,1.37575330984491 103.769432512603,1.37564078916248</coordinates></LineString></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

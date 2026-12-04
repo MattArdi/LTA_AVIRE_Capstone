@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Central-Geylang" id="Central-Geylang">
+	<SimpleField name="CYL_PATH_C" type="string"></SimpleField>
+	<SimpleField name="CYL_PATH_1" type="string"></SimpleField>
+	<SimpleField name="orig_ogc_fid" type="int"></SimpleField>
+</Schema>
+<Folder><name>Central-Geylang</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#Central">
+		<SimpleData name="CYL_PATH_1">Geylang</SimpleData>
+		<SimpleData name="orig_ogc_fid">679</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.889483340758,1.30837527509631 103.889511254165,1.3083802912198</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#Central">
+		<SimpleData name="CYL_PATH_1">Geylang</SimpleData>
+		<SimpleData name="orig_ogc_fid">684</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.889261898135,1.30833562892648 103.889419538732,1.30836357067754</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#Central">
+		<SimpleData name="CYL_PATH_1">Geylang</SimpleData>
+		<SimpleData name="orig_ogc_fid">735</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.888649261892,1.3082157600608 103.888490661939,1.30818427049912 103.8884376863,1.30817308510051 103.888324305492,1.308149986366 103.888282400115,1.30814185428884</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#Central">
+		<SimpleData name="CYL_PATH_1">Geylang</SimpleData>
+		<SimpleData name="orig_ogc_fid">889</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.888722239199,1.30823084594747 103.889014223659,1.30828668794434 103.889027949973,1.30828941097497 103.88904283594,1.30829244534778</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#Central">
+		<SimpleData name="CYL_PATH_1">Geylang</SimpleData>
+		<SimpleData name="orig_ogc_fid">902</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.889063513658,1.30829750581218 103.889242033905,1.30833235917059</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#Central">
+		<SimpleData name="CYL_PATH_1">Geylang</SimpleData>
+		<SimpleData name="orig_ogc_fid">903</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.889546478244,1.30838865175928 103.889573062517,1.30839734690351</coordinates></LineString></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

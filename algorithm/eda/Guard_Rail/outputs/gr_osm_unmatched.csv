@@ -1,0 +1,7 @@
+place,ways,length_m,planning_area,road,highway,lta_gr_m,railing_m,latlon
+0,1,46.4,Queenstown,,service,506.5,470.8,"1.26985, 103.79666"
+1,2,215.4,Bukit Merah,Mount Faber Loop,residential,261.3,57.4,"1.27335, 103.81881"
+2,1,60.2,Bukit Merah,,service,209.1,126.6,"1.27389, 103.80420"
+3,1,1.1,Queenstown,Siok Wan Close,residential,151.5,24.2,"1.27796, 103.78965"
+4,1,27.5,Queenstown,Pasir Panjang Road,secondary,168.6,71.4,"1.28877, 103.77813"
+5,3,352.1,Queenstown,Kent Ridge Road,residential,5.6,4.0,"1.29247, 103.78237"

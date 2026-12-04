@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="West-Clementi" id="West-Clementi">
+	<SimpleField name="CYL_PATH_C" type="string"></SimpleField>
+	<SimpleField name="CYL_PATH_1" type="string"></SimpleField>
+	<SimpleField name="orig_ogc_fid" type="int"></SimpleField>
+</Schema>
+<Folder><name>West-Clementi</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Clementi</SimpleData>
+		<SimpleData name="orig_ogc_fid">2814</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.778965210479,1.31156227722849 103.779085541409,1.31176062215017 103.779319475946,1.31213397838134 103.779464155243,1.31252466648175 103.779518614163,1.31262984210735</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Clementi</SimpleData>
+		<SimpleData name="orig_ogc_fid">2885</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.764888189287,1.30476252113789 103.764963467315,1.30479650780746 103.765075423848,1.30487412151357 103.765656655776,1.30508214069803 103.766206054274,1.30529059114722 103.766645009885,1.30510092008873 103.766756193274,1.30515287359152 103.767240678545,1.30533648415406 103.767266831736,1.30535761262832 103.767295740307,1.3054114165599 103.767260222096,1.30551388581467 103.767285370493,1.30558092947734 103.767549947323,1.30567691716955 103.767922215594,1.30574157474824 103.768108383175,1.30557998654965 103.768279805608,1.30549638736697 103.76843933931,1.30538471852902 103.768505352985,1.30523424240741 103.768530706148,1.30525980742598 103.768531075587,1.30528326092852 103.768519448046,1.30530712332783 103.768463125599,1.30533167392286</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Clementi</SimpleData>
+		<SimpleData name="orig_ogc_fid">2947</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.765896320414,1.31776038042217 103.765899131542,1.31761849432013 103.765893514269,1.31747879377308 103.765882371003,1.31738477911648 103.765855096384,1.31725725756862 103.765824376771,1.31717284762952 103.765776171539,1.31706231375451 103.765691803534,1.3169186746036 103.765630559204,1.31682752380834 103.765533154473,1.31672976476327 103.765472916844,1.31667793006081 103.765438858887,1.31665203597164 103.765326885125,1.31657613520287 103.765143294613,1.31647534050468 103.765080009055,1.31645217664335 103.765047453788,1.31644017530114</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Clementi</SimpleData>
+		<SimpleData name="orig_ogc_fid">2948</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.765898240619,1.31811289348077 103.765900858867,1.31785857198243</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Clementi</SimpleData>
+		<SimpleData name="orig_ogc_fid">2949</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.765908482694,1.3186244069639 103.765903046963,1.31855560300942 103.765855106972,1.3184748816204 103.765854511629,1.31846963484927</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Clementi</SimpleData>
+		<SimpleData name="orig_ogc_fid">2950</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.766196312722,1.31941729321951 103.766147160941,1.31933357852623 103.766081336362,1.31921353652722 103.766026500589,1.31908931893589 103.765979948199,1.31896549853953 103.765944905206,1.31883452104973 103.7659188627,1.31871143306928</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Clementi</SimpleData>
+		<SimpleData name="orig_ogc_fid">2951</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.767001421956,1.32026588409731 103.766962981502,1.32022853202956 103.766784617119,1.32005547887637 103.76652227326,1.31977970797626 103.766298708531,1.31954896403811 103.766245398301,1.31947494014698</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#West">
+		<SimpleData name="CYL_PATH_1">Clementi</SimpleData>
+		<SimpleData name="orig_ogc_fid">2952</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.767218990991,1.32050112981929 103.767055733966,1.32032959966394</coordinates></LineString></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

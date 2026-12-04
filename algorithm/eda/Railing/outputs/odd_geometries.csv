@@ -1,0 +1,91 @@
+OBJECTID,problem,length_m,parts,gap_m,planning_area
+1888,Crosses itself,45.24,1,,Jurong East
+7141,Multi-part,93.86,2,0.0,Sungei Kadut
+7693,Multi-part,60.74,2,0.86,Queenstown
+6761,Crosses itself,314.46,1,,Bedok
+6765,Multi-part,171.18,2,0.22,Bukit Panjang
+11968,Multi-part,289.75,2,58.27,Sungei Kadut
+10014,Crosses itself,99.12,1,,Jurong West
+11853,Multi-part,240.66,2,0.75,Kallang
+11855,Multi-part,73.64,3,0.08,Kallang
+8616,Multi-part,81.38,2,0.03,Downtown Core
+14651,Multi-part,297.87,2,70.63,Bukit Panjang
+15768,Multi-part,86.14,2,0.4,Bukit Timah
+14283,Multi-part,299.18,2,69.38,Bukit Panjang
+14287,Tiny cross,0.2,3,0.0,Novena
+14833,Multi-part,102.41,2,0.54,Bukit Merah
+14389,Tiny cross,0.2,3,0.0,Novena
+14885,Tiny cross,0.2,3,0.0,Novena
+14424,Tiny cross,0.2,3,0.0,Novena
+14432,Tiny cross,0.2,3,0.0,Novena
+14436,Tiny cross,0.2,3,0.0,Novena
+12017,Crosses itself,71.17,1,,Bukit Batok
+12696,Tiny cross,0.2,3,0.0,Novena
+12714,Tiny cross,0.2,3,0.0,Novena
+13215,Crosses itself,102.71,1,,Ang Mo Kio
+12212,Tiny cross,0.2,3,0.0,Novena
+12213,Tiny cross,0.2,3,0.0,Novena
+12816,Tiny cross,0.2,3,0.0,Novena
+12817,Tiny cross,0.2,3,0.0,Novena
+12818,Tiny cross,0.2,3,0.0,Novena
+13354,Crosses itself,36.77,1,,Novena
+12909,Tiny cross,0.2,3,0.0,Novena
+12443,Multi-part,141.29,2,76.3,Bukit Panjang
+19219,Multi-part,224.51,7,0.19,Marina East
+18353,Multi-part,1.62,2,0.04,Marine Parade
+16550,Crosses itself,6.9,1,,Toa Payoh
+16860,Tiny cross,0.99,2,0.0,Jurong East
+23540,Multi-part,390.15,2,0.14,Bukit Timah
+23174,Crosses itself,33.08,1,,Ang Mo Kio
+22387,Crosses itself,82.62,1,,Mandai
+23362,Closed loop,66.14,1,,Geylang
+22916,Tiny cross,0.99,2,0.0,Jurong East
+22917,Tiny cross,0.99,2,0.0,Jurong East
+22918,Tiny cross,0.99,2,0.0,Jurong East
+21689,Crosses itself,192.0,1,,Tampines
+21312,Multi-part,49.85,3,2.66,Novena
+27614,Crosses itself,208.13,1,,Jurong West
+27656,Crosses itself,67.87,1,,Kallang
+27726,Crosses itself,176.62,1,,Jurong East
+27742,Multi-part,450.76,2,0.1,Jurong East
+27303,Multi-part,280.16,2,1.03,Kallang
+27986,Multi-part,118.45,2,0.16,Hougang
+24767,Multi-part,8.75,2,3.33,Bishan
+25806,Multi-part,50.32,5,0.0,Bukit Merah
+30566,Crosses itself,100.57,1,,Serangoon
+29049,Multi-part,22.47,2,1.95,Ang Mo Kio
+28918,Crosses itself,147.51,1,,Toa Payoh
+29531,Crosses itself,119.37,1,,Sungei Kadut
+34603,Multi-part,295.58,2,0.01,Bukit Timah
+35083,Multi-part,277.54,2,0.01,Pasir Ris
+34648,Multi-part,23.21,2,0.2,Marine Parade
+35599,Multi-part,34.39,3,0.34,Bukit Merah
+34691,Multi-part,26.73,2,0.23,Bukit Timah
+35707,Multi-part,126.16,2,4.49,Queenstown
+34309,Multi-part,133.63,2,0.55,Tanglin
+34825,Crosses itself,28.97,1,,Yishun
+34826,Crosses itself,127.57,1,,Yishun
+35783,Multi-part,216.82,2,0.0,Clementi
+35785,Crosses itself,33.14,1,,Jurong East
+35804,Multi-part,169.5,2,0.21,Jurong East
+34450,Multi-part,49.33,2,10.94,Jurong East
+34500,Multi-part,6.03,2,0.09,Kallang
+34997,Multi-part,45.16,2,0.18,Bukit Merah
+33072,Crosses itself,45.05,1,,Woodlands
+33117,Multi-part,64.61,2,0.04,Bukit Timah
+33292,Multi-part,73.16,2,0.02,Bukit Panjang
+33379,Multi-part,48.82,2,1.42,Jurong East
+33385,Multi-part,75.84,2,0.08,Bukit Panjang
+32918,Crosses itself,7.04,1,,Bukit Panjang
+32427,Multi-part,162.56,2,0.01,Bukit Panjang
+33498,Multi-part,390.15,2,0.14,Bukit Timah
+39518,Closed loop,6.4,1,,Yishun
+39530,Crosses itself,44.7,1,,Ang Mo Kio
+39223,Closed loop,2.29,1,,Queenstown
+38031,Multi-part,579.75,2,0.0,Bukit Panjang
+38041,Multi-part,71.79,2,0.09,Serangoon
+38048,Multi-part,92.34,3,0.12,Hougang
+46428,Multi-part,29.49,2,0.82,Paya Lebar
+40058,Multi-part,122.35,4,0.0,Downtown Core
+40195,Multi-part,53.46,2,0.0,Punggol
+40273,Crosses itself,7.58,1,,Jurong West

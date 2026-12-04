@@ -1,0 +1,987 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="North_East-AngMoKio" id="North_East-AngMoKio">
+	<SimpleField name="CYL_PATH_C" type="string"></SimpleField>
+	<SimpleField name="CYL_PATH_1" type="string"></SimpleField>
+	<SimpleField name="orig_ogc_fid" type="int"></SimpleField>
+</Schema>
+<Folder><name>North_East-Ang Mo Kio</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">704</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.840115251474,1.36958134378795 103.840128888752,1.36958169947049 103.840630643237,1.36951837707018 103.840664047686,1.36950640421753 103.840685081228,1.36949114884448 103.840692306927,1.3694816356775 103.840717803509,1.36947385049941 103.840728855888,1.36947206648561</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">705</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.848751767302,1.36327263829756 103.848846201503,1.36321242806357</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">706</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.843100348643,1.36921799000938 103.843112853698,1.36921627868686 103.843187366837,1.36919573387239 103.843257793277,1.36915654829247 103.843401080045,1.36913798391748 103.843481139195,1.36916294347188 103.843556499877,1.36916421912635</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">906</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.843258205485,1.36538380154994 103.843268456034,1.36541911791545 103.843330737169,1.36563369556559 103.843425339871,1.36580184818046 103.843594839338,1.36596941044705 103.843731106328,1.36616284625053 103.843731257872,1.36616306138999</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">907</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.83787394508,1.36592763846262 103.837790990569,1.36595693134278 103.837743975658,1.36600747395642 103.837679757107,1.36602850581151 103.837631371736,1.36601992739582 103.837548527836,1.36604864254092 103.837545481973,1.36604928468343</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">908</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.842649322173,1.36927638910318 103.842751541635,1.36926403867999</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">909</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845169305944,1.36876560061684 103.845191770532,1.36885785233296 103.84519440413,1.36890839132205 103.845196094632,1.36894083257948</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">913</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.850408884653,1.36825813063493 103.850431248562,1.36821864647507</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">914</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.836353642347,1.36803678257768 103.836445152261,1.36822692256449 103.836468609158,1.36827002523474 103.836518500012,1.36830605552634 103.836566119897,1.36837148002446</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">915</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.839757920884,1.36961038355974 103.839768390576,1.36960736476472 103.839818718688,1.36957317531882 103.839965067745,1.36955398422698 103.840033184448,1.36957920354326 103.840115251474,1.36958134378795</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">916</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.848477648548,1.36862146488194 103.848468247241,1.36862070448944 103.848327326037,1.36861966633219 103.848284523833,1.36859299782397 103.848242693269,1.36859251091662</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">917</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.851512033899,1.36631584274493 103.851535339761,1.36627510234975</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">918</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.836919119934,1.36629247009002 103.836898365449,1.36629961851563 103.836869951895,1.36629740220876 103.836823974015,1.36629381593126 103.835923796066,1.36660317776131 103.835901289681,1.36662270187062 103.835888590704,1.36664301429898 103.835880000467,1.36666452802136 103.835877226557,1.36667147500853 103.835876547433,1.36667317583395</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">919</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.850697991197,1.36775146989929 103.851512033899,1.36631584274493</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">921</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.84970915938,1.36882195877992 103.849722920949,1.36883623392369 103.849945456148,1.36890882091654 103.849994840427,1.36895009684824</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">922</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.848175196177,1.36859172527657 103.848135373692,1.36859126169552 103.848078677522,1.36862382598533 103.847875983312,1.3686369792516 103.847380555033,1.3686970393837</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">923</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.848206990444,1.36348994036629 103.848230937458,1.36350020838222 103.848275302624,1.36350748018766 103.848314163821,1.3634997945953 103.84842116225,1.36344647349886 103.848557833626,1.36332737508873 103.848619513014,1.36330341492766 103.848722867042,1.36328648583027 103.848751767302,1.36327263829756</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">924</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.851637537385,1.36609645325913 103.85166099625,1.36605341061165</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">925</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845758470884,1.36422945688021 103.846042684507,1.36417642185548</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">926</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844193800535,1.36687443503942 103.844206738007,1.3668691795087 103.844234468057,1.36685791485126 103.844233359101,1.36684607880721 103.844130912428,1.36671748279241 103.844130921135,1.36671486272725 103.844112138236,1.36671486281215 103.84409253525,1.36670683460462 103.84409579579,1.36667238196626</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">927</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844721124693,1.36761381273359 103.844798297209,1.36771714289359</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">930</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.842101937975,1.36456781458911 103.842100722313,1.36456831656728 103.841810849179,1.36461024826667 103.841742283172,1.36461430775637 103.841436816629,1.36466526950014</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">934</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.840500260309,1.3649388192126 103.840455321957,1.36495555413207 103.840430821865,1.36498265218931 103.840259978261,1.36504544525011 103.840212747203,1.36504588826238 103.839962279816,1.36513916152399 103.839947474416,1.36516357752094 103.839951694223,1.36517690861534 103.839958044604,1.36519697059285 103.83994453542,1.36520158175636</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">936</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.852906611866,1.36379999112529 103.852925496143,1.36375328019662</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">938</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.852859283674,1.36113987536117 103.852835608407,1.36107464028374</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">940</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844037223754,1.36907758127529 103.844060970806,1.36907463409523 103.844075882644,1.36907483203574 103.844103897125,1.36909079603362 103.844129356076,1.36909370007108 103.845109858807,1.36897734563844 103.845141537495,1.36896955453247 103.845196094632,1.36894083257948 103.845198296123,1.36893967359371 103.845220560378,1.3689517732036</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">941</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.85210449728,1.36527471823412 103.852142267934,1.3652080228322 103.852448336731,1.36466756684244</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">942</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.849580187447,1.36270604926529 103.849622721448,1.36267663554975</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">943</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.83945666249,1.36533804821232 103.839342944386,1.36538188568793 103.83920911289,1.36542309699392 103.838170020341,1.36581127656695 103.838129691424,1.36583536959549 103.83803503717,1.36587075358756 103.83787394508,1.36592763846262</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">944</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.837396770443,1.36930040039198 103.837401806542,1.36930381588189 103.837443321497,1.36932747364167</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">945</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.846457501008,1.36880600051419 103.846423546018,1.36881026237337 103.846397827394,1.36881738219549 103.845709258064,1.36890376605682 103.845683839754,1.36890313449818 103.845657081973,1.36889855652206 103.845647402788,1.3688980306608 103.845630544221,1.36890172836399 103.845608654089,1.36893267349215</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">946</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.850431248562,1.36821864647507 103.850673296055,1.36779513916258</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">947</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.841436816629,1.36466526950014 103.841436507376,1.36466532107751 103.841405295042,1.3646722944928</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">948</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844948843065,1.36437826347158 103.845210792896,1.36435506561488</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">949</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.842751541635,1.36926403867999 103.842816308563,1.36925621332839</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">950</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.852470820086,1.36462786579096 103.852663072905,1.36428838568862</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">951</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.847966920315,1.36360355564641 103.847979055434,1.36359655856373 103.84799245324,1.36357797769428 103.848005340628,1.36354368927136 103.848018721259,1.3635196869187 103.848087743628,1.36347624281594 103.84812193063,1.36346265308008 103.848161287956,1.36345199934152 103.848175592648,1.36345364444194 103.848182944666,1.36345880674427</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">952</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.842879076151,1.36453708716788 103.842889806779,1.36456105375799 103.842896512383,1.36457603056363 103.84325189739,1.36536977657766 103.843258205485,1.36538380154994</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">953</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.835876547433,1.36667317583395 103.835876221158,1.36667497915499 103.835875651586,1.36667812722143 103.835872942216,1.36669310137042 103.835876696299,1.36672152129225 103.836260050833,1.36785624653025</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">955</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.843263683257,1.36449892366032 103.843278292615,1.36450904575109 103.843290441484,1.36450960915989 103.843306201127,1.36450118579747 103.843337941204,1.36447753171332 103.843405706997,1.36445320996982 103.843432989114,1.3644459460701 103.843812291522,1.36441560777088 103.843884688988,1.3644153124407 103.843904518811,1.36442026738101 103.844059291677,1.36440970823075 103.844082725908,1.36440208605261 103.844107628623,1.36440144332582</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">956</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.848175196177,1.36859172527657 103.848242693269,1.36859251091662</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">958</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.84409579579,1.36667238196626 103.844081394257,1.36663819660146 103.844040876263,1.36657408914874 103.844016403582,1.36654397203032 103.844016176474,1.3665436925402</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">959</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844798297209,1.36771714289359 103.844885848531,1.36790166176851</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">960</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845210792896,1.36435506561488 103.845217508758,1.36435447084206 103.845244127107,1.3643476665154 103.845261155276,1.36433187983799 103.845278937029,1.36430859524903 103.84529828266,1.3642959873684 103.845321218375,1.36428984268702 103.845349447303,1.36428621895061</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1027</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.836278869558,1.36785007161569 103.836353991579,1.36803773990299</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1028</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.852925496143,1.36375328019662 103.852938111778,1.36372207492773 103.852975378038,1.36362417327653 103.853009949664,1.36352415385394 103.853042087099,1.36342230158132 103.853078698967,1.36328897022586 103.853101657608,1.36319592826626 103.853102887934,1.36319023050548</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1031</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.836919119934,1.36629247009002 103.837059004627,1.36624769661474</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1033</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.840878017167,1.36945266209911 103.840907464861,1.36945151252232 103.840942153299,1.36945713996128 103.840956328088,1.36946490442043 103.840973979632,1.3694671154001 103.841178800655,1.36945322422863 103.841947104904,1.36935998030441 103.842142956059,1.36933379409987 103.842165613443,1.36933483187001 103.842488871821,1.36929577507878</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1034</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.841405295042,1.3646722944928 103.841333466128,1.36468834243208 103.841052957622,1.36475645615482 103.841034842943,1.36479165645567 103.841038360496,1.36480436302325 103.841024316261,1.36480908206311</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1036</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.839651395485,1.36526490018453 103.839722310285,1.36524051914059</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1037</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844950536302,1.36801903644227 103.845108118051,1.36854004108136 103.845164484653,1.36874782776357 103.845169305944,1.36876560061684</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1038</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.853163698288,1.36189690208976 103.853142344452,1.36176242924943</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1039</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.83891025892,1.36971603441339 103.839078422456,1.36970803580397 103.83923021777,1.36969005320592</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1040</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.847380555033,1.3686970393837 103.846961792922,1.36874780526946 103.846941156122,1.36874442827271 103.846813802137,1.36875444041362 103.846728183801,1.36871893895819 103.846611346751,1.36873372458458 103.846529922474,1.36875627499136 103.846462013785,1.36880543410495 103.846457501008,1.36880600051419</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1043</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.85054199313,1.36194841701849 103.850616558008,1.36193770520205 103.850913790395,1.36169691027022 103.851034682832,1.36153431473036 103.851035570078,1.36153361348881</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1046</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.843731257872,1.36616306138999 103.84375222346,1.36619106992684 103.844015961229,1.36654340499124 103.844016176474,1.3665436925402</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1048</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.839279105204,1.36968426173227 103.83946719297,1.36966197968833</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1049</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.853193007276,1.36229484276357 103.85318771182,1.36214935627671 103.853180829662,1.36204937545854 103.8531642845,1.36190059361225 103.853163698288,1.36189690208976</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1050</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.85166099625,1.36605341061165 103.852019560255,1.36542396333579</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1051</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.853142344452,1.36176242924943 103.8531344146,1.36171249233392 103.853101376234,1.36155172587404 103.853064589094,1.36140399326991 103.85300145554,1.36132733108081 103.852951089432,1.3611657262869 103.852933165026,1.36115405311243 103.85288526859,1.36117218413235 103.852874337344,1.36117024640842 103.852859283674,1.36113987536117</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1053</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.842488871821,1.36929577507878 103.842649322173,1.36927638910318</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1054</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.853194811246,1.36234440466689 103.853193007276,1.36229484276357</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1055</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.848182944666,1.36345880674427 103.848184665321,1.36346001495666 103.848201457845,1.36348756806901 103.848206990444,1.36348994036629</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1058</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.843556499877,1.36916421912635 103.843556885763,1.36916422563143 103.84374823526,1.36913937659763 103.843804714267,1.36912662112044 103.843835225595,1.36910982979014 103.843854282513,1.36910462378105 103.843882136763,1.36910066350395</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1060</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.837443321497,1.36932747364167 103.837585868576,1.36940870555781 103.837679045295,1.36945498958497 103.837782252926,1.36950180045617 103.837896364662,1.36954747495151 103.83799661099,1.36958306576081 103.838080123981,1.36960970160109 103.838179347157,1.36963577215631 103.838254818264,1.36965256666001 103.838362323458,1.36967464426403 103.838461356285,1.36969021556455</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1061</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.837545481973,1.36604928468343 103.837499599672,1.36605895765224 103.837154901636,1.36618463211347 103.837095037472,1.3662351291877 103.837059004627,1.36624769661474</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1062</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844193800535,1.36687443503942 103.844196348785,1.36687800806098 103.844721124693,1.36761381273359</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1063</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.838461356285,1.36969021556455 103.838506209384,1.36969873600687</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1064</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845279123413,1.36899542772791 103.845310080111,1.36899166548597 103.845501125311,1.36896844729485 103.845537463782,1.36895457618338 103.845566381643,1.36890905300908 103.845608654089,1.36893267349215</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1065</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.842904289601,1.3645356161868 103.842879076151,1.36453708716788 103.84282540066,1.3645402186135 103.84275666363,1.36450596086609 103.842724617204,1.364500280135 103.842527502406,1.36451651102634 103.8423709494,1.36453039586154 103.842123844685,1.36455963715454</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1066</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.851535339761,1.36627510234975 103.851637537385,1.36609645325913</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1067</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845312690855,1.37008913169217 103.845312779829,1.37009024177646 103.845350554257,1.37056155087795 103.845361395828,1.37067600983619 103.845306398959,1.37100080463437 103.845269479721,1.371288789668 103.845226048837,1.37155963312891 103.845191197356,1.3715997283981 103.845134317365,1.37162812550322</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1068</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.852448336731,1.36466756684244 103.852470820086,1.36462786579096</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1069</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.840641397279,1.36488895230243 103.840589600242,1.3649070517495 103.840524184117,1.36492991004755 103.840500260309,1.3649388192126</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1070</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.843263683257,1.36449892366032 103.843258165727,1.36449671718373 103.843226090644,1.36447438739616 103.843155768922,1.36448812179187 103.842919136423,1.36451060167119 103.842913161168,1.3645350985972 103.842904289601,1.3645356161868</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1071</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.84428693904,1.36438231629196 103.844329748853,1.36437360405491</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1073</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844329748853,1.36437360405491 103.844438734044,1.36436565852933 103.844476537181,1.36436743009558 103.844511070411,1.3643770034308 103.844562817419,1.36440002437472 103.844587738793,1.36440688002807 103.844612490981,1.364408050288 103.844798680677,1.36439156163451</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1074</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.847529930757,1.36373930142509 103.847559735919,1.36372929215858 103.847665418986,1.3637022731169 103.847774572383,1.36369099258776 103.847949444565,1.36361363217842 103.847966920315,1.36360355564641</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1075</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.83994453542,1.36520158175636 103.839941403676,1.36520265072009 103.839869633716,1.36522714829715</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1076</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.852663072905,1.36428838568862 103.852690467237,1.36424001278945 103.852742544243,1.36414091927483</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1077</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.842123844685,1.36455963715454 103.842120896097,1.36455998608159 103.842101937975,1.36456781458911</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1078</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.849580187447,1.36270604926529 103.84947088006,1.3627871956747 103.848905621569,1.36309685278401 103.848888881735,1.36318438954951 103.848846201503,1.36321242806357</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1079</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.853113443328,1.36314134824515 103.853122372028,1.36309999900619 103.853139434647,1.36301057663026 103.853167369721,1.36281915130676 103.853181766619,1.36268016584043 103.853189464844,1.36257593075087 103.853195289054,1.36235753113479 103.853194811246,1.36234440466689</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1080</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.83923021777,1.36969005320592 103.839279105204,1.36968426173227</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1081</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.846112946116,1.36416206684775 103.846285124398,1.36412410467475 103.846641399806,1.36403891941047 103.846911359805,1.36396071505786 103.847036995933,1.36392261191648 103.847256347582,1.36384580198696 103.847504813623,1.36374773633211 103.847529930757,1.36373930142509</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1084</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.84970915938,1.36882195877992 103.849691057228,1.36880969675401 103.84966318155,1.36880918297286 103.849606276952,1.36882123658047 103.849574324064,1.36881780243649 103.849289589145,1.36874333824498 103.849141207047,1.36870807577679 103.848904313273,1.3686647107859 103.848641595414,1.36863472557456 103.848542157038,1.36862668257387</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1086</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.852835608407,1.36107464028374 103.852824057762,1.36104281337054 103.852832342502,1.36103036991891 103.852870250866,1.36101692257702 103.852877165755,1.36097780850769 103.852773262009,1.3607471855965 103.852667829242,1.36053484470727 103.852666230252,1.3604685152436 103.852652569247,1.36043920131902 103.852622959557,1.36040899514492 103.852533629622,1.36039614123994</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1087</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.851035570078,1.36153361348881 103.851292680704,1.36133040331905 103.851421956214,1.3612547569568 103.851585242152,1.3611338012474 103.852088419492,1.36075719035173 103.852108702994,1.36072565401872 103.852109961871,1.36070732274577</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1089</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845244375734,1.36932930821673 103.845276319945,1.36926908201925 103.845301481198,1.3692216440962 103.845307617935,1.36918261655145 103.845286891957,1.3690173830832 103.845279123413,1.36899542772791 103.845271801497,1.36897473455748 103.84524112842,1.36895220666433 103.845220560378,1.3689517732036</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1090</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.838860004443,1.36971749353148 103.838709354519,1.36971499188756 103.838506209384,1.36969873600687</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1091</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.839651395485,1.36526490018453 103.839518465748,1.36531499313901</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1092</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.853102887934,1.36319023050548 103.853113443328,1.36314134824515</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1093</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.83946719297,1.36966197968833 103.839504381399,1.36965796535479</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1094</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845349447303,1.36428621895061 103.845437106697,1.36427496621478</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1096</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844798680677,1.36439156163451 103.844948843065,1.36437826347158</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1097</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844107628623,1.36440144332582 103.844160063173,1.36439732307213</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1099</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845437106697,1.36427496621478 103.845496032476,1.36426781322322</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1129</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844950536302,1.36801903644227 103.844885848531,1.36790166176851</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1131</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.852109961871,1.36070732274577 103.852206630341,1.36069124491921 103.85220514975,1.36064013924397 103.85224537801,1.36055335591709 103.852414430652,1.3604011767925 103.852478210453,1.36039068074161 103.852526745216,1.36039776350167 103.852533629622,1.36039614123994</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1132</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.840960602518,1.3648304905596 103.841024316261,1.36480908206311</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1133</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.846042684507,1.36417642185548 103.846112946116,1.36416206684775</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1135</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.850673296055,1.36779513916258 103.850697991197,1.36775146989929</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1136</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.838860004443,1.36971749353148 103.83891025892,1.36971603441339</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1137</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845668977436,1.36423968449821 103.845600131543,1.36425354288449 103.845496032476,1.36426781322322</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1138</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845668977436,1.36423968449821 103.845758470884,1.36422945688021</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1139</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.839722310285,1.36524051914059 103.839738297593,1.36523465175398 103.839778002038,1.36518590092032 103.839798940072,1.36517713479936 103.839812732361,1.36517495996045 103.839829982575,1.36518064112897 103.839846032135,1.36518792116661 103.8398538421,1.36519645511627 103.839862434108,1.36520922769419 103.839867872186,1.36522183856745 103.839869633716,1.36522714829715 103.839877442357,1.3652506855837</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1140</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.840960602518,1.3648304905596 103.840948534683,1.36483454548786 103.840940225662,1.36482590122736 103.84092500087,1.36481006221134 103.840908596032,1.36480395816994 103.840879791518,1.36480565031063 103.840641397279,1.36488895230243</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1141</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.836566119897,1.36837148002446 103.836806657103,1.36870195167426 103.836808347608,1.36877312830676 103.836943722317,1.36891459126593</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1142</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.849994840427,1.36895009684824 103.850047893278,1.36892042660291 103.85009463947,1.36889428340905 103.850120474041,1.36887031104415 103.850223657764,1.36865718383667 103.850242676563,1.36855570031196 103.850408884653,1.36825813063493</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1144</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.843882136763,1.36910066350395 103.844037223754,1.36907758127529</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1145</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.83945666249,1.36533804821232 103.839518465748,1.36531499313901</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1146</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.837218985071,1.36917982659488 103.837396770443,1.36930040039198</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1147</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.852742544243,1.36414091927483 103.852797775361,1.3640358240168 103.852857384516,1.36391205176654 103.852902871238,1.36380924361328 103.852906611866,1.36379999112529</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1149</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.845244375734,1.36932930821673 103.845252155692,1.36935638670028 103.84527789764,1.3694459827555 103.845316959184,1.3699881321063 103.845312737884,1.37008801892092 103.845312690855,1.37008913169217</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1151</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.840728855888,1.36947206648561 103.840878017167,1.36945266209911</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1153</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.836932949311,1.36892402927121 103.836991355571,1.36898003670802 103.837042236211,1.36902746027951 103.837121188292,1.36909404124444 103.837225144882,1.36917121190673</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1154</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.839504381399,1.36965796535479 103.839654568808,1.36964018360691 103.839757920884,1.36961038355974</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1155</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.844160063173,1.36439732307213 103.84428693904,1.36438231629196</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1156</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.842816308563,1.36925621332839 103.842819477799,1.36925583043323 103.842864357495,1.36923899225734 103.84287151934,1.36923814420414 103.842932052712,1.36924102125107 103.843100348643,1.36921799000938</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1158</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.852019560255,1.36542396333579 103.85210449728,1.36527471823412</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1159</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.849622721448,1.36267663554975 103.850537262218,1.36194909667795 103.85054199313,1.36194841701849</coordinates></LineString></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#North_East">
+		<SimpleData name="CYL_PATH_1">Ang Mo Kio</SimpleData>
+		<SimpleData name="orig_ogc_fid">1163</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><LineString><coordinates>103.848542157038,1.36862668257387 103.848477648548,1.36862146488194</coordinates></LineString></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

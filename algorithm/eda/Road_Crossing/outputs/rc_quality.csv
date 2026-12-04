@@ -1,0 +1,82 @@
+crossings,problem,planning_area
+7005 = 9432,Identical copies,Bukit Merah
+4225 = 4227,Identical copies,Tanglin
+9004 = 9006,Identical copies,Woodlands
+978 = 7430,Identical copies,Pioneer
+9005 = 9007,Identical copies,Woodlands
+8772 = 9433,Identical copies,Bukit Merah
+4800 = 6558,Identical copies,Pioneer
+8774 = 9435,Identical copies,Bukit Merah
+9430 = 9436,Identical copies,Bukit Merah
+542 = 1197,Identical copies,Museum
+8773 = 9434,Identical copies,Bukit Merah
+3729 = 3882,Identical copies,Museum
+4501 = 6960,Identical copies,Museum
+6894 = 9431,Identical copies,Bukit Merah
+4995 = 4996,Identical copies,Geylang
+256 / 4189,Overlap by half or more,Queenstown
+642 / 9003,Overlap by half or more,Hougang
+643 / 9002,Overlap by half or more,Hougang
+761 / 4233,Overlap by half or more,Tanglin
+770 / 3317,Overlap by half or more,Tanglin
+840 / 9001,Overlap by half or more,Hougang
+2295 / 5195,Overlap by half or more,Western Water Catchment
+3205 / 5787,Overlap by half or more,Kallang
+3646 / 5161,Overlap by half or more,Western Water Catchment
+6623 / 8999,Overlap by half or more,Hougang
+6278 / 9000,Overlap by half or more,Hougang
+7347 / 8921,Overlap by half or more,Western Water Catchment
+4475 / 4880,Overlap by half or more,Western Water Catchment
+4613 / 4188,Overlap by half or more,Clementi
+49,Under 1 m long,Queenstown
+962,Under 1 m long,Serangoon
+1118,Under 1 m long,Serangoon
+1142,Under 1 m long,Marine Parade
+1602,Under 1 m long,Choa Chu Kang
+1722,Under 1 m long,Sembawang
+1723,Under 1 m long,Sembawang
+1907,Under 1 m long,Ang Mo Kio
+2026,Under 1 m long,Woodlands
+2164,Under 1 m long,Sembawang
+2165,Under 1 m long,Sembawang
+2304,Under 1 m long,Choa Chu Kang
+2642,Under 1 m long,Bukit Batok
+2825,Under 1 m long,Bukit Batok
+5612,Under 1 m long,Bukit Merah
+7023,Under 1 m long,Jurong West
+647,Several crossings in one record,Novena
+6034,Several crossings in one record,Boon Lay
+5013,Several crossings in one record,Pasir Ris
+1037,Runs along the road (under 30°),Serangoon
+2806,Runs along the road (under 30°),Ang Mo Kio
+7234,Runs along the road (under 30°),Choa Chu Kang
+5525,Runs along the road (under 30°),Pasir Ris
+4992,Runs along the road (under 30°),Bedok
+5638,Runs along the road (under 30°),Ang Mo Kio
+5640,Runs along the road (under 30°),Serangoon
+5995,Runs along the road (under 30°),Tuas
+9360,Runs along the road (under 30°),Punggol
+1685,Over 50 m from any OSM road,Changi
+3529,Over 50 m from any OSM road,Tampines
+6651,Over 50 m from any OSM road,Downtown Core
+7713,Over 50 m from any OSM road,Seletar
+7716,Over 50 m from any OSM road,Seletar
+7719,Over 50 m from any OSM road,Seletar
+7729,Over 50 m from any OSM road,Seletar
+7939,Over 50 m from any OSM road,Seletar
+6435,Over 50 m from any OSM road,Marina South
+4145,Over 50 m from any OSM road,Queenstown
+5880,Over 50 m from any OSM road,Woodlands
+15044,Over 50 m from any OSM road,Western Islands
+15042,Over 50 m from any OSM road,Western Islands
+15043,Over 50 m from any OSM road,Western Islands
+14721,Over 50 m from any OSM road,Western Islands
+15041,Over 50 m from any OSM road,Western Islands
+14725,Over 50 m from any OSM road,Western Islands
+14722,Over 50 m from any OSM road,Western Islands
+14723,Over 50 m from any OSM road,Western Islands
+14724,Over 50 m from any OSM road,Western Islands
+8459,Over 50 m from any OSM road,Downtown Core
+8600,Over 50 m from any OSM road,Changi
+8601,Over 50 m from any OSM road,Changi
+8602,Over 50 m from any OSM road,Changi

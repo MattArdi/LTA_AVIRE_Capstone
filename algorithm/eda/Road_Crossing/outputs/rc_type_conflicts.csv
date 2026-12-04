@@ -1,0 +1,190 @@
+OBJECTID,region,planning_area,length_m,highway,support,type,osm_type
+200,Central Region,Orchard,22.7,primary,"LTA marking, signal or sign",signalised,marked
+296,West Region,Bukit Panjang,22.4,secondary,"LTA marking, signal or sign",signalised,marked
+297,West Region,Bukit Panjang,18.1,tertiary,"LTA marking, signal or sign",signalised,marked
+317,West Region,Jurong East,26.2,service,"LTA marking, signal or sign",signalised,marked
+645,East Region,Changi,18.2,tertiary,"LTA marking, signal or sign",signalised,marked
+490,East Region,Bedok,21.5,residential,"LTA marking, signal or sign",signalised,marked
+523,West Region,Jurong West,25.4,primary,"LTA marking, signal or sign",signalised,marked
+524,West Region,Jurong West,16.6,tertiary,"LTA marking, signal or sign",signalised,marked
+525,West Region,Jurong West,25.0,primary,"LTA marking, signal or sign",signalised,marked
+548,East Region,Pasir Ris,18.4,primary,"LTA marking, signal or sign",signalised,zebra
+602,North Region,Woodlands,7.1,primary_link,"LTA marking, signal or sign",zebra,signalised
+705,East Region,Tampines,25.0,tertiary,"LTA marking, signal or sign",signalised,zebra
+775,East Region,Bedok,14.7,residential,"LTA marking, signal or sign",signalised,marked
+785,East Region,Pasir Ris,17.7,residential,"LTA marking, signal or sign",signalised,marked
+891,West Region,Bukit Panjang,6.6,,"LTA marking, signal or sign",signalised,zebra
+1073,East Region,Paya Lebar,15.5,primary,"LTA marking, signal or sign",signalised,zebra
+1387,North-east Region,Sengkang,30.9,tertiary,"LTA marking, signal or sign",signalised,marked
+1388,North-east Region,Sengkang,22.7,residential,"LTA marking, signal or sign",signalised,marked
+1389,North-east Region,Sengkang,31.4,tertiary,"LTA marking, signal or sign",signalised,marked
+1591,Central Region,Queenstown,7.2,primary_link,"LTA marking, signal or sign",zebra,signalised
+1596,North Region,Sungei Kadut,19.8,secondary,"LTA marking, signal or sign",signalised,zebra
+1688,Central Region,Kallang,5.9,primary_link,"LTA marking, signal or sign",zebra,signalised
+1704,North Region,Woodlands,18.4,primary,"LTA marking, signal or sign",signalised,marked
+1800,West Region,Jurong West,8.9,motorway,"LTA marking, signal or sign",signalised,zebra
+1878,North Region,Sembawang,25.4,primary,"LTA marking, signal or sign",signalised,zebra
+2135,West Region,Bukit Batok,18.2,tertiary,"LTA marking, signal or sign",signalised,zebra
+2143,North-east Region,Hougang,5.7,primary_link,"LTA marking, signal or sign",zebra,signalised
+1915,West Region,Western Islands,25.6,tertiary,"LTA marking, signal or sign",signalised,marked
+1951,West Region,Western Water Catchment,8.7,motorway,"LTA marking, signal or sign",signalised,zebra
+2001,North Region,Sembawang,18.8,secondary,"LTA marking, signal or sign",signalised,zebra
+2002,North Region,Yishun,15.7,secondary,"LTA marking, signal or sign",signalised,zebra
+2101,West Region,Western Islands,19.6,tertiary,"LTA marking, signal or sign",signalised,marked
+2307,East Region,Bedok,16.4,primary,"LTA marking, signal or sign",signalised,marked
+2334,West Region,Jurong East,17.9,tertiary,"LTA marking, signal or sign",signalised,marked
+2158,North-east Region,Ang Mo Kio,8.3,service,"LTA marking, signal or sign",zebra,signalised
+2413,North-east Region,Ang Mo Kio,9.6,residential,"LTA marking, signal or sign",signalised,marked
+2483,West Region,Jurong East,5.6,primary_link,"LTA marking, signal or sign",zebra,signalised
+2534,West Region,Jurong West,30.6,secondary,"LTA marking, signal or sign",zebra,signalised
+2600,East Region,Pasir Ris,5.0,,"LTA marking, signal or sign",zebra,signalised
+2714,West Region,Bukit Batok,15.1,secondary,"LTA marking, signal or sign",signalised,marked
+2720,West Region,Bukit Batok,29.9,secondary,"LTA marking, signal or sign",signalised,marked
+2837,Central Region,Downtown Core,13.3,tertiary,"LTA marking, signal or sign",signalised,zebra
+2651,West Region,Bukit Batok,4.3,,"LTA marking, signal or sign",zebra,signalised
+2658,Central Region,Novena,5.6,motorway_link,"LTA marking, signal or sign",zebra,signalised
+3108,Central Region,Bukit Merah,23.0,primary,"LTA marking, signal or sign",signalised,marked
+3109,Central Region,Outram,14.8,secondary,"LTA marking, signal or sign",signalised,marked
+3111,Central Region,Bukit Merah,12.4,secondary,"LTA marking, signal or sign",signalised,marked
+3004,Central Region,Bukit Merah,5.4,,"LTA marking, signal or sign",zebra,signalised
+3062,Central Region,Bukit Timah,13.7,unclassified,"LTA marking, signal or sign",signalised,marked
+3090,Central Region,Bukit Merah,11.0,secondary,"LTA marking, signal or sign",signalised,zebra
+3372,West Region,Choa Chu Kang,10.5,residential,"LTA marking, signal or sign",zebra,signalised
+3376,West Region,Choa Chu Kang,9.7,residential,"LTA marking, signal or sign",zebra,signalised
+3318,West Region,Jurong West,25.8,primary,"LTA marking, signal or sign",signalised,marked
+3354,West Region,Jurong West,22.2,tertiary,"LTA marking, signal or sign",signalised,zebra
+3486,North Region,Woodlands,5.0,primary_link,"LTA marking, signal or sign",zebra,signalised
+3500,West Region,Bukit Batok,5.4,secondary_link,"LTA marking, signal or sign",zebra,signalised
+3668,Central Region,Toa Payoh,11.6,primary_link,"LTA marking, signal or sign",signalised,zebra
+3759,West Region,Jurong West,34.4,primary,"LTA marking, signal or sign",signalised,marked
+3820,West Region,Clementi,5.9,trunk_link,"LTA marking, signal or sign",zebra,signalised
+3860,Central Region,Straits View,15.4,tertiary,"LTA marking, signal or sign",signalised,zebra
+7053,Central Region,Queenstown,5.6,primary_link,"LTA marking, signal or sign",zebra,signalised
+6091,West Region,Jurong West,34.2,primary,"LTA marking, signal or sign",signalised,marked
+6622,West Region,Jurong West,5.6,,"LTA marking, signal or sign",zebra,signalised
+7656,North-east Region,Hougang,4.2,primary_link,"LTA marking, signal or sign",zebra,signalised
+7665,Central Region,Bishan,4.3,secondary_link,"LTA marking, signal or sign",zebra,signalised
+6141,West Region,Bukit Batok,5.5,tertiary_link,"LTA marking, signal or sign",zebra,signalised
+6684,West Region,Clementi,5.4,motorway_link,"LTA marking, signal or sign",zebra,signalised
+6176,East Region,Tampines,4.9,primary_link,"LTA marking, signal or sign",zebra,signalised
+7204,Central Region,Bishan,4.9,,"LTA marking, signal or sign",zebra,signalised
+7224,West Region,Jurong West,5.6,tertiary_link,"LTA marking, signal or sign",zebra,signalised
+6225,West Region,Jurong West,28.4,tertiary,"LTA marking, signal or sign",signalised,marked
+6760,East Region,Bedok,4.4,,"LTA marking, signal or sign",zebra,signalised
+6258,North Region,Central Water Catchment,4.8,primary_link,"LTA marking, signal or sign",zebra,signalised
+7810,West Region,Tuas,7.4,primary_link,"LTA marking, signal or sign",zebra,signalised
+7819,West Region,Tuas,5.7,primary_link,"LTA marking, signal or sign",zebra,signalised
+6266,North-east Region,Ang Mo Kio,10.4,residential,"LTA marking, signal or sign",signalised,marked
+6285,North Region,Woodlands,5.0,primary_link,"LTA marking, signal or sign",zebra,signalised
+6811,Central Region,Downtown Core,5.8,secondary_link,"LTA marking, signal or sign",zebra,signalised
+6812,West Region,Choa Chu Kang,5.4,primary_link,"LTA marking, signal or sign",zebra,signalised
+6829,West Region,Choa Chu Kang,5.5,secondary_link,"LTA marking, signal or sign",zebra,signalised
+6303,West Region,Jurong East,25.1,primary,"LTA marking, signal or sign",signalised,marked
+6322,West Region,Western Water Catchment,14.7,motorway,"LTA marking, signal or sign",signalised,zebra
+6325,West Region,Jurong West,29.6,tertiary,"LTA marking, signal or sign",signalised,marked
+6326,West Region,Jurong West,19.6,residential,"LTA marking, signal or sign",signalised,marked
+6861,West Region,Jurong West,16.7,tertiary,"LTA marking, signal or sign",zebra,signalised
+6334,East Region,Bedok,5.8,primary_link,"LTA marking, signal or sign",zebra,signalised
+6335,West Region,Choa Chu Kang,5.9,motorway_link,"LTA marking, signal or sign",zebra,signalised
+6347,North Region,Woodlands,5.1,primary_link,"LTA marking, signal or sign",zebra,signalised
+6359,Central Region,Novena,5.6,primary,"LTA marking, signal or sign",zebra,signalised
+6886,West Region,Jurong West,16.7,,"LTA marking, signal or sign",signalised,marked
+6888,West Region,Jurong West,18.7,tertiary,"LTA marking, signal or sign",signalised,marked
+6890,West Region,Jurong West,18.5,tertiary,"LTA marking, signal or sign",signalised,marked
+7371,West Region,Choa Chu Kang,5.4,tertiary,"LTA marking, signal or sign",zebra,signalised
+7372,West Region,Choa Chu Kang,5.3,tertiary,"LTA marking, signal or sign",zebra,signalised
+7379,North Region,Sembawang,5.1,,"LTA marking, signal or sign",zebra,signalised
+7392,West Region,Bukit Panjang,7.1,primary_link,"LTA marking, signal or sign",signalised,marked
+6373,Central Region,Bukit Timah,6.2,motorway_link,"LTA marking, signal or sign",zebra,signalised
+6380,West Region,Bukit Batok,5.6,,"LTA marking, signal or sign",zebra,signalised
+6391,West Region,Western Islands,22.5,tertiary,"LTA marking, signal or sign",signalised,marked
+7423,Central Region,Downtown Core,29.1,secondary,"LTA marking, signal or sign",signalised,zebra
+7965,Central Region,Singapore River,15.0,primary,"LTA marking, signal or sign",zebra,signalised
+6416,West Region,Jurong West,5.3,primary_link,"LTA marking, signal or sign",zebra,signalised
+6946,North Region,Woodlands,4.8,primary_link,"LTA marking, signal or sign",zebra,signalised
+6948,North Region,Yishun,7.7,primary_link,"LTA marking, signal or sign",zebra,signalised
+7967,East Region,Changi,17.3,service,"LTA marking, signal or sign",signalised,marked
+7983,West Region,Jurong West,5.5,secondary_link,"LTA marking, signal or sign",zebra,signalised
+7488,North Region,Yishun,5.7,primary_link,"LTA marking, signal or sign",zebra,signalised
+8032,North Region,Sembawang,5.3,primary_link,"LTA marking, signal or sign",zebra,signalised
+6481,Central Region,Bukit Merah,5.5,primary_link,"LTA marking, signal or sign",zebra,signalised
+7027,West Region,Jurong West,17.0,tertiary,"LTA marking, signal or sign",signalised,marked
+7501,East Region,Bedok,5.4,,"LTA marking, signal or sign",zebra,signalised
+8063,Central Region,Kallang,6.4,trunk_link,"LTA marking, signal or sign",zebra,signalised
+6511,North Region,Woodlands,5.5,primary_link,"LTA marking, signal or sign",zebra,signalised
+6515,North-east Region,Punggol,5.1,,"LTA marking, signal or sign",zebra,signalised
+6007,North Region,Woodlands,15.0,residential,"LTA marking, signal or sign",signalised,zebra
+4916,East Region,Bedok,5.7,,"LTA marking, signal or sign",zebra,signalised
+4944,West Region,Jurong East,5.5,motorway_link,"LTA marking, signal or sign",zebra,signalised
+5459,West Region,Jurong West,10.2,residential,"LTA marking, signal or sign",zebra,signalised
+5504,Central Region,Bukit Merah,10.9,secondary,"LTA marking, signal or sign",signalised,zebra
+4972,Central Region,Kallang,15.7,primary,"LTA marking, signal or sign",signalised,marked
+3927,West Region,Bukit Panjang,7.9,secondary,"LTA marking, signal or sign",signalised,marked
+3929,West Region,Bukit Panjang,8.1,secondary,"LTA marking, signal or sign",signalised,marked
+4458,West Region,Choa Chu Kang,8.8,residential,"LTA marking, signal or sign",zebra,signalised
+4471,West Region,Western Islands,19.8,tertiary,"LTA marking, signal or sign",signalised,marked
+4483,West Region,Choa Chu Kang,4.2,,"LTA marking, signal or sign",zebra,signalised
+5023,North Region,Yishun,6.6,primary_link,"LTA marking, signal or sign",zebra,signalised
+3969,Central Region,Downtown Core,24.7,secondary,"LTA marking, signal or sign",signalised,zebra
+3970,Central Region,Downtown Core,20.4,trunk,"LTA marking, signal or sign",signalised,zebra
+5075,Central Region,Marine Parade,17.8,tertiary,"LTA marking, signal or sign",signalised,zebra
+4017,West Region,Clementi,6.8,motorway_link,"LTA marking, signal or sign",zebra,signalised
+4035,North-east Region,Serangoon,5.0,motorway_link,"LTA marking, signal or sign",zebra,signalised
+5661,Central Region,Museum,15.0,primary,"LTA marking, signal or sign",signalised,marked
+4584,West Region,Clementi,14.8,residential,"LTA marking, signal or sign",zebra,signalised
+4590,West Region,Jurong West,4.3,,"LTA marking, signal or sign",zebra,signalised
+4072,Central Region,Newton,12.7,secondary,"LTA marking, signal or sign",signalised,marked
+4088,West Region,Choa Chu Kang,5.5,primary_link,"LTA marking, signal or sign",zebra,signalised
+5694,North-east Region,Hougang,5.6,,"LTA marking, signal or sign",zebra,signalised
+5700,Central Region,Downtown Core,5.4,trunk_link,"LTA marking, signal or sign",zebra,signalised
+5702,West Region,Jurong West,5.2,primary_link,"LTA marking, signal or sign",zebra,signalised
+5718,Central Region,Queenstown,6.6,secondary_link,"LTA marking, signal or sign",zebra,signalised
+4612,West Region,Jurong West,9.9,residential,"LTA marking, signal or sign",zebra,signalised
+5171,North Region,Yishun,5.5,,"LTA marking, signal or sign",zebra,signalised
+4121,West Region,Bukit Panjang,5.5,primary_link,"LTA marking, signal or sign",zebra,signalised
+5213,East Region,Bedok,5.5,primary_link,"LTA marking, signal or sign",zebra,signalised
+5774,Central Region,Bishan,21.6,tertiary,"LTA marking, signal or sign",zebra,signalised
+4703,East Region,Tampines,22.4,primary,"LTA marking, signal or sign",signalised,marked
+5233,West Region,Choa Chu Kang,6.2,primary_link,"LTA marking, signal or sign",zebra,signalised
+4172,North Region,Sungei Kadut,13.9,primary,"LTA marking, signal or sign",signalised,zebra
+4732,North Region,Yishun,14.7,secondary,"LTA marking, signal or sign",signalised,zebra
+5287,North Region,Yishun,7.5,primary_link,"LTA marking, signal or sign",zebra,signalised
+4254,North Region,Mandai,5.4,motorway_link,"LTA marking, signal or sign",zebra,signalised
+4781,East Region,Bedok,20.3,secondary,"LTA marking, signal or sign",signalised,marked
+4789,East Region,Tampines,8.8,primary_link,"LTA marking, signal or sign",zebra,signalised
+4271,North-east Region,Sengkang,22.9,residential,"LTA marking, signal or sign",signalised,marked
+5971,West Region,Bukit Batok,5.8,trunk_link,"LTA marking, signal or sign",zebra,signalised
+5973,Central Region,Museum,10.7,residential,"LTA marking, signal or sign",signalised,marked
+5985,Central Region,Geylang,6.7,tertiary,"LTA marking, signal or sign",zebra,signalised
+4891,West Region,Tuas,25.1,tertiary,"LTA marking, signal or sign",signalised,zebra
+5438,North-east Region,Sengkang,24.8,secondary,"LTA marking, signal or sign",signalised,marked
+5439,North-east Region,Sengkang,23.7,tertiary,"LTA marking, signal or sign",signalised,marked
+5440,North-east Region,Sengkang,24.2,tertiary,"LTA marking, signal or sign",signalised,marked
+5442,North-east Region,Sengkang,5.5,secondary_link,"LTA marking, signal or sign",zebra,signalised
+4378,West Region,Jurong West,5.2,,"LTA marking, signal or sign",zebra,signalised
+4387,Central Region,Toa Payoh,7.1,secondary_link,"LTA marking, signal or sign",zebra,signalised
+17921,East Region,Tampines,13.6,residential,"LTA marking, signal or sign",signalised,marked
+11217,Central Region,Queenstown,5.0,residential,"LTA marking, signal or sign",signalised,marked
+9606,North Region,Woodlands,21.7,residential,"LTA marking, signal or sign",zebra,signalised
+8673,West Region,Tengah,10.6,primary,"LTA marking, signal or sign",signalised,zebra
+9168,East Region,Tampines,17.0,residential,"LTA marking, signal or sign",signalised,marked
+8154,Central Region,Geylang,7.4,primary_link,"LTA marking, signal or sign",zebra,signalised
+9237,North Region,Sembawang,7.4,primary_link,"LTA marking, signal or sign",zebra,signalised
+8194,North Region,Sungei Kadut,5.7,motorway_link,"LTA marking, signal or sign",zebra,signalised
+9280,North-east Region,Sengkang,16.3,tertiary,"LTA marking, signal or sign",signalised,zebra
+9311,Central Region,Queenstown,6.7,trunk_link,"LTA marking, signal or sign",zebra,signalised
+9383,Central Region,Bishan,16.2,tertiary,"LTA marking, signal or sign",signalised,zebra
+8866,East Region,Tampines,9.6,residential,"LTA marking, signal or sign",zebra,signalised
+8384,West Region,Jurong West,10.0,residential,"LTA marking, signal or sign",signalised,marked
+9478,North Region,Sembawang,24.8,primary,"LTA marking, signal or sign",signalised,marked
+8499,West Region,Jurong West,7.8,residential,"LTA marking, signal or sign",zebra,signalised
+7771,North Region,Yishun,17.4,residential,"LTA marking, signal or sign",zebra,signalised
+19849,North-east Region,Sengkang,5.5,secondary_link,"LTA marking, signal or sign",zebra,signalised
+8512,West Region,Jurong West,18.5,,"LTA marking, signal or sign",signalised,marked
+9076,North Region,Woodlands,5.9,primary_link,"LTA marking, signal or sign",zebra,signalised
+9087,West Region,Jurong West,10.5,residential,"LTA marking, signal or sign",signalised,marked
+8220,East Region,Tampines,5.7,primary_link,"LTA marking, signal or sign",zebra,signalised
+8573,West Region,Bukit Panjang,19.9,secondary,"LTA marking, signal or sign",signalised,zebra
+9092,East Region,Tampines,20.7,tertiary,"LTA marking, signal or sign",signalised,marked
+8597,West Region,Western Islands,18.8,tertiary,"LTA marking, signal or sign",signalised,marked
+8273,Central Region,Toa Payoh,5.7,primary_link,"LTA marking, signal or sign",zebra,signalised
