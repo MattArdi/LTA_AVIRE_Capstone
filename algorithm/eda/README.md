@@ -21,11 +21,8 @@ GitHub's 100 MB file limit. Download `malaysia-singapore-brunei-latest.osm.pbf` 
 The reports used the extract of 30 October 2026, which Geofabrik no longer offers, so OSM counts from a newer
 extract may differ slightly from the reports.
 
-Three other data files are also over the limit and left out. The notebooks that need them (Lane Marking,
-Traffic Sign and Road Crossing) say at the top where to get them.
-
 ## Run
 1. `pip install -r requirements.txt`
-2. Open a notebook from its own folder and run all cells top to bottom (about 5 s to 3 min each).
+2. Open a notebook from its own folder and run all cells top to bottom.
 Cells run in the order the code depends on. In a few places this differs from the report's section
 order, so some headings appear out of order.
