@@ -10,9 +10,8 @@ One folder per EDA listed in `EDA Summary.xlsx`. Each folder holds:
 | `reference/` | Datasets used for comparison (OSM extract, boundaries, other LTA layers, factsheets). |
 | `outputs/` | Figures and tables written by the notebook. |
 
-`_Shared_Reference/` holds the one large file shared by most notebooks, the OSM extract for
-Malaysia, Singapore and Brunei (253 MB). Notebooks read it as `../_Shared_Reference/...`, so keep the
-folders side by side.
+`_Shared_Reference/` holds the the OSM extract for
+Malaysia, Singapore and Brunei (253 MB).
 
 ## Run
 1. `pip install -r requirements.txt`
