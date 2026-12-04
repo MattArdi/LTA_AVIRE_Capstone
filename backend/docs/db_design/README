@@ -1,1 +1,3 @@
-Database pipeline and ERD to be inserted
+ERD.webp and ERD_reformatted.webp show the exact same entities and relationships.
+- ERD.webp is more spread out, showing a clearer overview of the relationships
+- ERD_reformatted.webp is more compact, showing a clearer overview of entities
