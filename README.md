@@ -34,3 +34,22 @@ docker-compose.yml     runs the whole stack
 | Backend | Infra (Terraform, Docker) | ⬜ Not started |
 | Frontend | V1 wireframes (`frontend/wireframes/`) | ✅ Done |
 | Frontend | React + MapLibre app | ⬜ Not started |
+
+## Commit message convention
+
+Format: `<type>: <short description>`, e.g. `feat: add risk score endpoint`
+
+| Type | Use for |
+|---|---|
+| `feat` | Adds a new feature |
+| `fix` | Fixes a bug |
+| `refactor` | Rewrites or restructures code without fixing a bug or adding a feature |
+| `perf` | A refactor aimed at improving performance |
+| `style` | Formatting only (whitespace, missing semicolons, etc.), no change in meaning |
+| `test` | Adds missing tests or corrects existing tests |
+| `docs` | Documentation only, e.g. the README |
+| `build` | Build system, build tools, dependencies, project version |
+| `ci` | Continuous integration config and scripts |
+| `ops` | Operational components: infrastructure, deployment, backup, recovery |
+| `chore` | Miscellaneous changes that don't touch source or test files, e.g. editing `.gitignore` |
+| `revert` | Reverts a previous commit |
