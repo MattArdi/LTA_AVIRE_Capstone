@@ -1,0 +1,15 @@
+# Python 3.11+ ; tested with the versions below
+geopandas
+shapely>=2.1
+pyogrio
+pyproj
+pandas
+numpy
+scipy
+matplotlib
+osmium
+pymupdf
+rtree
+nbformat
+nbconvert
+ipykernel
