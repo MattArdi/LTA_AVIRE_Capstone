@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Env / secrets
+.env
+.env.*
+
+# Data: keep only small samples in git
+algorithm/data/*
+!algorithm/data/.gitkeep
+!algorithm/data/samples/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Terraform
+.terraform/
+*.tfstate*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
